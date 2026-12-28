@@ -409,5 +409,6 @@ const embedded=$('public-card')?.textContent?.trim();
 if(embedded){try{data=validate(JSON.parse(embedded));data={...data,mode:'public'};}catch(e){document.body.textContent='This dated report could not be validated. Please return to the archive.';throw e;}}
 raceReset();render();
 </script>
+<script src="../../hourly-odds.js" defer></script>
 </body>
 </html>
