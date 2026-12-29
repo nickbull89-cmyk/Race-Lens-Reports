@@ -265,14 +265,10 @@ const legacyColumns=[
 ];
 const known=x=>x==null||x===''||x==='Unknown'||x==='—'?null:x;
 const byKey=Object.fromEntries(legacyColumns.map(c=>[c[0],c]));
-const unavailable=(k,label)=>[k,label,()=>null,'num unavailable-field',false];
 const columns=[
  ['agesex','Age/Sex',h=>h.age==null?null:h.age,'num'],byKey.or,
  ['weight','Wt(lbs)',h=>h.weight,'num'],
- unavailable('v11','V11'),unavailable('v12','V12'),unavailable('v17','V17'),unavailable('v25','V25'),
- byKey.factor,unavailable('top1conf','Top 1 Confidence'),unavailable('top3conf','Top 1–3 Confidence'),
- unavailable('minwin','Min Back WIN (5%)'),unavailable('minplc','Min Back PLC (5%)'),
- byKey.dsr,unavailable('fitness','Fitness'),['connections','Connections (T/J)',h=>known(h.trainer)||known(h.jockey),'connection',false],
+ byKey.factor,byKey.dsr,['connections','Connections (T/J)',h=>known(h.trainer)||known(h.jockey),'connection',false],
  ['track','Track Affinity (T/J)',h=>h,'course-cell',false],byKey.market
 ];
 const companionColumns=[
@@ -282,7 +278,6 @@ const companionColumns=[
  ['compability','Ability',h=>h.orAdvantage,'num'],
  ['compform','Form',h=>known(h.form)||known(h.trend),'narrow',false],
  ['lastrace','Last Race',h=>known(h.latestMargin)||known(h.opposition),'opposition-cell',false],
- unavailable('threat','Threat'),unavailable('finish','Finish'),
  ['yard','Yard',yardText,'narrow',false],byKey.market
 ];
 const activeColumns=()=>view==='evidence'?companionColumns:columns;
@@ -331,7 +326,6 @@ function rowHTML(h,visibleColumns){
    else if(k==='compability') formatted=h.orAdvantage==null&&h.performanceAbility==null?'—':(h.orAdvantage==null?'OR: —':signed(h.orAdvantage)+' lb')+mini('Performance:',h.performanceAbility==null?'—':val(h.performanceAbility)+'/100 · '+esc(perfLabel(h)));
    else if(k==='compform') formatted=val(h.form)+mini('Trend:',val(h.trend))+mini('DSR:',val(h.dsr));
    else if(k==='lastrace') formatted=marginDisplay(h)+mini('Opposition:',oppositionDisplay(h));
-   else if(cls.includes('unavailable-field')) formatted='<span title="Not implemented as a validated Race Lens metric">—</span>';
    else formatted=k==='market'?pct(v):k==='track'?track(h):k==='opposition'?oppositionDisplay(h):k==='margin'?marginDisplay(h):k==='or'&&h.orDisplayNote?'<span title="'+esc(h.orDisplayNote)+'">N/A</span>':k==='oradv'?signed(v)+(v==null?'':'<small class="metric-sub">'+esc(orLabel(h))+'</small>'):k==='ability'?val(v)+(v==null?'':'<small class="metric-sub">'+esc(perfLabel(h))+'</small>'):val(v);
    return '<td class="'+cls+(formatted==='—'?' missing':'')+'">'+formatted+'</td>';
  }).join('')+'</tr>';
@@ -352,7 +346,7 @@ function fieldTable(target,r,rows){
  const caption=isCompanion?'Companion evidence for the selected race':'Runner comparison in the selected race';
  const th=(k,label,cls='')=>'<th scope="col" class="'+cls+'"'+(sortKey===k?' aria-sort="'+(sortDir>0?'ascending':'descending')+'"':'')+'>'+head(k,label)+'</th>';
  target.innerHTML=(isCompanion?companionShape(r):'')+(show.length?'<div class="table-scroll" tabindex="0" role="region" aria-label="'+caption+'"><table class="gridtable'+(isCompanion?' companion-grid':'')+(focusMetric?' focused-grid':'')+'"><caption class="sr-only">'+caption+'. Rank is shown beside the horse.</caption><thead><tr>'+('<th scope="col" class="lock"'+(['rank','runner'].includes(sortKey)?' aria-sort="'+(sortDir>0?'ascending':'descending')+'"':'')+'>'+(isCompanion?head('runner','Runner'):head('rank','Rank')+' / '+head('runner','Horse'))+'</th>')+visibleColumns.map(([k,label,_,cls,canSort])=>canSort===false?'<th scope="col" class="'+cls+'">'+label+'</th>':th(k,label,cls)).join('')+'</tr></thead><tbody>'+show.map(h=>rowHTML(h,visibleColumns)).join('')+'</tbody></table></div>':'<p class="empty">No runners match this search.</p>')+
-  '<p class="table-note">'+(r.market?'Market: '+esc(r.market)+(r.marketAt?' · '+esc(r.marketAt):'')+'. ':'No complete verified WIN market supplied. ')+'Factor Score is a separate research indicator, not a probability or ranking input. Mkt Top 3 is a benchmark, not the evidence rank. Joint ranks mean equal scores; no order is implied within them. Dashes mean unavailable or not implemented. V11/V12/V17/V25, confidence, minimum back prices, fitness, threat and finishing strength have no validated Race Lens equivalents; no third-party values or inferred scores are used. Setup shows factual trip and draw evidence; class compares known British same-code classes from the last three starts. Ability shows OR advantage plus separate performance index. DSR = days since last recorded Rules run. Last margin: lengths behind the winner. ~ means estimated; Won means zero behind. Non-finishes are shown separately. Last opposition: stronger = higher-rated previous rivals; weaker = lower-rated previous rivals. The lb figure is the difference in average official ratings. Class-only, limited ratings and unknown are not comparable. Track T / J shows trainer and jockey top-three counts here where available.</p>'+
+  '<p class="table-note">'+(r.market?'Market: '+esc(r.market)+(r.marketAt?' · '+esc(r.marketAt):'')+'. ':'No complete verified WIN market supplied. ')+'Factor Score is a separate research indicator, not a probability or ranking input. Mkt Top 3 is a benchmark, not the evidence rank. Joint ranks mean equal scores; no order is implied within them. Dashes mean unavailable evidence. Setup shows factual trip and draw evidence; class compares known British same-code classes from the last three starts. Ability shows OR advantage plus separate performance index. DSR = days since last recorded Rules run. Last margin: lengths behind the winner. ~ means estimated; Won means zero behind. Non-finishes are shown separately. Last opposition: stronger = higher-rated previous rivals; weaker = lower-rated previous rivals. The lb figure is the difference in average official ratings. Class-only, limited ratings and unknown are not comparable. Track T / J shows trainer and jockey top-three counts here where available.</p>'+
   (expandedRunner?'<section id="runner-detail" class="details companion-detail" tabindex="-1" aria-label="Runner detail for '+esc(expandedRunner.name)+'"><button id="close-detail" class="close-detail" type="button">Close runner detail</button>'+profile(expandedRunner)+'</section>':'');
  const sc=target.querySelector('.table-scroll');if(sc){sc.scrollLeft=left;sc.scrollTop=top;}
  target.querySelectorAll('[data-sort]').forEach(b=>b.onclick=()=>{
