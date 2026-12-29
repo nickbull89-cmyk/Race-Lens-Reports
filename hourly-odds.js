@@ -43,23 +43,23 @@ let sidecar=null,loading=true,unavailable=false;
 function el(tag,txt){const x=document.createElement(tag);x.textContent=txt;return x;}
 const marker="[data-hourly-odds]";
 function describe(matched){
- if(!matched)return loading?"Latest observed Bet365 WIN odds: checking for a verified hourly snapshot.":"Latest observed Bet365 WIN odds: no verified hourly snapshot for this race. The original market benchmark remains unchanged.";
+ if(!matched)return loading?"Latest observed Bet365 WIN odds: checking for a verified hourly snapshot…":"Latest observed Bet365 WIN odds: no verified hourly snapshot for this race. The original market benchmark remains unchanged.";
  const {book,closed,stale}=matched;
- return (closed?"Closed � last recorded pre-off odds":stale?"Stale � last recorded odds":"Delayed hourly observations")+
- " � Bet365 WIN � observed "+fmt(book.observedAt)+(unavailable?" � refresh unavailable":"")+
- " � Display only. Rankings and morning Mkt Top 3 unchanged.";
+ return (closed?"Closed · last recorded pre-off odds":stale?"Stale · last recorded odds":"Delayed hourly observations")+
+ " · Bet365 WIN · observed "+fmt(book.observedAt)+(unavailable?" · refresh unavailable":"")+
+ " · Display only. Rankings and morning Mkt Top 3 unchanged.";
 }
 function odds(matched,id){
  const q=matched?.quotes.get(id);
- if(q)return {text:q.status==="WITHDRAWN"?"Withdrawn":q.odds,withdrawn:q.status==="WITHDRAWN",missing:false,title:"Bet365 WIN � observed "+fmt(matched.book.observedAt)+(matched.closed?" � race closed":matched.stale?" � stale":" � delayed snapshot")}; 
- return {text:"-",withdrawn:false,missing:true,title:"No verified hourly WIN quote available"};
+ if(q)return {text:q.status==="WITHDRAWN"?"Withdrawn":q.odds,withdrawn:q.status==="WITHDRAWN",missing:false,title:"Bet365 WIN · observed "+fmt(matched.book.observedAt)+(matched.closed?" · race closed":matched.stale?" · stale":" · delayed snapshot")}; 
+ return {text:"—",withdrawn:false,missing:true,title:"No verified hourly WIN quote available"};
 }
 function makeValue(tag,matched,id,cls){
  const q=odds(matched,id),x=el(tag,q.text);x.dataset.hourlyOdds="value";x.className=cls+(q.missing?" missing":"")+(q.withdrawn?" odds-withdrawn":"");x.title=q.title;x.setAttribute("aria-label",q.text+"; "+q.title);return x;
 }
 function insertTable(table,matched){
  const hrow=table.querySelector("thead tr");if(!hrow||!hrow.firstElementChild)return;
- const header=el("th","Latest WIN odds");header.scope="col";header.className="num latest-win-odds";header.dataset.hourlyOdds="heading";header.append(el("small","Bet365 � hourly"));header.title="Latest verified observation, display only; not a sort or ranking input.";hrow.firstElementChild.after(header);
+ const header=el("th","Latest WIN odds");header.scope="col";header.className="num latest-win-odds";header.dataset.hourlyOdds="heading";header.append(el("small","Bet365 · hourly"));header.title="Latest verified observation, display only; not a sort or ranking input.";hrow.firstElementChild.after(header);
  for(const row of table.querySelectorAll("tbody tr")){
   const id=row.querySelector("[data-runner]")?.getAttribute("data-runner");
   if(!id||!row.firstElementChild)continue;
