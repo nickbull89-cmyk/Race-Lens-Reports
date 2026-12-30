@@ -101,6 +101,16 @@ button,select,input{font:inherit}button{cursor:pointer} button:focus-visible,a:f
 .fc-table td:not(.fc-rank):not(.fc-horse){white-space:normal;overflow-wrap:anywhere;min-width:100px;max-width:190px}
 .fc-table[data-focused="true"] td:not(.fc-rank):not(.fc-horse){min-width:0}
 @media(max-width:820px){.fc-table .fc-rank{width:42px;min-width:42px}.fc-table .fc-horse{left:42px;min-width:126px}.fc-table[data-focused="true"] .fc-horse{width:44%;min-width:0}}
+
+.fc-table td[data-has-chart="true"]{vertical-align:middle}
+.fc-value-label{display:block;font-weight:690;line-height:1.3;overflow-wrap:anywhere}
+.fc-mini-bar{position:relative;height:9px;border-radius:4px;display:block;margin:5px auto 1px;background:#dce8d8;border:1px solid #c8d9c3;max-width:148px;width:100%;overflow:hidden}
+.fc-mini-fill{position:absolute;display:block;height:100%;top:0;background:#40845a;border-radius:3px}
+.fc-mini-negative{background:#a59173}
+.fc-mini-zero{position:absolute;top:0;bottom:0;left:50%;width:1px;background:#324c40;z-index:1}
+.fc-chart-scale{display:block;color:#53645b;font-size:9px;font-weight:600;line-height:1.15;white-space:normal;overflow-wrap:anywhere;margin:0 0 2px}
+.fc-chart-legend{display:block;color:var(--muted);margin-top:5px;font-size:11px;line-height:1.35}
+@media(max-width:820px){.fc-mini-bar{height:8px;margin-top:5px}.fc-chart-scale{font-size:9px}.fc-value-label{font-size:12px}}
 </style>
 </head>
 <body>
@@ -111,13 +121,13 @@ button,select,input{font:inherit}button{cursor:pointer} button:focus-visible,a:f
 </div></section>
 <main class="wrap board">
 <aside class="selector" aria-label="Meeting and race selection"><div class="navgroup"><h2>Meetings</h2><div id="meetings" class="meetings"></div></div><div class="navgroup race-strip"><h2>Race times</h2><div id="races" class="races"></div><div class="race-nav" aria-label="Adjacent races"><button type="button" id="previous-race">← Previous race</button><span id="race-counter" aria-live="polite"></span><button type="button" id="next-race">Next race →</button></div></div><div class="local" hidden><button id="load" type="button">Open local card</button><small>JSON stays in this browser.</small><input id="file" type="file" accept="application/json,.json" hidden></div><p id="status" class="status" role="status"></p></aside>
-<div id="race-main" class="main" tabindex="-1"><section class="card" aria-labelledby="race-title"><header class="race-head" id="race-head"></header><section id="race-overview" class="race-overview" aria-labelledby="race-overview-title" hidden><h3 id="race-overview-title">Race overview <span class="trial">Trial</span></h3><p id="race-writeup"></p><small id="race-writeup-note">Descriptive commentary from the report snapshot, not a new prediction.</small></section><div class="toolbar"><div class="view-group"><span class="view-label">Analysis &amp; Companion</span><div id="views" class="tabs" role="group" aria-label="Race view"><button type="button" data-view="quick" aria-pressed="false">Quick view</button><button type="button" data-view="rank" aria-pressed="true" title="Full-field analysis">Full field</button><button type="button" data-view="evidence" aria-pressed="false">Companion</button><button type="button" data-view="compare" aria-pressed="false">Compare two</button></div></div><label id="metric-focus-wrap" class="metric-focus">Focus metric <select id="metric-focus" aria-label="Focus metric"><option value="">All metrics</option></select></label><input class="search" id="search" type="search" aria-label="Find a runner" placeholder="Find a runner"><div id="pair-tools" class="compare-tools"><span id="pair-status" class="tiny" role="status"></span><button id="pair-only" type="button" aria-pressed="false" disabled>Compare selected</button></div></div><!-- Race Lens factor comparison v2 -->
+<div id="race-main" class="main" tabindex="-1"><section class="card" aria-labelledby="race-title"><header class="race-head" id="race-head"></header><section id="race-overview" class="race-overview" aria-labelledby="race-overview-title" hidden><h3 id="race-overview-title">Race overview <span class="trial">Trial</span></h3><p id="race-writeup"></p><small id="race-writeup-note">Descriptive commentary from the report snapshot, not a new prediction.</small></section><div class="toolbar"><div class="view-group"><span class="view-label">Analysis &amp; Companion</span><div id="views" class="tabs" role="group" aria-label="Race view"><button type="button" data-view="quick" aria-pressed="false">Quick view</button><button type="button" data-view="rank" aria-pressed="true" title="Full-field analysis">Full field</button><button type="button" data-view="evidence" aria-pressed="false">Companion</button><button type="button" data-view="compare" aria-pressed="false">Compare two</button></div></div><label id="metric-focus-wrap" class="metric-focus">Focus metric <select id="metric-focus" aria-label="Focus metric"><option value="">All metrics</option></select></label><input class="search" id="search" type="search" aria-label="Find a runner" placeholder="Find a runner"><div id="pair-tools" class="compare-tools"><span id="pair-status" class="tiny" role="status"></span><button id="pair-only" type="button" aria-pressed="false" disabled>Compare selected</button></div></div><!-- Race Lens factor comparison v3 -->
 <details class="fc-panel" id="factor-compare">
 <summary>Compare runners by factor <span class="fc-chevron" aria-hidden="true"></span></summary>
 <div class="fc-content">
 <label for="fc-focus">Focus on</label> <select id="fc-focus"><option value="">All factors</option></select>
 <span id="fc-status" class="fc-status" role="status"></span>
-<p class="fc-note">Tap a heading to sort; swipe to compare more columns. Original evidence ranks stay fixed. Unknown or non-comparable values sort last; rates sort by observed top-three share. <span id="fc-category-note"></span></p>
+<p class="fc-note">Tap a heading to sort; swipe to compare more columns. Original evidence ranks stay fixed. Unknown or non-comparable values sort last; rates sort by observed top-three share. <span id="fc-category-note"></span><span class="fc-chart-legend">Mini bars show actual values, using the scale in each heading. Race scales are relative magnitudes, not ratings or rankings; signed bars extend from zero. Text and unavailable evidence are not plotted.</span></p>
 <div class="fc-scroll" role="region" aria-label="Compare runners by factor" tabindex="0"><table class="fc-table" id="fc-table"></table></div>
 </div>
 </details>
@@ -518,7 +528,7 @@ const metrics=[
 ];
 const groups=[
  {id:'',title:'All factors',cols:['factor','ability','or','oradv','dsr','fitness','trip','opposition'],note:'Compact overview of the aggregate Factor Score and key public measures. Choose any category for the detailed comparison.'},
- {id:'form',title:'Form & readiness',cols:['form','trend','dsr','fitness','activity','margin'],note:'Recorded form and recent activity only. Fitness is not a physical measurement; non-finishes have no numerical margin.'},
+ {id:'form',title:'Form & readiness',cols:['form','trend','dsr','fitness','activity','margin'],note:'Recorded form and recent activity only. Matched starts are minimum counts. Fitness is not a physical measurement; non-finishes have no numerical margin.'},
  {id:'ability',title:'Ability & handicap',cols:['ability','or','oradv','weight'],note:'Performance Ability uses prior finishes; OR Advantage compares today’s verified ratings. These are not new category scores.'},
  {id:'conditions',title:'Conditions fit',cols:['trip'],note:'Verified trip evidence only, including explicitly labelled nearest-trip runs. No unsupported going or course-fit score.'},
  {id:'connections',title:'Connections & pedigree',cols:['trainer','jockey','yard','trainertrack','jockeytrack'],note:'Public trainer/jockey and historical observed top-three counts only. Pedigree is not available in this report.'},
@@ -545,11 +555,55 @@ function compare(a,b,m){
  return diff*direction||tie(a,b);
 }
 function make(tag,cls,text){const node=document.createElement(tag);if(cls)node.className=cls;if(text!=null)node.textContent=text;return node;}
+
+const plotTypes={
+ factor:{mode:'fixed',max:100,unit:'',label:'0–100'},
+ ability:{mode:'fixed',max:100,unit:'',label:'0–100'},
+ or:{mode:'race',unit:' OR'},
+ oradv:{mode:'signed',unit:' lb'},
+ dsr:{mode:'race',unit:' days'},
+ activity:{mode:'race',unit:' starts'},
+ margin:{mode:'race',unit:' lengths'},
+ weight:{mode:'race',unit:' lb'},
+ age:{mode:'race',unit:' years'},
+ penalty:{mode:'race',unit:' lb'},
+ trip:{mode:'rate'},yard:{mode:'rate'},trainertrack:{mode:'rate'},jockeytrack:{mode:'rate'},stall:{mode:'rate'},
+ opposition:{mode:'signed',unit:' lb'}
+};
+function chartScale(c,race){
+ const type=plotTypes[c.id];if(!type)return null;
+ const values=race.runners.map(h=>c.read(h)).filter(v=>typeof v==='number'&&Number.isFinite(v));
+ if(!values.length)return null;
+ if(type.mode==='fixed')return {...type,min:0,max:type.max,valid:v=>v>=0&&v<=type.max};
+ if(type.mode==='rate')return {...type,min:0,max:1,label:'0–100% share',valid:v=>v>=0&&v<=1};
+ if(type.mode==='signed'){
+  const max=Math.max(...values.map(Math.abs));return {...type,min:-max,max,label:'±'+desc(max)+type.unit+' · race',valid:v=>Math.abs(v)<=max};
+ }
+ const max=Math.max(0,...values);return {...type,min:0,max,label:'0–'+desc(max)+type.unit+' · race',valid:v=>v>=0&&v<=max};
+}
+function graphCell(c,value,scale,shown){
+ if(!scale||shown==null||typeof value!=='number'||!Number.isFinite(value)||!scale.valid(value))return null;
+ const bar=make('span','fc-mini-bar'+(scale.mode==='signed'?' fc-mini-signed':''));
+ const displayValue=scale.mode==='rate'?(value*100).toFixed(1)+'%':desc(value)+(scale.unit||'');
+ const chartLabel=c.title+': '+displayValue+'; scale '+scale.label+(scale.mode==='signed'?'; zero at centre':'')+'. Magnitude only, not a new score.';
+ bar.setAttribute('role','img');bar.setAttribute('aria-label',chartLabel);bar.title=chartLabel;
+ bar.dataset.fcChart=c.id;bar.dataset.chartValue=String(value);bar.dataset.chartMin=String(scale.min);bar.dataset.chartMax=String(scale.max);
+ const fill=make('span','fc-mini-fill'+(scale.mode==='signed'&&value<0?' fc-mini-negative':''));
+ if(scale.mode==='signed'){
+   const width=scale.max===0?0:Math.abs(value)/scale.max*50;
+   fill.style.width=width+'%';fill.style.left=(value<0?50-width:50)+'%';
+   const zero=make('span','fc-mini-zero');bar.append(zero);
+ }else{
+   fill.style.width=(scale.max===0?0:value/scale.max*100)+'%';
+   fill.style.left='0%';
+ }
+ bar.append(fill);return bar;
+}
 function draw(restore){
  const [meeting,race]=current(),group=byGroup.get(focus.value)||groups[0];
  const cols=[...basic,...group.cols.map(k=>byId.get(k))];
  if(!cols.some(c=>c.id===key)){key='rank';direction=1;}
- const m=byId.get(key);
+ const m=byId.get(key),scales=new Map(cols.map(c=>[c.id,chartScale(c,race)]));
  const head=make('thead'),hr=make('tr'),body=make('tbody');
  for(const c of cols){
   const th=make('th',c.id==='horse'?'fc-horse':c.id==='rank'?'fc-rank':'');th.scope='col';
@@ -557,7 +611,7 @@ function draw(restore){
   b.type='button';b.dataset.fcSort=c.id;b.setAttribute('aria-pressed',String(pressed));
   if(pressed)th.setAttribute('aria-sort',direction===1?'ascending':'descending');
   b.onclick=()=>{direction=key===c.id?-direction:c.dir;key=c.id;draw(c.id);};
-  th.appendChild(b);hr.appendChild(th);
+  th.appendChild(b);const scale=scales.get(c.id);if(scale)th.append(make('small','fc-chart-scale',scale.label));hr.appendChild(th);
  }
  head.appendChild(hr);
  for(const h of [...race.runners].sort((a,b)=>compare(a,b,m))){
@@ -568,6 +622,7 @@ function draw(restore){
    td.textContent=shown==null?'—':c.id==='rank'&&race.runners.filter(x=>x.rank===h.rank).length>1?'J'+value:shown;
    if(c.id==='rank'&&value!=null&&td.textContent.startsWith('J'))td.title='Joint rank '+value;
    else if(c.tip){const t=c.tip(h);if(t)td.title=t;}
+   const mini=graphCell(c,value,scales.get(c.id),shown);if(mini){const valueLabel=make('span','fc-value-label',td.textContent);td.replaceChildren(valueLabel,mini);td.dataset.hasChart='true';}
    tr.appendChild(td);
   }
   body.appendChild(tr);
