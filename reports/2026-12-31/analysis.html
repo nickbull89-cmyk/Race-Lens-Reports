@@ -734,14 +734,27 @@ function draw(){
  details.append(list);
  const note=make("small","Coverage of "+q.fieldCount+" applicable report fields for the frozen declared runner list; core = rank (if supported), age, sex, weight, OR, trainer, jockey, DSR, fitness, ability, Factor Score"+(q.aw?", draw":"")+". Completeness means present, not proof of prediction quality. Latest WIN prices and final results are separate.");
  const extra=[];if(!q.supportsRank)extra.push("Race type or field not supported for ranking; Rank excluded");if(!q.aw)extra.push("Draw/stall sample not applicable");if(q.noLinked)extra.push(q.noLinked+" with no linked prior start (not necessarily unraced)");if(q.limitedAbility)extra.push(q.limitedAbility+" limited/non-full Ability");if(q.estimateMargin)extra.push(q.estimateMargin+" estimated margin");if(q.limitedOpp)extra.push(q.limitedOpp+" opposition comparisons without a numerical delta");
- const ref=make('p');const a=make('a','Verification rules by field');a.href='../../methodology.html#verification';ref.append(a,document.createTextNode(' · Source-matched is not always corroborated by two sources; derived and estimated evidence are labelled separately.'));panel.replaceChildren(head,details,note,ref);if(extra.length)panel.append(make("p",extra.join(" · ")+"."));
+ const ranked=(r.runners||[]).filter(h=>positive(h.rank)).length;
+ const pace=q.missing.find(v=>v.label==="Pace")?.n||0, orMissing=q.missing.find(v=>v.label==="OR")?.n||0;
+ const treatment=make("p");treatment.className="rl-score-treatment";
+ const textParts=[ranked+"/"+q.n+" ranked"];
+ if(!q.supportsRank||ranked===0)textParts.push("rank withheld: unsupported/insufficient eligible evidence or field not reconciled");
+ else {
+  textParts.push("Pace "+pace+"/"+q.n+" missing; no pace weight in this ranker");
+  textParts.push("OR "+orMissing+"/"+q.n+" missing; unavailable or ineligible OR contributes neutral zero");
+  textParts.push(q.aw?"AW form shrinks towards neutral; fixed weights, no reweighting":"NH absent eligible finish components contribute zero; fixed weights, no reweighting");
+ }
+ textParts.push("Factor Score (display only): applicable missing features use neutral 50, not observed values; confidence is separate, no automatic missing-pace penalty");
+ treatment.append(make("strong","Score treatment: "),document.createTextNode(textParts.join(" · ")+". "));
+ const rule=make("a","Minimum ranking criteria");rule.href="../../methodology.html#missing-data";treatment.append(rule);
+ const ref=make('p');const a=make('a','Verification rules by field');a.href='../../methodology.html#verification';ref.append(a,document.createTextNode(' · Source-matched is not always corroborated by two sources; derived and estimated evidence are labelled separately.'));panel.replaceChildren(head,treatment,details,note,ref);if(extra.length)panel.append(make("p",extra.join(" · ")+"."));
  panel.dataset.venue=m.venue;panel.dataset.time=r.time;panel.dataset.core=String(q.core);panel.dataset.complete=String(q.full);panel.dataset.total=String(q.n);
 }
 function provisional(){
  for(const card of document.querySelectorAll("#rl-provisional .rl-provisional-card")){
   if(card.querySelector(".rl-provisional-quality"))continue;
   const p=make("p","Data quality: complete-runner count not assessed — provisional declarations; full evidence, rank, market estimate and confidence are withheld pending field reconciliation.");
-  p.className="rl-provisional-quality";card.querySelector("summary")?.after(p);
+  p.className="rl-provisional-quality";card.querySelector("summary")?.after(p); const s=make("p","Score treatment: no score issued for unresolved field; no imputation or provisional rank."); s.className="rl-score-treatment"; const link=make("a"," Minimum ranking criteria");link.href="../../methodology.html#missing-data";s.append(link);p.after(s);
  }
 }
 function start(){const anchor=document.getElementById("race-head");if(!anchor||typeof current!=="function")return;for(const m of data.meetings)for(const r of m.races)for(const h of r.runners){if(typeof h.note==='string')h.note=h.note.replace('Current official rating cross-checked.','Current official rating source-matched; separate numeric corroboration not implied.').replace('Current official rating not independently matched.','Current official rating unavailable or not source-matched.');}if(typeof showView==='function')showView();draw();provisional();new MutationObserver(draw).observe(anchor,{childList:true,subtree:true});}
