@@ -746,5 +746,51 @@ function provisional(){
 }
 function start(){const anchor=document.getElementById("race-head");if(!anchor||typeof current!=="function")return;for(const m of data.meetings)for(const r of m.races)for(const h of r.runners){if(typeof h.note==='string')h.note=h.note.replace('Current official rating cross-checked.','Current official rating source-matched; separate numeric corroboration not implied.').replace('Current official rating not independently matched.','Current official rating unavailable or not source-matched.');}if(typeof showView==='function')showView();draw();provisional();new MutationObserver(draw).observe(anchor,{childList:true,subtree:true});}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
-})();</script><!-- /RL race quality V1 --></body>
+})();</script><!-- /RL race quality V1 --><!-- RL race headline V1 --><style id="rl-headline-style">
+.rl-headline{margin:9px 12px 5px;padding:12px 14px;background:#e8f2e5;border:1px solid #b9d2b5;border-left:5px solid #36734c;border-radius:8px;color:#203e2b;font-size:.88rem;line-height:1.35;overflow-wrap:anywhere}
+.rl-headline .rl-headline-top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:8px 16px}.rl-headline .rl-headline-label{display:block;font-size:.69rem;text-transform:uppercase;letter-spacing:.05em;color:#526c55;font-weight:700;margin-bottom:3px}
+.rl-headline .rl-headline-pick{font-size:1.25rem;font-weight:800;line-height:1.15}.rl-headline .rl-headline-confidence{font-size:1.02rem;font-weight:750}.rl-headline .rl-headline-caveat{margin:9px 0 0;padding-top:8px;border-top:1px solid #c4d8c0}.rl-headline small{display:block;margin-top:4px;color:#4c6451;font-size:.75rem}
+.rl-headline[data-withheld="true"] .rl-headline-confidence{color:#725000}.rl-headline-provisional{margin:7px 0;background:#fff8eb;border-color:#e7d5ae;border-left-color:#aa792a;color:#65491b}
+body:has(#rl-headline) #race-head .rl-confidence-v2{display:none}
+@media(max-width:620px){.rl-headline{margin:6px 8px;padding:9px 10px}.rl-headline .rl-headline-top{grid-template-columns:1fr;gap:8px}.rl-headline .rl-headline-pick{font-size:1.12rem}}
+</style><script id="rl-headline-script">(()=>{"use strict";
+const make=(tag,t,cls)=>{const e=document.createElement(tag);if(t)e.textContent=t;if(cls)e.className=cls;return e;};
+const validRank=h=>Number.isInteger(h.rank)&&h.rank>=1;
+function summary(m,r){
+ const rows=r.runners||[],first=rows.filter(h=>h.rank===1),ranked=rows.filter(validRank).length;
+ const noRank=!first.length, unsupported=r.fieldStatus==="UNSUPPORTED_CODE",research=r.fieldStatus==="RESEARCH_ONLY";
+ let caveat;
+ if(noRank)caveat=unsupported?"Race type not supported by the current ranker.":"Insufficient verified evidence for a published first rank.";
+ else if(ranked<rows.length)caveat=(rows.length-ranked)+" of "+rows.length+" runners unranked due to insufficient evidence.";
+ else if(first.length>1)caveat="Joint first rank; no unique leader on the published evidence.";
+ else if(/historical evidence remains limited/i.test(r.raceWriteUp||""))caveat="Historical evidence for the leading runner is limited.";
+ else if(Array.isArray(r.shapeDetails)&&r.shapeDetails.some(x=>/\bthin\b/i.test(x)))caveat="Early-position evidence is thin; race shape remains tentative.";
+ else if(research)caveat="Research-only evidence ordering; not a validated production prediction.";
+ else caveat="Evidence rank is not a calibrated win probability.";
+ let score=null,time="",archived=false;
+ try{const p=JSON.parse(document.getElementById("rl-confidence-v2-data")?.textContent||"null");const e=p?.values?.[m.venue+"|"+r.offAt];
+  if(!noRank&&p.date===String(r.offAt).slice(0,10)&&e&&Number.isInteger(e.score)&&e.score>=0&&e.score<=10&&typeof e.time==="string"&&/^\d{2}:\d{2} UTC$/.test(e.time)){score=e.score;time=e.time;archived=p.archivedDisplay===true;}
+ }catch(e){}
+ const reason=score!==null?"Experimental pre-race rating, "+time+"; not win probability."+(archived?" Display added after racing.":""):noRank?(unsupported?"Race type unsupported.":"No published evidence rank."):"No verified pre-race confidence assessment available.";
+ return {pick:noRank?"No ranked pick":first.map(h=>h.name).join(" / "),joint:first.length>1,ranked,score,reason,caveat,research,noRank};
+}
+window.raceLensHeadlineCompute=summary;
+let panel;
+function fill(root,x,provisional=false){
+ const grid=make("div",null,"rl-headline-top"),pick=make("div"),confidence=make("div");
+ pick.append(make("span",provisional?"Top pick":x.noRank?"Top pick":x.joint?"Joint top picks (frozen)":x.research?"Top pick (research-only rank 1)":"Top pick (frozen rank 1)","rl-headline-label"),make("div",x.pick,"rl-headline-pick"));
+ confidence.append(make("span","Race confidence","rl-headline-label"),make("div",x.score===null?"Withheld":x.score+"/10","rl-headline-confidence"),make("small",x.reason));
+ grid.append(pick,confidence);
+ const c=make("p",null,"rl-headline-caveat");c.append(make("strong","Key caveat: "),document.createTextNode(x.caveat));
+ root.replaceChildren(grid,c);root.dataset.withheld=String(x.score===null);
+ if(!x.noRank&&!provisional)root.append(make("small","Original evidence ranking; check runner status and results separately."));
+}
+function draw(){
+ const [m,r]=current(),anchor=document.getElementById("race-head");if(!m||!r||!anchor)return;
+ if(!panel){panel=make("section",null,"rl-headline");panel.id="rl-headline";panel.setAttribute("aria-label","Race headline summary");anchor.after(panel);}
+ const x=summary(m,r);fill(panel,x);panel.dataset.venue=m.venue;panel.dataset.time=r.time;
+}
+function start(){if(typeof current!=="function")return;const anchor=document.getElementById("race-head");if(!anchor)return;draw();for(const card of document.querySelectorAll("#rl-provisional .rl-provisional-card")){const x=make("section",null,"rl-headline rl-headline-provisional");x.setAttribute("aria-label","Provisional race headline");fill(x,{pick:"No ranked pick",noRank:true,score:null,reason:"Field not reconciled before racing.",caveat:"Provisional declarations only; no ranking or confidence inferred."},true);card.querySelector("summary")?.after(x);}new MutationObserver(draw).observe(anchor,{childList:true,subtree:true});}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
+})();</script><!-- /RL race headline V1 --></body>
 </html>
