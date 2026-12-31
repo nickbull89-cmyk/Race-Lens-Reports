@@ -792,5 +792,53 @@ function draw(){
 }
 function start(){if(typeof current!=="function")return;const anchor=document.getElementById("race-head");if(!anchor)return;draw();for(const card of document.querySelectorAll("#rl-provisional .rl-provisional-card")){const x=make("section",null,"rl-headline rl-headline-provisional");x.setAttribute("aria-label","Provisional race headline");fill(x,{pick:"No ranked pick",noRank:true,score:null,reason:"Field not reconciled before racing.",caveat:"Provisional declarations only; no ranking or confidence inferred."},true);card.querySelector("summary")?.after(x);}new MutationObserver(draw).observe(anchor,{childList:true,subtree:true});}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
-})();</script><!-- /RL race headline V1 --></body>
+})();</script><!-- /RL race headline V1 --><!-- RL evidence market V1 --><style id="rl-market-compare-style">
+.rl-market-compare{margin:8px 12px;padding:10px 12px;background:#f0f6ed;border:1px solid #c4d8be;border-radius:8px;color:#24442c;font-size:.83rem;line-height:1.4;overflow-wrap:anywhere}
+.rl-market-compare h3{font-size:.94rem;margin:0 0 5px}.rl-market-compare p{margin:4px 0}.rl-market-compare small{display:block;color:#536d56;font-size:.74rem}.rl-market-compare .rl-mc-label{font-weight:750}
+.rl-market-compare .rl-mc-flag{display:inline-block;padding:2px 6px;border-radius:4px;background:#fff1d7;color:#754b14;font-weight:700;margin:2px 5px 2px 0}.rl-market-compare .rl-mc-agree{background:#dbeed7;color:#245c36}.rl-market-compare details{margin-top:6px}.rl-market-compare summary{cursor:pointer;font-weight:700;color:#255b3d}
+.rl-market-compare table{width:100%;table-layout:fixed;border-collapse:collapse;margin-top:6px;font-size:.76rem}.rl-market-compare th,.rl-market-compare td{padding:5px 4px;border-bottom:1px solid #d5e4d1;text-align:center;overflow-wrap:anywhere}.rl-market-compare th:first-child,.rl-market-compare td:first-child{text-align:left;width:39%}.rl-market-compare .rl-mc-up{color:#175b37;font-weight:750}.rl-market-compare .rl-mc-down{color:#865516;font-weight:750}.rl-market-compare .rl-mc-unranked{color:#6c786b} @media(max-width:620px){.rl-market-compare{margin:6px 8px;padding:8px 9px}.rl-market-compare table{font-size:.69rem}.rl-market-compare th,.rl-market-compare td{padding:4px 2px}}
+</style><script id="rl-market-compare-script">(()=>{"use strict";
+const mk=(t,s,c)=>{const e=document.createElement(t);if(s!==undefined&&s!==null)e.textContent=s;if(c)e.className=c;return e;};
+const rank=h=>Number.isInteger(h.rank)&&h.rank>=1?h.rank:null;
+const finite=v=>typeof v==="number"&&Number.isFinite(v)&&v>=0&&v<=100;
+function compare(m,r){
+ const hs=r.runners||[],at=Date.parse(r.marketAt),off=Date.parse(r.offAt);
+ const complete=hs.length>0&&typeof r.market==="string"&&r.market.trim()!==""&&Number.isFinite(at)&&Number.isFinite(off)&&at<off&&hs.every(h=>finite(h.marketTop3))&&Math.abs(hs.reduce((n,h)=>n+h.marketTop3,0)-100*Math.min(3,hs.length))<=hs.length*.06+1e-9;
+ if(!complete)return {complete:false,n:hs.length,ranked:hs.filter(h=>rank(h)!==null).length};
+ // Competition ranks using the displayed benchmark, preserving exact ties at display precision.
+ const rows=hs.map(h=>{const market=1+hs.filter(x=>x.marketTop3>h.marketTop3).length,evidence=rank(h);return {id:h.id,name:h.name,evidence,market,p:h.marketTop3,delta:evidence===null?null:market-evidence};});
+ rows.sort((a,b)=>(a.evidence??Infinity)-(b.evidence??Infinity)||a.name.localeCompare(b.name));
+ const e1=rows.filter(h=>h.evidence===1),m1=rows.filter(h=>h.market===1),e3=rows.filter(h=>h.evidence!==null&&h.evidence<=3),m3=rows.filter(h=>h.market<=3),overlap=e3.filter(h=>h.market<=3).length;
+ const agreement=e1.length?e1.every(h=>h.market===1)&&m1.every(h=>h.evidence===1)?"Same lead":e1.some(h=>h.market===1)?"Partial lead agreement":"Different leaders":null;
+ const large=rows.filter(h=>h.delta!==null&&Math.abs(h.delta)>=3);
+ return {complete:true,n:rows.length,ranked:rows.filter(h=>h.evidence!==null).length,rows,e1,m1,e3,m3,overlap,agreement,large,post:/post-release/i.test(r.market),at:r.marketAt,source:r.market};
+}
+window.raceLensMarketCompare=compare;
+function txt(rows){return rows.map(h=>h.name).join(" / ")||"None";}
+function line(label,value){const p=mk("p");p.append(mk("strong",label+" "),document.createTextNode(value));return p;}
+function displayTime(s){const d=new Date(s);return Number.isFinite(d.valueOf())?d.toLocaleTimeString("en-GB",{timeZone:"Europe/London",hour:"2-digit",minute:"2-digit"})+" UK time":"";}
+let panel;
+function draw(){
+ const [m,r]=current(),head=document.getElementById("race-overview");if(!head||!r||!m)return;
+ if(!panel){panel=mk("section",null,"rl-market-compare");panel.id="rl-market-compare";panel.setAttribute("aria-label","Evidence compared with market");head.after(panel);}
+ const same=panel.dataset.venue===m.venue&&panel.dataset.time===r.time,open=same&&panel.querySelector("details")?.open;
+ const x=compare(m,r);panel.dataset.venue=m.venue;panel.dataset.time=r.time;
+ panel.replaceChildren(mk("h3","Evidence vs market"));
+ if(!x.complete){panel.append(mk("p","Comparison withheld: no complete, timed pre-off Mkt Top 3 benchmark."));return;}
+ panel.append(line("Evidence rank 1:",x.e1.map(h=>h.name+" (market "+h.market+")").join(" / ")||"None"),line("Market rank 1:",x.m1.map(h=>h.name+" (evidence "+(h.evidence??"unranked")+")").join(" / ")));
+ if(x.agreement){const p=mk("p");p.append(mk("span",x.agreement,x.agreement==="Same lead"?"rl-mc-flag rl-mc-agree":"rl-mc-flag"),document.createTextNode("Top-three overlap: "+x.overlap+"/"+x.e3.length+" evidence-ranked (market shortlist "+x.m3.length+")."));panel.append(p);}
+ else panel.append(mk("p","No evidence rank available; no divergence inferred."));
+ if(x.ranked<x.n)panel.append(mk("small",(x.n-x.ranked)+" unranked runner(s) excluded from rank differences."));
+ if(x.large.length){
+ const best=[...x.large].sort((a,b)=>Math.abs(b.delta)-Math.abs(a.delta)||a.name.localeCompare(b.name)).slice(0,2);
+ panel.append(line("Notable gaps:",best.map(h=>h.name+" ("+(h.delta>0?"evidence higher ":"market higher ")+Math.abs(h.delta)+")").join(" \u00b7 ")+(x.large.length>2?" +"+(x.large.length-2)+" more":"")));
+ }else if(x.ranked)panel.append(mk("small","No ranked runner differs by 3 or more positions."));
+ const details=mk("details");details.open=!!open;details.append(mk("summary","Compare all "+x.n+" runners"+(x.large.length?" ("+x.large.length+" flagged)":"")));
+ const table=mk("table"),thead=mk("thead"),hr=mk("tr");for(const label of ["Runner","Evidence","Market","Mkt Top 3","Gap"]){const th=mk("th",label);th.scope="col";hr.append(th);}thead.append(hr);table.append(thead);const body=mk("tbody");
+ for(const h of x.rows){const tr=mk("tr");tr.dataset.runnerId=h.id;const cls=h.delta===null?"rl-mc-unranked":h.delta>=3?"rl-mc-up":h.delta<=-3?"rl-mc-down":"";tr.append(mk("td",h.name),mk("td",h.evidence===null?"Unranked":String(h.evidence)),mk("td",String(h.market)),mk("td",h.p.toFixed(1)+"%"),mk("td",h.delta===null?"N/A":(h.delta>0?"+":"")+h.delta+(Math.abs(h.delta)>=3?" !":""),cls));body.append(tr);}
+ table.append(body);details.append(table,mk("small","Gap = market rank minus evidence rank. Positive: evidence ranks higher. Negative: market ranks higher. Flag at 3+ positions; ties share rank; unranked runners have no gap. This is descriptive disagreement, not an edge or recommendation."));panel.append(details,mk("small",(x.post?"Post-release pre-off benchmark":"Original pre-off benchmark")+" \u00b7 "+displayTime(x.at)+" \u00b7 Market order from Mkt Top 3 estimates derived from the complete WIN book, not latest odds; rankings unchanged."));
+}
+function start(){const anchor=document.getElementById("race-head");if(!anchor||typeof current!=="function")return;draw();for(const card of document.querySelectorAll("#rl-provisional .rl-provisional-card")){const p=mk("p","Evidence vs market: withheld; provisional field has no admitted evidence rank or benchmark.","rl-market-compare");card.querySelector("summary")?.after(p);}new MutationObserver(draw).observe(anchor,{childList:true,subtree:true});}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
+})();</script><!-- /RL evidence market V1 --></body>
 </html>
