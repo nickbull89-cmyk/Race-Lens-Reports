@@ -670,5 +670,81 @@ window.raceLensFactorCompare=()=>{draw();};
 draw();
 })();
 </script>
-<script src="../../hourly-odds-irish-backup-v1.js" defer></script></body>
+<script src="../../hourly-odds-irish-backup-v1.js" defer></script><!-- RL race quality V1 --><style>.rl-quality{margin:8px 12px;padding:9px 12px;background:#f2f7ef;border:1px solid #cbdcc8;border-radius:7px;color:#203e2b;font-size:.82rem;line-height:1.4;overflow-wrap:anywhere}.rl-quality-title{margin:0 0 4px;font-size:.87rem}.rl-quality details summary{cursor:pointer;color:#255b3d;font-weight:700}.rl-quality ul{margin:6px 0;padding-left:19px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 12px}.rl-quality small{display:block;color:#526b56;margin-top:4px}.rl-quality p:last-child{margin:4px 0 0}.rl-provisional-quality{color:#725000;font-weight:650}@media(max-width:620px){.rl-quality{margin:6px 8px;padding:8px 9px}.rl-quality ul{grid-template-columns:1fr}}</style><script id="rl-race-quality-script">(()=>{"use strict";
+const known=v=>v!==null&&v!==undefined&&!(typeof v==="string"&&(/^\s*$/.test(v)||/^(?:-|–|—|unknown|n\/?a|not available|not applicable)$/i.test(v.trim())));
+const num=v=>typeof v==="number"&&Number.isFinite(v);
+const positive=v=>num(v)&&v>0;
+const nonneg=v=>num(v)&&v>=0;
+const string=v=>typeof v==="string"&&known(v);
+const linked=h=>{const m=String(h.note||"").match(/\b(\d+) linked prior starts\b/i);return m?Number(m[1]):null;};
+const noHistory=rows=>rows.filter(h=>linked(h)===0).length;
+function compute(m,r){
+ const aw=m.code==="AW"||/\(AW\)/i.test(m.venue||"");
+ const supportsRank=r.fieldStatus!=="UNSUPPORTED_CODE"&&r.fieldStatus!=="BELOW_RESEARCH_FIELD_MINIMUM"&&r.fieldStatus!=="ROSTER_NOT_RECONCILED";
+ const fields=[
+ ["Age",h=>positive(h.age),"Verified age unavailable",true],
+ ["Sex",h=>string(h.sex),"Verified sex unavailable",true],
+ ["Weight",h=>positive(h.weight),"Verified declared weight unavailable",true],
+ ["OR",h=>positive(h.or),"No independently matched current official rating; never substitute an old rating",true],
+ ["Trainer",h=>string(h.trainer),"Verified current trainer unavailable",true],
+ ["Jockey",h=>string(h.jockey),"Verified current jockey unavailable",true],
+ ["DSR",h=>nonneg(h.dsr),"No verified previous run date",true],
+ ["Fitness",h=>string(h.fitness),"No verified activity evidence; physical fitness is not directly measured",true],
+ ["Ability",h=>nonneg(h.ability),"No usable verified ability evidence",true],
+ ["Factor Score",h=>nonneg(h.factorScore),"Insufficient research-factor evidence for a displayed score",true],
+ ["Trainer track",h=>string(h.trainerTrack),"No usable verified same-code course sample"],
+ ["Jockey track",h=>string(h.jockeyTrack),"No usable verified same-code course sample"],
+ ["Yard 14d",h=>h.yard14&&positive(h.yard14.starts),"No usable verified recent trainer sample"],
+ ["Pace",h=>string(h.style),"No repeatable verified running-style evidence"],
+ ["Near-trip form",h=>string(h.nearTrip),"No eligible comparable-trip outcome"],
+ ["Class movement",h=>string(h.classMovement),"No verified comparable class sequence; numeric class schemes can differ"],
+ ["Recent form",h=>string(h.form),"No usable verified previous finishing record"],
+ ["Form trend",h=>string(h.trend),"Insufficient comparable finishes for a trend"],
+ ["Last margin",h=>known(h.latestMargin),"No verified numeric margin or known finishing-status evidence"],
+ ["Last opposition",h=>string(h.opposition),"No verified rival-rating or class comparison"],
+ ["Mkt Top 3",h=>nonneg(h.marketTop3),"No admitted complete pre-off WIN market estimate"]
+ ];
+ if(supportsRank)fields.unshift(["Rank",h=>positive(h.rank),"Insufficient verified ranking evidence",true]);
+ if(aw){fields.push(["Draw",h=>known(h.draw),"Verified stall number unavailable",true],["Stall sample",h=>known(h.stallSample),"No verified course/distance stall sample"]);}
+ const rows=r.runners||[];const missing=[];
+ for(const [label,check,why] of fields){
+  const absent=rows.filter(h=>!check(h));if(absent.length){
+   const count=label==="OR"?noHistory(absent):0;
+   missing.push({label,n:absent.length,why:why+(count?"; "+count+" also have no linked prior start (not proof they are unraced)":"")});
+  }
+ }
+ const limitedAbility=rows.filter(h=>nonneg(h.ability)&&h.abilityTier&&h.abilityTier!=="FULL").length;
+ const estimateMargin=rows.filter(h=>known(h.latestMargin)&&/^\s*[~≈]/.test(String(h.latestMargin))).length;
+ const limitedOpp=rows.filter(h=>string(h.opposition)&&!num(h.oppositionDelta)).length;
+ return {n:rows.length,core:rows.filter(h=>fields.filter(x=>x[3]).every(x=>x[1](h))).length,full:rows.filter(h=>fields.every(x=>x[1](h))).length,fieldCount:fields.length,missing,noLinked:noHistory(rows),limitedAbility,estimateMargin,limitedOpp,aw,supportsRank};
+}
+window.raceLensQualityCompute=compute;
+let panel;
+function make(t,s){const e=document.createElement(t);if(s)e.textContent=s;return e;}
+function draw(){
+ if(typeof current!=="function")return;
+ const [m,r]=current();if(!m||!r)return;
+ if(!panel){panel=make("div");panel.id="rl-quality";panel.className="rl-quality";panel.setAttribute("aria-label","Race data quality");document.getElementById("race-head").after(panel);}
+ const q=compute(m,r);
+ const open=panel.querySelector("details")?.open||false;
+ const head=make("p");head.className="rl-quality-title";head.append(make("strong","Data quality: "+q.core+"/"+q.n+" core complete · "+q.full+"/"+q.n+" all tracked fields complete"));
+ const details=make("details");details.open=open;
+ details.append(make("summary",q.missing.length?"Missing fields ("+q.missing.length+" categories)":"All tracked fields present"));
+ const list=make("ul");for(const v of q.missing){const li=make("li");li.append(make("strong",v.label+": "+v.n+"/"+q.n+" missing"),document.createTextNode(" — "+v.why));list.append(li);}
+ details.append(list);
+ const note=make("small","Coverage of "+q.fieldCount+" applicable report fields for the frozen declared runner list; core = rank (if supported), age, sex, weight, OR, trainer, jockey, DSR, fitness, ability, Factor Score"+(q.aw?", draw":"")+". Completeness means present, not proof of prediction quality. Latest WIN prices and final results are separate.");
+ const extra=[];if(!q.supportsRank)extra.push("Race type or field not supported for ranking; Rank excluded");if(!q.aw)extra.push("Draw/stall sample not applicable");if(q.noLinked)extra.push(q.noLinked+" with no linked prior start (not necessarily unraced)");if(q.limitedAbility)extra.push(q.limitedAbility+" limited/non-full Ability");if(q.estimateMargin)extra.push(q.estimateMargin+" estimated margin");if(q.limitedOpp)extra.push(q.limitedOpp+" opposition comparisons without a numerical delta");
+ panel.replaceChildren(head,details,note);if(extra.length)panel.append(make("p",extra.join(" · ")+"."));
+ panel.dataset.venue=m.venue;panel.dataset.time=r.time;panel.dataset.core=String(q.core);panel.dataset.complete=String(q.full);panel.dataset.total=String(q.n);
+}
+function provisional(){
+ for(const card of document.querySelectorAll("#rl-provisional .rl-provisional-card")){
+  if(card.querySelector(".rl-provisional-quality"))continue;
+  const p=make("p","Data quality: complete-runner count not assessed — provisional declarations; full evidence, rank, market estimate and confidence are withheld pending field reconciliation.");
+  p.className="rl-provisional-quality";card.querySelector("summary")?.after(p);
+ }
+}
+function start(){const anchor=document.getElementById("race-head");if(!anchor||typeof current!=="function")return;draw();provisional();new MutationObserver(draw).observe(anchor,{childList:true,subtree:true});}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
+})();</script><!-- /RL race quality V1 --></body>
 </html>
