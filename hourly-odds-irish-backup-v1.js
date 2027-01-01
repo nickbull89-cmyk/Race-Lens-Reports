@@ -56,7 +56,7 @@ function describe(matched){
 }
 function odds(matched,id){
  const q=matched?.quotes.get(id);
- if(q)return {text:q.status==="WITHDRAWN"?"Withdrawn":q.odds,withdrawn:q.status==="WITHDRAWN",missing:false,title:(irishSource(matched.book)?"IrishRacing.com fallback | ":"")+"Bet365 WIN · observed "+fmt(matched.book.observedAt)+(matched.closed?" · race closed":matched.stale?" · stale":" · delayed snapshot")}; 
+ if(q)return {text:q.status==="WITHDRAWN"?"Withdrawn":q.odds,withdrawn:q.status==="WITHDRAWN",missing:false,title:(irishSource(matched.book)?"Independent backup | ":"")+"Bet365 WIN · observed "+fmt(matched.book.observedAt)+(matched.closed?" · race closed":matched.stale?" · stale":" · delayed snapshot")}; 
  return {text:"—",withdrawn:false,missing:true,title:"No verified hourly WIN quote available"};
 }
 function makeValue(tag,matched,id,cls){
@@ -87,7 +87,7 @@ function draw(){
   if(typeof data!=="undefined"&&data?.mode==="public"&&time(data.publishedAt)===time(publishedAt))
    matched=matchBook(sidecar,m.venue,r,publishedAt,Date.now());
   const message=describe(matched);note.textContent=message;
-  if(matched&&irishSource(matched.book)){const a=el("a"," IrishRacing.com (backup source)");a.href=matched.book.sourceUrl;a.target="_blank";a.rel="noopener noreferrer";note.append(a);}
+  if(matched&&irishSource(matched.book)){const a=el("a"," Independent backup source");a.href=matched.book.sourceUrl;a.target="_blank";a.rel="noopener noreferrer";note.append(a);}
 
   viewRoot.querySelectorAll("table.gridtable").forEach(t=>insertTable(t,matched));
   viewRoot.querySelectorAll(".quick-name").forEach(n=>{
