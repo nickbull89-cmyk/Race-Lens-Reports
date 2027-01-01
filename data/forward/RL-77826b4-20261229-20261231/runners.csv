@@ -1,0 +1,934 @@
+race_id,runner_id,horse,frozen_saddlecloth,in_frozen_field,frozen_rank,in_official_starter_roster,official_finish,settlement_status,original_win_decimal
+RL-20261229-doncaster-1145,RL-20261229-doncaster-1145-R01,Chillingham,8,1,9,1,9,STARTED,21.0
+RL-20261229-doncaster-1145,RL-20261229-doncaster-1145-R02,Deferred Interest,9,1,3,1,5,STARTED,26.0
+RL-20261229-doncaster-1145,RL-20261229-doncaster-1145-R03,Imperial Trooper,2,1,1,1,3,STARTED,4.5
+RL-20261229-doncaster-1145,RL-20261229-doncaster-1145-R04,Loopy Mag,7,1,6,1,7,STARTED,19.0
+RL-20261229-doncaster-1145,RL-20261229-doncaster-1145-R05,Lunar Orbit,6,1,8,1,6,STARTED,34.0
+RL-20261229-doncaster-1145,RL-20261229-doncaster-1145-R06,Northwest Passage,1,1,2,1,8,STARTED,4.5
+RL-20261229-doncaster-1145,RL-20261229-doncaster-1145-R07,Only One Blue,4,1,5,1,1,STARTED,6.5
+RL-20261229-doncaster-1145,RL-20261229-doncaster-1145-R08,Paddys Policy,3,1,7,1,4,STARTED,3.5
+RL-20261229-doncaster-1145,RL-20261229-doncaster-1145-R09,Uhtred Ragnarson,5,1,4,1,2,STARTED,8.0
+RL-20261229-doncaster-1220,RL-20261229-doncaster-1220-R01,Eastern Veil,1,1,,1,1,STARTED,19.0
+RL-20261229-doncaster-1220,RL-20261229-doncaster-1220-R02,Emma's Letter,2,1,,1,2,STARTED,6.5
+RL-20261229-doncaster-1220,RL-20261229-doncaster-1220-R03,Glenna,3,1,2,1,4,STARTED,6.5
+RL-20261229-doncaster-1220,RL-20261229-doncaster-1220-R04,Kelly Burn,4,1,1,1,3,STARTED,1.6153846153846154
+RL-20261229-doncaster-1220,RL-20261229-doncaster-1220-R05,La Kosmos,5,1,5,1,5,STARTED,34.0
+RL-20261229-doncaster-1220,RL-20261229-doncaster-1220-R06,Miss Pretty,6,1,6,1,7,STARTED,51.0
+RL-20261229-doncaster-1220,RL-20261229-doncaster-1220-R07,Pepper Fizz,7,1,4,1,6,STARTED,126.0
+RL-20261229-doncaster-1220,RL-20261229-doncaster-1220-R08,Princess of Habo,8,1,3,1,8,STARTED,10.0
+RL-20261229-doncaster-1220,RL-20261229-doncaster-1220-R09,Vivere A Colori,9,1,,1,9,STARTED,21.0
+RL-20261229-doncaster-1255,RL-20261229-doncaster-1255-R01,Drop Kick,5,1,3,1,1,STARTED,4.0
+RL-20261229-doncaster-1255,RL-20261229-doncaster-1255-R02,Grand Teton,3,1,5,0,,NOT_IN_FINAL_STARTER_ROSTER,5.5
+RL-20261229-doncaster-1255,RL-20261229-doncaster-1255-R03,Klic Boum,6,1,2,1,PU,STARTED,5.0
+RL-20261229-doncaster-1255,RL-20261229-doncaster-1255-R04,Ridin Solo,4,1,4,1,UR,STARTED,7.5
+RL-20261229-doncaster-1255,RL-20261229-doncaster-1255-R05,Southfield Finale,2,1,5,1,F,STARTED,11.0
+RL-20261229-doncaster-1255,RL-20261229-doncaster-1255-R06,The Kings Soldier,7,1,7,1,2,STARTED,41.0
+RL-20261229-doncaster-1255,RL-20261229-doncaster-1255-R07,Walk Tall,1,1,1,1,3,STARTED,4.0
+RL-20261229-doncaster-1330,RL-20261229-doncaster-1330-R01,Claim The Throne,5,1,6,1,9,STARTED,
+RL-20261229-doncaster-1330,RL-20261229-doncaster-1330-R02,Clondaw Buster,6,1,4,1,2,STARTED,
+RL-20261229-doncaster-1330,RL-20261229-doncaster-1330-R03,Geissler,1,1,3,1,3,STARTED,
+RL-20261229-doncaster-1330,RL-20261229-doncaster-1330-R04,Idaho Road,7,1,,1,5,STARTED,
+RL-20261229-doncaster-1330,RL-20261229-doncaster-1330-R05,Jet To London,8,1,8,1,8,STARTED,
+RL-20261229-doncaster-1330,RL-20261229-doncaster-1330-R06,Killygowan,9,1,,1,6,STARTED,
+RL-20261229-doncaster-1330,RL-20261229-doncaster-1330-R07,Mister Realistic,2,1,2,1,1,STARTED,
+RL-20261229-doncaster-1330,RL-20261229-doncaster-1330-R08,Poets Whisper,3,1,1,1,4,STARTED,
+RL-20261229-doncaster-1330,RL-20261229-doncaster-1330-R09,Tread Carefully,4,1,5,1,7,STARTED,
+RL-20261229-doncaster-1330,RL-20261229-doncaster-1330-R10,Zains Hope,11,1,7,1,10,STARTED,
+RL-20261229-doncaster-1405,RL-20261229-doncaster-1405-R01,Jasmine Bliss,1,1,3,1,1,STARTED,3.5
+RL-20261229-doncaster-1405,RL-20261229-doncaster-1405-R02,Paggane,2,1,5,1,2,STARTED,5.0
+RL-20261229-doncaster-1405,RL-20261229-doncaster-1405-R03,Ruby Island,3,1,2,1,PU,STARTED,5.5
+RL-20261229-doncaster-1405,RL-20261229-doncaster-1405-R04,Sunset Marquesa,4,1,6,1,4,STARTED,15.0
+RL-20261229-doncaster-1405,RL-20261229-doncaster-1405-R05,Trinity Street,5,1,1,0,,NOT_IN_FINAL_STARTER_ROSTER,3.25
+RL-20261229-doncaster-1405,RL-20261229-doncaster-1405-R06,Whermyrosemarygoes,6,1,4,1,3,STARTED,13.0
+RL-20261229-doncaster-1435,RL-20261229-doncaster-1435-R01,All Well And Good,5,1,3,1,PU,STARTED,17.0
+RL-20261229-doncaster-1435,RL-20261229-doncaster-1435-R02,High Dancer,2,1,7,1,3,STARTED,5.5
+RL-20261229-doncaster-1435,RL-20261229-doncaster-1435-R03,Molly's Lad,6,1,2,1,1,STARTED,2.75
+RL-20261229-doncaster-1435,RL-20261229-doncaster-1435-R04,Mr Jukebox,3,1,1,1,2,STARTED,3.25
+RL-20261229-doncaster-1435,RL-20261229-doncaster-1435-R05,Patrick's Wells,7,1,5,1,4,STARTED,34.0
+RL-20261229-doncaster-1435,RL-20261229-doncaster-1435-R06,Pergamon,4,1,6,1,5,STARTED,9.0
+RL-20261229-doncaster-1435,RL-20261229-doncaster-1435-R07,Viyanni,1,1,4,1,6,STARTED,10.0
+RL-20261229-doncaster-1510,RL-20261229-doncaster-1510-R01,Diamond Dealer,5,1,3,1,3,STARTED,5.5
+RL-20261229-doncaster-1510,RL-20261229-doncaster-1510-R02,Docpickedme,2,1,2,1,2,STARTED,4.5
+RL-20261229-doncaster-1510,RL-20261229-doncaster-1510-R03,Jasmin de Grugy,3,1,6,1,4,STARTED,7.5
+RL-20261229-doncaster-1510,RL-20261229-doncaster-1510-R04,Ki Woo,1,1,1,1,PU,STARTED,7.5
+RL-20261229-doncaster-1510,RL-20261229-doncaster-1510-R05,Leader Crik,4,1,5,1,1,STARTED,3.75
+RL-20261229-doncaster-1510,RL-20261229-doncaster-1510-R06,Minella Missile,6,1,4,0,,NOT_IN_FINAL_STARTER_ROSTER,5.5
+RL-20261229-kelso-1205,RL-20261229-kelso-1205-R01,Afraidso,5,1,5,1,7,STARTED,101.0
+RL-20261229-kelso-1205,RL-20261229-kelso-1205-R02,Dotinthedistance,6,1,6,1,6,STARTED,151.0
+RL-20261229-kelso-1205,RL-20261229-kelso-1205-R03,Eagle Warrior,2,1,2,1,1,STARTED,3.25
+RL-20261229-kelso-1205,RL-20261229-kelso-1205-R04,Eazy Breezy,3,1,3,1,2,STARTED,6.5
+RL-20261229-kelso-1205,RL-20261229-kelso-1205-R05,Lady Bamburgh,7,1,4,1,4,STARTED,151.0
+RL-20261229-kelso-1205,RL-20261229-kelso-1205-R06,The G Wizard,1,1,1,1,5,STARTED,1.5714285714285714
+RL-20261229-kelso-1205,RL-20261229-kelso-1205-R07,Where's Willy,4,1,,1,3,STARTED,29.0
+RL-20261229-kelso-1237,RL-20261229-kelso-1237-R01,Am I Bovvered,10,1,7,1,10,STARTED,67.0
+RL-20261229-kelso-1237,RL-20261229-kelso-1237-R02,Biscuit Billy,2,1,4,1,PU,STARTED,4.0
+RL-20261229-kelso-1237,RL-20261229-kelso-1237-R03,Countryman Joe,3,1,11,1,5,STARTED,126.0
+RL-20261229-kelso-1237,RL-20261229-kelso-1237-R04,L'Appel du Large,4,1,5,1,1,STARTED,11.0
+RL-20261229-kelso-1237,RL-20261229-kelso-1237-R05,Lady O'Larkin,11,1,8,1,6,STARTED,51.0
+RL-20261229-kelso-1237,RL-20261229-kelso-1237-R06,Laser des Mottes,5,1,9,1,9,STARTED,81.0
+RL-20261229-kelso-1237,RL-20261229-kelso-1237-R07,Lonely Dancer,12,1,6,1,2,STARTED,13.0
+RL-20261229-kelso-1237,RL-20261229-kelso-1237-R08,Middle Please,6,1,3,1,4,STARTED,6.0
+RL-20261229-kelso-1237,RL-20261229-kelso-1237-R09,Office Banter,7,1,10,1,8,STARTED,81.0
+RL-20261229-kelso-1237,RL-20261229-kelso-1237-R10,Royal Blaze,8,1,2,1,7,STARTED,8.0
+RL-20261229-kelso-1237,RL-20261229-kelso-1237-R11,Vino Victrix,9,1,1,1,3,STARTED,2.2
+RL-20261229-kelso-1310,RL-20261229-kelso-1310-R01,Borders Eagle,1,1,8,1,9,STARTED,151.0
+RL-20261229-kelso-1310,RL-20261229-kelso-1310-R02,Camden Bard,2,1,2,1,3,STARTED,11.0
+RL-20261229-kelso-1310,RL-20261229-kelso-1310-R03,Doubleosue,11,1,10,1,8,STARTED,81.0
+RL-20261229-kelso-1310,RL-20261229-kelso-1310-R04,King Kubala,3,1,3,1,2,STARTED,1.9090909090909092
+RL-20261229-kelso-1310,RL-20261229-kelso-1310-R05,Koa Beau,4,1,7,1,10,STARTED,101.0
+RL-20261229-kelso-1310,RL-20261229-kelso-1310-R06,Koaly Play,5,1,4,1,1,STARTED,3.75
+RL-20261229-kelso-1310,RL-20261229-kelso-1310-R07,Magical Major,6,1,6,1,7,STARTED,101.0
+RL-20261229-kelso-1310,RL-20261229-kelso-1310-R08,Measure of A Man,7,1,1,1,5,STARTED,4.0
+RL-20261229-kelso-1310,RL-20261229-kelso-1310-R09,Onyerbike,8,1,5,1,4,STARTED,41.0
+RL-20261229-kelso-1310,RL-20261229-kelso-1310-R10,Royal March,9,1,9,1,PU,STARTED,81.0
+RL-20261229-kelso-1310,RL-20261229-kelso-1310-R11,Yorgunnarock,10,1,,1,6,STARTED,51.0
+RL-20261229-kelso-1345,RL-20261229-kelso-1345-R01,Frankies Fortune,4,1,3,1,F,STARTED,12.0
+RL-20261229-kelso-1345,RL-20261229-kelso-1345-R02,Gintime,7,1,4,1,1,STARTED,3.25
+RL-20261229-kelso-1345,RL-20261229-kelso-1345-R03,Guts And Glory,5,1,2,1,4,STARTED,7.5
+RL-20261229-kelso-1345,RL-20261229-kelso-1345-R04,Ip Up,2,1,7,1,6,STARTED,12.0
+RL-20261229-kelso-1345,RL-20261229-kelso-1345-R05,Jem's Lilly,1,1,1,1,3,STARTED,2.875
+RL-20261229-kelso-1345,RL-20261229-kelso-1345-R06,Madame Bluebelle,8,1,5,1,5,STARTED,34.0
+RL-20261229-kelso-1345,RL-20261229-kelso-1345-R07,Winds of Winter,6,1,6,1,2,STARTED,8.0
+RL-20261229-kelso-1415,RL-20261229-kelso-1415-R01,Follow Your Luck,2,1,4,1,1,STARTED,3.0
+RL-20261229-kelso-1415,RL-20261229-kelso-1415-R02,Rocheval,3,1,1,1,4,STARTED,4.333333333333333
+RL-20261229-kelso-1415,RL-20261229-kelso-1415-R03,Sleedagh,5,1,2,1,F,STARTED,8.5
+RL-20261229-kelso-1415,RL-20261229-kelso-1415-R04,Welonlyhavedone,1,1,3,1,3,STARTED,4.333333333333333
+RL-20261229-kelso-1415,RL-20261229-kelso-1415-R05,Whiskey On Ice,4,1,5,1,2,STARTED,5.5
+RL-20261229-kelso-1448,RL-20261229-kelso-1448-R01,Berwick Law,8,1,1,1,4,STARTED,2.5
+RL-20261229-kelso-1448,RL-20261229-kelso-1448-R02,Better Be Definite,9,1,7,1,6,STARTED,11.0
+RL-20261229-kelso-1448,RL-20261229-kelso-1448-R03,Big Storm Brewing,6,1,5,1,5,STARTED,17.0
+RL-20261229-kelso-1448,RL-20261229-kelso-1448-R04,Eagles Reprieve,1,1,4,1,7,STARTED,4.0
+RL-20261229-kelso-1448,RL-20261229-kelso-1448-R05,Eloi du Puy,5,1,3,1,3,STARTED,8.0
+RL-20261229-kelso-1448,RL-20261229-kelso-1448-R06,Sunset Hill,4,1,2,1,1,STARTED,9.0
+RL-20261229-kelso-1448,RL-20261229-kelso-1448-R07,Thorneylands,7,1,6,1,2,STARTED,10.0
+RL-20261229-kelso-1522,RL-20261229-kelso-1522-R01,Big John Wayne,1,1,2,1,2,STARTED,
+RL-20261229-kelso-1522,RL-20261229-kelso-1522-R02,Blakey Boy,3,1,3,1,1,STARTED,
+RL-20261229-kelso-1522,RL-20261229-kelso-1522-R03,Gaillimh A Stor,5,1,5,1,4,STARTED,
+RL-20261229-kelso-1522,RL-20261229-kelso-1522-R04,Rob Roy Macgregor,6,1,6,1,UR,STARTED,
+RL-20261229-kelso-1522,RL-20261229-kelso-1522-R05,Tom Cody,4,1,4,1,UR,STARTED,
+RL-20261229-kelso-1522,RL-20261229-kelso-1522-R06,Wal Buck's,2,1,1,1,3,STARTED,
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R01,Castlewarden West,1,1,,1,F,STARTED,26.0
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R02,Ceol Agus Craic,2,1,,1,1,STARTED,2.75
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R03,Deeextragear,3,1,,1,2,STARTED,15.0
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R04,Downings Bay,4,1,9,1,UR,STARTED,126.0
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R05,Flip A Coin,5,1,4,1,5,STARTED,29.0
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R06,Galyyath,6,1,7,1,3,STARTED,67.0
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R07,Gynto,7,1,,1,7,STARTED,10.0
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R08,Irish Fusilier,16,1,1,1,6,STARTED,4.5
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R09,Mahon's Party,8,1,,1,UR,STARTED,21.0
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R10,Newbawn Lady,17,1,,1,PU,STARTED,67.0
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R11,Pardi,9,1,,1,13,STARTED,126.0
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R12,Quatre Saison,10,1,5,1,9,STARTED,5.0
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R13,Rich Treasure,11,1,8,1,11,STARTED,34.0
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R14,Silk's Legacy,18,1,10,1,12,STARTED,34.0
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R15,Toll Road,13,1,3,1,8,STARTED,11.0
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R16,Try Once More,19,1,6,1,10,STARTED,41.0
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R17,Unwanted,14,1,2,1,4,STARTED,15.0
+RL-20261229-leopardstown-1200,RL-20261229-leopardstown-1200-R18,Westmoreland Star,20,1,,1,PU,STARTED,81.0
+RL-20261229-leopardstown-1230,RL-20261229-leopardstown-1230-R01,Border Lad,1,1,8,1,5,STARTED,21.0
+RL-20261229-leopardstown-1230,RL-20261229-leopardstown-1230-R02,Broadway Ted,2,1,2,0,,NOT_IN_FINAL_STARTER_ROSTER,15.0
+RL-20261229-leopardstown-1230,RL-20261229-leopardstown-1230-R03,Charismatic Kid,3,1,1,1,PU,STARTED,1.7272727272727273
+RL-20261229-leopardstown-1230,RL-20261229-leopardstown-1230-R04,Cool Consul,4,1,,1,3,STARTED,26.0
+RL-20261229-leopardstown-1230,RL-20261229-leopardstown-1230-R05,Crios Cu Chulainn,11,1,7,1,8,STARTED,251.0
+RL-20261229-leopardstown-1230,RL-20261229-leopardstown-1230-R06,Gonewild,5,1,4,1,2,STARTED,23.0
+RL-20261229-leopardstown-1230,RL-20261229-leopardstown-1230-R07,Granite Bay,6,1,2,1,7,STARTED,17.0
+RL-20261229-leopardstown-1230,RL-20261229-leopardstown-1230-R08,Green Splendour,7,1,8,1,SU,STARTED,8.0
+RL-20261229-leopardstown-1230,RL-20261229-leopardstown-1230-R09,Louis Winthorpe,8,1,5,1,1,STARTED,7.0
+RL-20261229-leopardstown-1230,RL-20261229-leopardstown-1230-R10,Macdonagh Park,9,1,,1,9,STARTED,23.0
+RL-20261229-leopardstown-1230,RL-20261229-leopardstown-1230-R11,Tatum,12,1,6,1,6,STARTED,151.0
+RL-20261229-leopardstown-1230,RL-20261229-leopardstown-1230-R12,The Old Head,10,1,,1,4,STARTED,10.0
+RL-20261229-leopardstown-1305,RL-20261229-leopardstown-1305-R01,Beckistine,4,1,2,1,7,STARTED,9.5
+RL-20261229-leopardstown-1305,RL-20261229-leopardstown-1305-R02,Bells Grove,2,1,8,1,6,STARTED,15.0
+RL-20261229-leopardstown-1305,RL-20261229-leopardstown-1305-R03,Confidence Within,12,1,11,1,8,STARTED,19.0
+RL-20261229-leopardstown-1305,RL-20261229-leopardstown-1305-R04,Darby O'Gill,3,1,6,1,3,STARTED,6.0
+RL-20261229-leopardstown-1305,RL-20261229-leopardstown-1305-R05,Dedudefromhouston,8,1,4,1,2,STARTED,23.0
+RL-20261229-leopardstown-1305,RL-20261229-leopardstown-1305-R06,Fiveandahalf,5,1,10,1,1,STARTED,9.0
+RL-20261229-leopardstown-1305,RL-20261229-leopardstown-1305-R07,Lyrical Park,1,1,9,1,9,STARTED,26.0
+RL-20261229-leopardstown-1305,RL-20261229-leopardstown-1305-R08,Mart Lane,7,1,1,1,5,STARTED,6.0
+RL-20261229-leopardstown-1305,RL-20261229-leopardstown-1305-R09,Rokanako,11,1,5,1,11,STARTED,13.0
+RL-20261229-leopardstown-1305,RL-20261229-leopardstown-1305-R10,Straight Bourbon,6,1,3,1,10,STARTED,19.0
+RL-20261229-leopardstown-1305,RL-20261229-leopardstown-1305-R11,Young Rebel,10,1,7,1,4,STARTED,2.75
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R01,Affinity Rock,19,1,4,1,7,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R02,Banter At The Bar,15,1,19,1,9,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R03,Clonbury Bridge,23,1,22,1,11,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R04,Daily Present,6,1,18,1,UR,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R05,Daydream Nation,8,1,5,1,6,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R06,Fort Dino,2,1,13,1,F,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R07,Fountain House,9,1,1,1,3,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R08,Giant Haystacks,21,1,3,1,10,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R09,Hermino,16,1,12,1,4,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R10,I Am Lorenzo,12,1,17,1,2,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R11,Il Silenzio,24,1,6,1,5,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R12,Illtakehimmyself,18,1,2,1,PU,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R13,Jolie Jewel,20,1,16,1,13,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R14,Kish Bank,7,1,15,1,PU,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R15,Minella Sixo,17,1,21,1,F,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R16,Miss Doyenne,13,1,10,1,F,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R17,Onethreefivenotout,22,1,7,1,PU,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R18,Patter Merchant,4,1,11,1,8,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R19,Raglan Road,3,1,20,1,PU,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R20,Rising Dust,11,1,9,1,PU,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R21,Rusty Harkness,10,1,8,1,1,STARTED,
+RL-20261229-leopardstown-1337,RL-20261229-leopardstown-1337-R22,Spellacy's Cross,25,1,14,1,12,STARTED,
+RL-20261229-leopardstown-1410,RL-20261229-leopardstown-1410-R01,Air Of Entitlement,4,1,6,1,5,STARTED,2.625
+RL-20261229-leopardstown-1410,RL-20261229-leopardstown-1410-R02,Ill Raise A Glass,5,1,7,1,7,STARTED,29.0
+RL-20261229-leopardstown-1410,RL-20261229-leopardstown-1410-R03,Majolique,2,1,3,1,1,STARTED,4.0
+RL-20261229-leopardstown-1410,RL-20261229-leopardstown-1410-R04,Millstream Lady,6,1,2,1,6,STARTED,13.0
+RL-20261229-leopardstown-1410,RL-20261229-leopardstown-1410-R05,Oldschool Outlaw,1,1,5,1,8,STARTED,4.333333333333333
+RL-20261229-leopardstown-1410,RL-20261229-leopardstown-1410-R06,Paul's Dream,7,1,1,1,3,STARTED,13.0
+RL-20261229-leopardstown-1410,RL-20261229-leopardstown-1410-R07,The Great Nudie,8,1,8,1,4,STARTED,41.0
+RL-20261229-leopardstown-1410,RL-20261229-leopardstown-1410-R08,Thisistheway,9,1,4,1,9,STARTED,11.0
+RL-20261229-leopardstown-1410,RL-20261229-leopardstown-1410-R09,Tountinna,3,1,9,1,2,STARTED,41.0
+RL-20261229-leopardstown-1440,RL-20261229-leopardstown-1440-R01,Casheldale Lad,1,1,3,1,5,STARTED,41.0
+RL-20261229-leopardstown-1440,RL-20261229-leopardstown-1440-R02,Glen Kiln,2,1,6,1,4,STARTED,51.0
+RL-20261229-leopardstown-1440,RL-20261229-leopardstown-1440-R03,Golden Ace,4,1,4,1,6,STARTED,13.0
+RL-20261229-leopardstown-1440,RL-20261229-leopardstown-1440-R04,Jade De Grugy,5,1,5,1,3,STARTED,29.0
+RL-20261229-leopardstown-1440,RL-20261229-leopardstown-1440-R05,Lossiemouth,6,1,1,1,1,STARTED,1.1428571428571428
+RL-20261229-leopardstown-1440,RL-20261229-leopardstown-1440-R06,Mange Tout,7,1,2,1,2,STARTED,19.0
+RL-20261229-leopardstown-1440,RL-20261229-leopardstown-1440-R07,William Munny,3,1,7,1,7,STARTED,23.0
+RL-20261229-leopardstown-1514,RL-20261229-leopardstown-1514-R01,Beckett Rock,4,1,1,1,9,STARTED,23.0
+RL-20261229-leopardstown-1514,RL-20261229-leopardstown-1514-R02,Blake,5,1,6,1,4,STARTED,13.0
+RL-20261229-leopardstown-1514,RL-20261229-leopardstown-1514-R03,Champagne Kid,13,1,14,1,PU,STARTED,23.0
+RL-20261229-leopardstown-1514,RL-20261229-leopardstown-1514-R04,Dream On Baby,9,1,15,1,3,STARTED,15.0
+RL-20261229-leopardstown-1514,RL-20261229-leopardstown-1514-R05,Ifiwerearichman,16,1,8,1,PU,STARTED,19.0
+RL-20261229-leopardstown-1514,RL-20261229-leopardstown-1514-R06,Jarrive de Mee,7,1,12,1,8,STARTED,13.0
+RL-20261229-leopardstown-1514,RL-20261229-leopardstown-1514-R07,Le Moulin Rouge,11,1,3,1,2,STARTED,6.5
+RL-20261229-leopardstown-1514,RL-20261229-leopardstown-1514-R08,Lieber Nicc,10,1,4,1,1,STARTED,6.5
+RL-20261229-leopardstown-1514,RL-20261229-leopardstown-1514-R09,Matt Connor,14,1,2,1,11,STARTED,13.0
+RL-20261229-leopardstown-1514,RL-20261229-leopardstown-1514-R10,Mister Pessimistic,15,1,13,1,PU,STARTED,12.0
+RL-20261229-leopardstown-1514,RL-20261229-leopardstown-1514-R11,Ol Man Dingle,6,1,10,1,6,STARTED,11.0
+RL-20261229-leopardstown-1514,RL-20261229-leopardstown-1514-R12,Ragmans Corner,8,1,5,1,7,STARTED,15.0
+RL-20261229-leopardstown-1514,RL-20261229-leopardstown-1514-R13,Riskaway,12,1,16,1,5,STARTED,29.0
+RL-20261229-leopardstown-1514,RL-20261229-leopardstown-1514-R14,Skylight Hustle,2,1,11,1,10,STARTED,6.5
+RL-20261229-leopardstown-1514,RL-20261229-leopardstown-1514-R15,The Passing Wife,3,1,7,1,PU,STARTED,10.0
+RL-20261229-leopardstown-1514,RL-20261229-leopardstown-1514-R16,Tinto De Verano,17,1,9,1,PU,STARTED,12.0
+RL-20261229-leopardstown-1544,RL-20261229-leopardstown-1544-R01,Aruntotheace,5,1,,1,4,STARTED,5.5
+RL-20261229-leopardstown-1544,RL-20261229-leopardstown-1544-R02,Ceasar's Ball,1,1,,1,1,STARTED,2.1
+RL-20261229-leopardstown-1544,RL-20261229-leopardstown-1544-R03,Golden Current,2,1,,1,2,STARTED,3.5
+RL-20261229-leopardstown-1544,RL-20261229-leopardstown-1544-R04,Kauto Kid,6,1,,1,RO,STARTED,9.0
+RL-20261229-leopardstown-1544,RL-20261229-leopardstown-1544-R05,Mhi Milani,3,1,,1,3,STARTED,23.0
+RL-20261229-leopardstown-1544,RL-20261229-leopardstown-1544-R06,Montyvango,7,1,,1,6,STARTED,81.0
+RL-20261229-leopardstown-1544,RL-20261229-leopardstown-1544-R07,Rockonfamouslee,4,1,,1,5,STARTED,29.0
+RL-20261229-limerick-1140,RL-20261229-limerick-1140-R01,Bower House Boy,1,1,6,1,2,STARTED,41.0
+RL-20261229-limerick-1140,RL-20261229-limerick-1140-R02,Cadoudal Saint,2,1,3,1,F,STARTED,11.0
+RL-20261229-limerick-1140,RL-20261229-limerick-1140-R03,Clough Clouds,3,1,,1,5,STARTED,4.5
+RL-20261229-limerick-1140,RL-20261229-limerick-1140-R04,Comeoutofthefog,4,1,,1,6,STARTED,29.0
+RL-20261229-limerick-1140,RL-20261229-limerick-1140-R05,Fortune Lad,5,1,3,1,1,STARTED,3.0
+RL-20261229-limerick-1140,RL-20261229-limerick-1140-R06,Hunt Away,6,1,1,1,UR,STARTED,2.875
+RL-20261229-limerick-1140,RL-20261229-limerick-1140-R07,Johnny K,7,1,,1,4,STARTED,12.0
+RL-20261229-limerick-1140,RL-20261229-limerick-1140-R08,Liscolman,8,1,,1,PU,STARTED,34.0
+RL-20261229-limerick-1140,RL-20261229-limerick-1140-R09,Nibbles,9,1,2,1,8,STARTED,41.0
+RL-20261229-limerick-1140,RL-20261229-limerick-1140-R10,Our Story,10,1,5,1,3,STARTED,51.0
+RL-20261229-limerick-1140,RL-20261229-limerick-1140-R11,Seventy Eight Team,13,1,9,1,PU,STARTED,81.0
+RL-20261229-limerick-1140,RL-20261229-limerick-1140-R12,Thetownilovedsowel,11,1,8,1,F,STARTED,81.0
+RL-20261229-limerick-1140,RL-20261229-limerick-1140-R13,Yewtree Hill,12,1,7,1,7,STARTED,26.0
+RL-20261229-limerick-1400,RL-20261229-limerick-1400-R01,Blue Train,5,1,2,1,4,STARTED,5.5
+RL-20261229-limerick-1400,RL-20261229-limerick-1400-R02,Harwa,3,1,6,1,1,STARTED,4.5
+RL-20261229-limerick-1400,RL-20261229-limerick-1400-R03,Johnny Rambo,6,1,7,1,6,STARTED,7.5
+RL-20261229-limerick-1400,RL-20261229-limerick-1400-R04,La Muleta,7,1,3,1,7,STARTED,21.0
+RL-20261229-limerick-1400,RL-20261229-limerick-1400-R05,Minella Boss,4,1,4,1,2,STARTED,11.0
+RL-20261229-limerick-1400,RL-20261229-limerick-1400-R06,Nicky Larson,8,1,5,1,3,STARTED,7.5
+RL-20261229-limerick-1400,RL-20261229-limerick-1400-R07,Ole Ole,1,1,1,1,5,STARTED,2.875
+RL-20261229-limerick-1430,RL-20261229-limerick-1430-R01,Colliers Quay,1,1,4,1,6,STARTED,10.0
+RL-20261229-limerick-1430,RL-20261229-limerick-1430-R02,Hello Jack,6,1,7,1,5,STARTED,26.0
+RL-20261229-limerick-1430,RL-20261229-limerick-1430-R03,Krabat,2,1,3,1,1,STARTED,3.75
+RL-20261229-limerick-1430,RL-20261229-limerick-1430-R04,Ludus Magnus,3,1,1,1,2,STARTED,3.25
+RL-20261229-limerick-1430,RL-20261229-limerick-1430-R05,The Night Agent,7,1,6,1,4,STARTED,26.0
+RL-20261229-limerick-1430,RL-20261229-limerick-1430-R06,The Stags,4,1,2,1,PU,STARTED,4.5
+RL-20261229-limerick-1430,RL-20261229-limerick-1430-R07,Tiger Twins,5,1,5,1,3,STARTED,5.5
+RL-20261229-limerick-1503,RL-20261229-limerick-1503-R01,A Poets Day Out,1,1,8,1,10,STARTED,201.0
+RL-20261229-limerick-1503,RL-20261229-limerick-1503-R02,Afondou,2,1,,1,PU,STARTED,151.0
+RL-20261229-limerick-1503,RL-20261229-limerick-1503-R03,Barrow Side Boy,3,1,7,1,2,STARTED,126.0
+RL-20261229-limerick-1503,RL-20261229-limerick-1503-R04,Dieux Diligence,5,1,3,1,1,STARTED,2.75
+RL-20261229-limerick-1503,RL-20261229-limerick-1503-R05,Dinner Dance,14,1,1,1,UR,STARTED,4.333333333333333
+RL-20261229-limerick-1503,RL-20261229-limerick-1503-R06,For My Lady,15,1,5,1,3,STARTED,6.0
+RL-20261229-limerick-1503,RL-20261229-limerick-1503-R07,Idaho Sunrise,6,1,6,1,8,STARTED,101.0
+RL-20261229-limerick-1503,RL-20261229-limerick-1503-R08,In Around Thehouse,7,1,4,1,6,STARTED,101.0
+RL-20261229-limerick-1503,RL-20261229-limerick-1503-R09,Its My Party,8,1,,1,PU,STARTED,101.0
+RL-20261229-limerick-1503,RL-20261229-limerick-1503-R10,Max The Lad,9,1,,1,9,STARTED,126.0
+RL-20261229-limerick-1503,RL-20261229-limerick-1503-R11,Pillars Presence,10,1,,1,5,STARTED,126.0
+RL-20261229-limerick-1503,RL-20261229-limerick-1503-R12,Pros And Cons,11,1,2,1,4,STARTED,8.0
+RL-20261229-limerick-1503,RL-20261229-limerick-1503-R13,Sumoscalier,12,1,,1,7,STARTED,41.0
+RL-20261229-limerick-1503,RL-20261229-limerick-1503-R14,Tomahawk Juke,13,1,,0,,NOT_IN_FINAL_STARTER_ROSTER,3.25
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R01,An Capaill Oir,1,1,16,1,PU,STARTED,101.0
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R02,Apples Delight,2,1,9,1,5,STARTED,6.5
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R03,Blueys Unicorse,3,1,5,1,4,STARTED,10.0
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R04,Coq Noir,4,1,13,1,3,STARTED,9.0
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R05,Cross Of Moanrue,5,1,2,1,6,STARTED,4.333333333333333
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R06,Days Go By,6,1,12,1,9,STARTED,11.0
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R07,Haydens Star,7,1,1,1,8,STARTED,51.0
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R08,Its My Twist,8,1,15,1,PU,STARTED,81.0
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R09,King Idaho,9,1,10,1,10,STARTED,11.0
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R10,Madison Twist,10,1,7,1,F,STARTED,26.0
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R11,Maganey,11,1,,1,PU,STARTED,9.5
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R12,Menez Are,12,1,3,0,,NOT_IN_FINAL_STARTER_ROSTER,15.0
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R13,Nothingtodowithyou,13,1,4,1,2,STARTED,6.0
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R14,Sea Swirl,17,1,11,1,11,STARTED,81.0
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R15,The Poitin Maker,14,1,14,1,PU,STARTED,81.0
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R16,Tommie K,15,1,8,1,7,STARTED,51.0
+RL-20261229-limerick-1533,RL-20261229-limerick-1533-R17,Whispered Verdict,16,1,6,1,1,STARTED,10.0
+RL-20261229-newbury-1210,RL-20261229-newbury-1210-R01,A Sight To Sea,1,1,3,1,5,STARTED,5.0
+RL-20261229-newbury-1210,RL-20261229-newbury-1210-R02,Lastbutnotleased,2,1,2,1,3,STARTED,5.5
+RL-20261229-newbury-1210,RL-20261229-newbury-1210-R03,Majisco,4,1,4,1,4,STARTED,34.0
+RL-20261229-newbury-1210,RL-20261229-newbury-1210-R04,River Kwai,3,1,1,1,1,STARTED,3.0
+RL-20261229-newbury-1210,RL-20261229-newbury-1210-R05,Too Soon,5,1,5,1,2,STARTED,2.875
+RL-20261229-newbury-1210,RL-20261229-newbury-1210-R06,Uda Man Dan,6,1,6,1,6,STARTED,101.0
+RL-20261229-newbury-1243,RL-20261229-newbury-1243-R01,Aj's Diamond,7,1,4,1,PU,STARTED,11.0
+RL-20261229-newbury-1243,RL-20261229-newbury-1243-R02,Beauty In The Park,11,1,6,1,2,STARTED,12.0
+RL-20261229-newbury-1243,RL-20261229-newbury-1243-R03,Fern Gully,2,1,8,1,4,STARTED,3.75
+RL-20261229-newbury-1243,RL-20261229-newbury-1243-R04,Hornica,5,1,5,1,7,STARTED,9.0
+RL-20261229-newbury-1243,RL-20261229-newbury-1243-R05,Just A Glance,3,1,1,1,5,STARTED,4.0
+RL-20261229-newbury-1243,RL-20261229-newbury-1243-R06,Lady Magic,6,1,2,1,1,STARTED,7.5
+RL-20261229-newbury-1243,RL-20261229-newbury-1243-R07,Love Sonnet,8,1,7,1,PU,STARTED,17.0
+RL-20261229-newbury-1243,RL-20261229-newbury-1243-R08,Miss Kingston,9,1,3,1,6,STARTED,10.0
+RL-20261229-newbury-1243,RL-20261229-newbury-1243-R09,Queenie St Clair,4,1,10,1,8,STARTED,34.0
+RL-20261229-newbury-1243,RL-20261229-newbury-1243-R10,Tenter Le Tout,1,1,9,1,3,STARTED,17.0
+RL-20261229-newbury-1315,RL-20261229-newbury-1315-R01,Cobbler's Boy,12,1,6,1,1,STARTED,23.0
+RL-20261229-newbury-1315,RL-20261229-newbury-1315-R02,Helnwein,2,1,2,1,5,STARTED,6.5
+RL-20261229-newbury-1315,RL-20261229-newbury-1315-R03,Jimbo Sport,9,1,11,1,10,STARTED,26.0
+RL-20261229-newbury-1315,RL-20261229-newbury-1315-R04,Kotmask,4,1,5,1,3,STARTED,13.0
+RL-20261229-newbury-1315,RL-20261229-newbury-1315-R05,Light Fandango,8,1,10,1,2,STARTED,15.0
+RL-20261229-newbury-1315,RL-20261229-newbury-1315-R06,Looping d'Arc,6,1,4,1,4,STARTED,3.75
+RL-20261229-newbury-1315,RL-20261229-newbury-1315-R07,Matiwo,10,1,7,1,6,STARTED,3.75
+RL-20261229-newbury-1315,RL-20261229-newbury-1315-R08,Rula Bula,5,1,1,1,PU,STARTED,9.0
+RL-20261229-newbury-1315,RL-20261229-newbury-1315-R09,Southoftheborder,3,1,3,1,8,STARTED,15.0
+RL-20261229-newbury-1315,RL-20261229-newbury-1315-R10,Stick With Me Sam,11,1,9,1,9,STARTED,41.0
+RL-20261229-newbury-1315,RL-20261229-newbury-1315-R11,Top Jimmy,7,1,8,1,7,STARTED,9.0
+RL-20261229-newbury-1350,RL-20261229-newbury-1350-R01,Kicour La,6,1,5,1,4,STARTED,6.5
+RL-20261229-newbury-1350,RL-20261229-newbury-1350-R02,Onewaywest,2,1,2,1,5,STARTED,17.0
+RL-20261229-newbury-1350,RL-20261229-newbury-1350-R03,Quay Item,4,1,1,1,1,STARTED,2.625
+RL-20261229-newbury-1350,RL-20261229-newbury-1350-R04,Quebecois,1,1,3,1,2,STARTED,5.0
+RL-20261229-newbury-1350,RL-20261229-newbury-1350-R05,Royal Rambler,5,1,4,1,3,STARTED,3.5
+RL-20261229-newbury-1422,RL-20261229-newbury-1422-R01,Diamond Ri,5,1,2,0,,NOT_IN_FINAL_STARTER_ROSTER,
+RL-20261229-newbury-1422,RL-20261229-newbury-1422-R02,Double Powerful,1,1,1,1,1,STARTED,
+RL-20261229-newbury-1422,RL-20261229-newbury-1422-R03,Henry's Friend,3,1,7,1,2,STARTED,
+RL-20261229-newbury-1422,RL-20261229-newbury-1422-R04,Jipcot,7,1,3,0,,NOT_IN_FINAL_STARTER_ROSTER,
+RL-20261229-newbury-1422,RL-20261229-newbury-1422-R05,King's Threshold,6,1,4,1,3,STARTED,
+RL-20261229-newbury-1422,RL-20261229-newbury-1422-R06,Laurens Bay,4,1,6,1,5,STARTED,
+RL-20261229-newbury-1422,RL-20261229-newbury-1422-R07,Outlaw Peter,2,1,5,1,4,STARTED,
+RL-20261229-newbury-1422,RL-20261229-newbury-1422-R08,Shannon Royale,9,1,8,0,,NOT_IN_FINAL_STARTER_ROSTER,
+RL-20261229-newbury-1457,RL-20261229-newbury-1457-R01,Diamond Street,1,1,5,1,2,STARTED,3.25
+RL-20261229-newbury-1457,RL-20261229-newbury-1457-R02,Fairy Park,10,1,3,1,3,STARTED,8.0
+RL-20261229-newbury-1457,RL-20261229-newbury-1457-R03,Farfromaway,2,1,10,1,4,STARTED,15.0
+RL-20261229-newbury-1457,RL-20261229-newbury-1457-R04,Ferocimo,3,1,1,1,6,STARTED,13.0
+RL-20261229-newbury-1457,RL-20261229-newbury-1457-R05,Lord Byron,4,1,9,1,PU,STARTED,51.0
+RL-20261229-newbury-1457,RL-20261229-newbury-1457-R06,Minella Premier,5,1,2,0,,NOT_IN_FINAL_STARTER_ROSTER,7.5
+RL-20261229-newbury-1457,RL-20261229-newbury-1457-R07,Smokehouse,6,1,6,1,1,STARTED,13.0
+RL-20261229-newbury-1457,RL-20261229-newbury-1457-R08,Stick To The Board,7,1,4,1,PU,STARTED,4.333333333333333
+RL-20261229-newbury-1457,RL-20261229-newbury-1457-R09,West Hill Verde,8,1,7,1,PU,STARTED,19.0
+RL-20261229-newbury-1457,RL-20261229-newbury-1457-R10,Woodstock Octo,9,1,8,1,5,STARTED,12.0
+RL-20261229-newbury-1530,RL-20261229-newbury-1530-R01,Beat The Bat,1,1,7,1,1,STARTED,12.0
+RL-20261229-newbury-1530,RL-20261229-newbury-1530-R02,Coolnav,9,1,3,1,7,STARTED,9.5
+RL-20261229-newbury-1530,RL-20261229-newbury-1530-R03,Court In The Act,7,1,12,1,6,STARTED,41.0
+RL-20261229-newbury-1530,RL-20261229-newbury-1530-R04,Don't Wind Me Up,13,1,10,1,8,STARTED,29.0
+RL-20261229-newbury-1530,RL-20261229-newbury-1530-R05,El Galactico,14,1,13,1,5,STARTED,29.0
+RL-20261229-newbury-1530,RL-20261229-newbury-1530-R06,Glen Road,12,1,5,1,9,STARTED,29.0
+RL-20261229-newbury-1530,RL-20261229-newbury-1530-R07,Green Hope,2,1,8,1,PU,STARTED,51.0
+RL-20261229-newbury-1530,RL-20261229-newbury-1530-R08,I'm A Lumberjack,8,1,6,1,F,STARTED,9.5
+RL-20261229-newbury-1530,RL-20261229-newbury-1530-R09,King of The Road,15,1,11,1,3,STARTED,13.0
+RL-20261229-newbury-1530,RL-20261229-newbury-1530-R10,Margaret's Legacy,3,1,9,1,10,STARTED,29.0
+RL-20261229-newbury-1530,RL-20261229-newbury-1530-R11,Red Acres Max,10,1,2,1,11,STARTED,4.333333333333333
+RL-20261229-newbury-1530,RL-20261229-newbury-1530-R12,Sappingirl,6,1,1,1,2,STARTED,2.875
+RL-20261229-newbury-1530,RL-20261229-newbury-1530-R13,Spirits Bay,5,1,4,1,4,STARTED,10.0
+RL-20261229-newbury-1530,RL-20261229-newbury-1530-R14,Zillow,11,1,14,1,PU,STARTED,34.0
+RL-20261229-wolverhampton-aw-1700,RL-20261229-wolverhampton-aw-1700-R01,Belle of Kt,5,1,4,1,2,STARTED,11.0
+RL-20261229-wolverhampton-aw-1700,RL-20261229-wolverhampton-aw-1700-R02,Crackergee,4,1,7,1,7,STARTED,8.5
+RL-20261229-wolverhampton-aw-1700,RL-20261229-wolverhampton-aw-1700-R03,Gaelic Approach,1,1,5,1,5,STARTED,6.0
+RL-20261229-wolverhampton-aw-1700,RL-20261229-wolverhampton-aw-1700-R04,Saxophonic,7,1,3,1,4,STARTED,4.333333333333333
+RL-20261229-wolverhampton-aw-1700,RL-20261229-wolverhampton-aw-1700-R05,Sycamore Gap,2,1,1,1,1,STARTED,3.5
+RL-20261229-wolverhampton-aw-1700,RL-20261229-wolverhampton-aw-1700-R06,Tortured Soul,3,1,2,1,6,STARTED,5.5
+RL-20261229-wolverhampton-aw-1700,RL-20261229-wolverhampton-aw-1700-R07,V Power,6,1,6,1,3,STARTED,17.0
+RL-20261229-wolverhampton-aw-1730,RL-20261229-wolverhampton-aw-1730-R01,Alfa Kellenic,1,1,1,1,2,STARTED,2.75
+RL-20261229-wolverhampton-aw-1730,RL-20261229-wolverhampton-aw-1730-R02,Another Abbot,2,1,4,1,3,STARTED,6.5
+RL-20261229-wolverhampton-aw-1730,RL-20261229-wolverhampton-aw-1730-R03,Atticum,5,1,2,1,1,STARTED,4.0
+RL-20261229-wolverhampton-aw-1730,RL-20261229-wolverhampton-aw-1730-R04,Betsen,6,1,6,1,4,STARTED,29.0
+RL-20261229-wolverhampton-aw-1730,RL-20261229-wolverhampton-aw-1730-R05,Nad Alshiba Green,3,1,5,1,5,STARTED,9.0
+RL-20261229-wolverhampton-aw-1730,RL-20261229-wolverhampton-aw-1730-R06,Tan Rapido,4,1,3,1,6,STARTED,5.0
+RL-20261229-wolverhampton-aw-1800,RL-20261229-wolverhampton-aw-1800-R01,Cosmocrat,10,1,8,1,5,STARTED,26.0
+RL-20261229-wolverhampton-aw-1800,RL-20261229-wolverhampton-aw-1800-R02,Go Go Girl,5,1,3,1,7,STARTED,8.0
+RL-20261229-wolverhampton-aw-1800,RL-20261229-wolverhampton-aw-1800-R03,Halliwell Stream,9,1,10,1,8,STARTED,23.0
+RL-20261229-wolverhampton-aw-1800,RL-20261229-wolverhampton-aw-1800-R04,Harry's Pop,1,1,4,1,4,STARTED,11.0
+RL-20261229-wolverhampton-aw-1800,RL-20261229-wolverhampton-aw-1800-R05,Iris Olivia,3,1,2,0,,NOT_IN_FINAL_STARTER_ROSTER,23.0
+RL-20261229-wolverhampton-aw-1800,RL-20261229-wolverhampton-aw-1800-R06,Laylaty,4,1,5,1,9,STARTED,41.0
+RL-20261229-wolverhampton-aw-1800,RL-20261229-wolverhampton-aw-1800-R07,Quantum Swift,7,1,6,1,6,STARTED,29.0
+RL-20261229-wolverhampton-aw-1800,RL-20261229-wolverhampton-aw-1800-R08,Raslan,2,1,7,1,1,STARTED,1.5333333333333334
+RL-20261229-wolverhampton-aw-1800,RL-20261229-wolverhampton-aw-1800-R09,Romeo Guest,8,1,9,1,3,STARTED,29.0
+RL-20261229-wolverhampton-aw-1800,RL-20261229-wolverhampton-aw-1800-R10,True Charm,6,1,1,1,2,STARTED,7.5
+RL-20261229-wolverhampton-aw-1830,RL-20261229-wolverhampton-aw-1830-R01,Big Money,2,1,2,1,4,STARTED,2.75
+RL-20261229-wolverhampton-aw-1830,RL-20261229-wolverhampton-aw-1830-R02,Ezenli,1,1,1,1,3,STARTED,4.0
+RL-20261229-wolverhampton-aw-1830,RL-20261229-wolverhampton-aw-1830-R03,Star Baby,4,1,3,1,2,STARTED,11.0
+RL-20261229-wolverhampton-aw-1830,RL-20261229-wolverhampton-aw-1830-R04,Veronique,5,1,4,1,1,STARTED,3.0
+RL-20261229-wolverhampton-aw-1830,RL-20261229-wolverhampton-aw-1830-R05,Win Or Lose,3,1,,1,5,STARTED,21.0
+RL-20261229-wolverhampton-aw-1900,RL-20261229-wolverhampton-aw-1900-R01,Cloud Summit,1,1,6,1,7,STARTED,4.5
+RL-20261229-wolverhampton-aw-1900,RL-20261229-wolverhampton-aw-1900-R02,Divine Concerto,11,1,10,1,10,STARTED,13.0
+RL-20261229-wolverhampton-aw-1900,RL-20261229-wolverhampton-aw-1900-R03,Hello You Ten,5,1,1,1,1,STARTED,8.0
+RL-20261229-wolverhampton-aw-1900,RL-20261229-wolverhampton-aw-1900-R04,Just Zain,8,1,8,1,5,STARTED,6.0
+RL-20261229-wolverhampton-aw-1900,RL-20261229-wolverhampton-aw-1900-R05,Magical Life,7,1,4,1,6,STARTED,15.0
+RL-20261229-wolverhampton-aw-1900,RL-20261229-wolverhampton-aw-1900-R06,Orfilia,4,1,2,1,3,STARTED,8.5
+RL-20261229-wolverhampton-aw-1900,RL-20261229-wolverhampton-aw-1900-R07,Percy Shaw,6,1,7,1,2,STARTED,23.0
+RL-20261229-wolverhampton-aw-1900,RL-20261229-wolverhampton-aw-1900-R08,Talora,10,1,11,1,8,STARTED,51.0
+RL-20261229-wolverhampton-aw-1900,RL-20261229-wolverhampton-aw-1900-R09,Ten of Clubs,9,1,9,1,4,STARTED,41.0
+RL-20261229-wolverhampton-aw-1900,RL-20261229-wolverhampton-aw-1900-R10,The Sergeon,2,1,5,1,11,STARTED,19.0
+RL-20261229-wolverhampton-aw-1900,RL-20261229-wolverhampton-aw-1900-R11,Yabreen,3,1,3,1,9,STARTED,3.5
+RL-20261229-wolverhampton-aw-1930,RL-20261229-wolverhampton-aw-1930-R01,Bridget's Baby,4,1,2,1,1,STARTED,5.5
+RL-20261229-wolverhampton-aw-1930,RL-20261229-wolverhampton-aw-1930-R02,Buraback,5,1,6,1,5,STARTED,17.0
+RL-20261229-wolverhampton-aw-1930,RL-20261229-wolverhampton-aw-1930-R03,Carefree Dream,2,1,4,1,6,STARTED,9.0
+RL-20261229-wolverhampton-aw-1930,RL-20261229-wolverhampton-aw-1930-R04,Kipp Kelly,6,1,5,1,3,STARTED,5.0
+RL-20261229-wolverhampton-aw-1930,RL-20261229-wolverhampton-aw-1930-R05,Macarone,3,1,3,1,4,STARTED,3.5
+RL-20261229-wolverhampton-aw-1930,RL-20261229-wolverhampton-aw-1930-R06,Shalaa Asker,1,1,1,1,2,STARTED,4.333333333333333
+RL-20261229-wolverhampton-aw-1930,RL-20261229-wolverhampton-aw-1930-R07,Washington Heir,7,1,7,1,7,STARTED,15.0
+RL-20261229-wolverhampton-aw-2000,RL-20261229-wolverhampton-aw-2000-R01,Brighton Beach,3,1,3,1,4,STARTED,7.5
+RL-20261229-wolverhampton-aw-2000,RL-20261229-wolverhampton-aw-2000-R02,Hasita,5,1,5,1,2,STARTED,4.5
+RL-20261229-wolverhampton-aw-2000,RL-20261229-wolverhampton-aw-2000-R03,Moonlit Surf,2,1,4,1,1,STARTED,8.5
+RL-20261229-wolverhampton-aw-2000,RL-20261229-wolverhampton-aw-2000-R04,Prima Bailarina,6,1,6,1,6,STARTED,23.0
+RL-20261229-wolverhampton-aw-2000,RL-20261229-wolverhampton-aw-2000-R05,Protectrix,4,1,2,1,5,STARTED,5.0
+RL-20261229-wolverhampton-aw-2000,RL-20261229-wolverhampton-aw-2000-R06,Wild Dahlia,1,1,1,1,3,STARTED,2.5
+RL-20261229-wolverhampton-aw-2030,RL-20261229-wolverhampton-aw-2030-R01,Cosmos Raj,3,1,3,1,6,STARTED,23.0
+RL-20261229-wolverhampton-aw-2030,RL-20261229-wolverhampton-aw-2030-R02,Epictetus,2,1,2,1,5,STARTED,6.5
+RL-20261229-wolverhampton-aw-2030,RL-20261229-wolverhampton-aw-2030-R03,King's Hand,1,1,1,1,4,STARTED,8.0
+RL-20261229-wolverhampton-aw-2030,RL-20261229-wolverhampton-aw-2030-R04,Lucky Luna,8,1,5,0,,NOT_IN_FINAL_STARTER_ROSTER,6.0
+RL-20261229-wolverhampton-aw-2030,RL-20261229-wolverhampton-aw-2030-R05,Mr Nugget,4,1,4,1,3,STARTED,5.5
+RL-20261229-wolverhampton-aw-2030,RL-20261229-wolverhampton-aw-2030-R06,Nada Two,6,1,6,1,2,STARTED,8.5
+RL-20261229-wolverhampton-aw-2030,RL-20261229-wolverhampton-aw-2030-R07,Oratorical,7,1,8,1,7,STARTED,6.0
+RL-20261229-wolverhampton-aw-2030,RL-20261229-wolverhampton-aw-2030-R08,Serious Look,5,1,7,1,1,STARTED,5.5
+RL-20261230-haydock-1215,RL-20261230-haydock-1215-R01,Aire Spray,3,1,3,1,F,STARTED,6.5
+RL-20261230-haydock-1215,RL-20261230-haydock-1215-R02,Biglesisback,5,1,1,1,6,STARTED,9.5
+RL-20261230-haydock-1215,RL-20261230-haydock-1215-R03,Clondaw Royale,8,1,8,1,PU,STARTED,10.0
+RL-20261230-haydock-1215,RL-20261230-haydock-1215-R04,Crack Ops,7,1,9,1,4,STARTED,6.5
+RL-20261230-haydock-1215,RL-20261230-haydock-1215-R05,Doctor Midas,9,1,6,1,3,STARTED,21.0
+RL-20261230-haydock-1215,RL-20261230-haydock-1215-R06,La Zoubida,2,1,7,1,BD,STARTED,8.0
+RL-20261230-haydock-1215,RL-20261230-haydock-1215-R07,Lost Frequencies,1,1,2,1,2,STARTED,5.0
+RL-20261230-haydock-1215,RL-20261230-haydock-1215-R08,Monaco Rules,6,1,5,1,5,STARTED,6.0
+RL-20261230-haydock-1215,RL-20261230-haydock-1215-R09,Supreme Force,4,1,4,1,1,STARTED,9.5
+RL-20261230-haydock-1245,RL-20261230-haydock-1245-R01,A Likeable Rogue,3,1,,1,3,STARTED,2.375
+RL-20261230-haydock-1245,RL-20261230-haydock-1245-R02,Abbey Farmer,2,1,7,1,9,STARTED,67.0
+RL-20261230-haydock-1245,RL-20261230-haydock-1245-R03,Brave Bard,4,1,,1,5,STARTED,21.0
+RL-20261230-haydock-1245,RL-20261230-haydock-1245-R04,Common People,5,1,6,1,12,STARTED,101.0
+RL-20261230-haydock-1245,RL-20261230-haydock-1245-R05,Cool Ocean,11,1,8,1,10,STARTED,151.0
+RL-20261230-haydock-1245,RL-20261230-haydock-1245-R06,Foxy In The Park,12,1,,1,6,STARTED,19.0
+RL-20261230-haydock-1245,RL-20261230-haydock-1245-R07,Littlebobbydazzler,6,1,3,1,2,STARTED,11.0
+RL-20261230-haydock-1245,RL-20261230-haydock-1245-R08,Lord des Fresnes,7,1,4,1,11,STARTED,101.0
+RL-20261230-haydock-1245,RL-20261230-haydock-1245-R09,Moonrise Monarch,8,1,5,1,7,STARTED,101.0
+RL-20261230-haydock-1245,RL-20261230-haydock-1245-R10,Musical Chairs,9,1,2,1,4,STARTED,9.5
+RL-20261230-haydock-1245,RL-20261230-haydock-1245-R11,Rockatansky,10,1,,1,8,STARTED,8.5
+RL-20261230-haydock-1245,RL-20261230-haydock-1245-R12,Twentysixsoldiers,1,1,1,1,1,STARTED,3.25
+RL-20261230-haydock-1315,RL-20261230-haydock-1315-R01,Blackthorn,2,1,,1,4,STARTED,34.0
+RL-20261230-haydock-1315,RL-20261230-haydock-1315-R02,Bump And Run,3,1,1,1,1,STARTED,1.8333333333333333
+RL-20261230-haydock-1315,RL-20261230-haydock-1315-R03,Fiery Logic,5,1,3,1,5,STARTED,12.0
+RL-20261230-haydock-1315,RL-20261230-haydock-1315-R04,Invino Honnetete,1,1,2,1,2,STARTED,3.25
+RL-20261230-haydock-1315,RL-20261230-haydock-1315-R05,Nichoir,6,1,4,1,3,STARTED,51.0
+RL-20261230-haydock-1315,RL-20261230-haydock-1315-R06,Nik Maraudeur,7,1,,0,,NOT_IN_FINAL_STARTER_ROSTER,7.5
+RL-20261230-haydock-1345,RL-20261230-haydock-1345-R01,Bo Cruz,11,1,9,1,5,STARTED,13.0
+RL-20261230-haydock-1345,RL-20261230-haydock-1345-R02,Heeztheboy,10,1,3,1,2,STARTED,5.5
+RL-20261230-haydock-1345,RL-20261230-haydock-1345-R03,Il Ridoto,2,1,11,1,8,STARTED,34.0
+RL-20261230-haydock-1345,RL-20261230-haydock-1345-R04,Luron d'Oudairies,8,1,6,1,F,STARTED,9.5
+RL-20261230-haydock-1345,RL-20261230-haydock-1345-R05,Modern Man,3,1,2,1,1,STARTED,3.25
+RL-20261230-haydock-1345,RL-20261230-haydock-1345-R06,Mount Tempest,4,1,10,1,PU,STARTED,81.0
+RL-20261230-haydock-1345,RL-20261230-haydock-1345-R07,Ned Tanner,7,1,5,1,6,STARTED,11.0
+RL-20261230-haydock-1345,RL-20261230-haydock-1345-R08,Rodney,1,1,7,1,PU,STARTED,12.0
+RL-20261230-haydock-1345,RL-20261230-haydock-1345-R09,The Dog Thief,6,1,4,1,7,STARTED,5.0
+RL-20261230-haydock-1345,RL-20261230-haydock-1345-R10,Walking On A Dream,5,1,1,1,3,STARTED,12.0
+RL-20261230-haydock-1345,RL-20261230-haydock-1345-R11,Yealand,9,1,8,1,4,STARTED,29.0
+RL-20261230-haydock-1418,RL-20261230-haydock-1418-R01,Green Book,1,1,5,1,UR,STARTED,15.0
+RL-20261230-haydock-1418,RL-20261230-haydock-1418-R02,Laganhill,2,1,8,1,3,STARTED,12.0
+RL-20261230-haydock-1418,RL-20261230-haydock-1418-R03,Largy Go,5,1,7,1,4,STARTED,4.5
+RL-20261230-haydock-1418,RL-20261230-haydock-1418-R04,President Scottie,6,1,1,1,5,STARTED,6.0
+RL-20261230-haydock-1418,RL-20261230-haydock-1418-R05,Roi du Risk,7,1,3,1,6,STARTED,5.0
+RL-20261230-haydock-1418,RL-20261230-haydock-1418-R06,Senator,9,1,2,1,1,STARTED,5.0
+RL-20261230-haydock-1418,RL-20261230-haydock-1418-R07,Skuna Bay,4,1,4,1,PU,STARTED,11.0
+RL-20261230-haydock-1418,RL-20261230-haydock-1418-R08,The Burren Man,8,1,6,1,2,STARTED,9.5
+RL-20261230-haydock-1453,RL-20261230-haydock-1453-R01,Art Decco,1,1,3,1,7,STARTED,23.0
+RL-20261230-haydock-1453,RL-20261230-haydock-1453-R02,Cadell,2,1,2,1,1,STARTED,26.0
+RL-20261230-haydock-1453,RL-20261230-haydock-1453-R03,Chase The Moon,11,1,7,1,8,STARTED,9.0
+RL-20261230-haydock-1453,RL-20261230-haydock-1453-R04,Egbert,5,1,13,1,F,STARTED,17.0
+RL-20261230-haydock-1453,RL-20261230-haydock-1453-R05,Famous Bridge,9,1,10,1,3,STARTED,15.0
+RL-20261230-haydock-1453,RL-20261230-haydock-1453-R06,Git Maker,3,1,12,1,PU,STARTED,11.0
+RL-20261230-haydock-1453,RL-20261230-haydock-1453-R07,Hawthorn Street,10,1,6,1,9,STARTED,4.5
+RL-20261230-haydock-1453,RL-20261230-haydock-1453-R08,Hillcrest,6,1,1,1,PU,STARTED,12.0
+RL-20261230-haydock-1453,RL-20261230-haydock-1453-R09,House of Habsburg,14,1,4,1,4,STARTED,6.0
+RL-20261230-haydock-1453,RL-20261230-haydock-1453-R10,Hudson de Grugy,7,1,8,1,PU,STARTED,26.0
+RL-20261230-haydock-1453,RL-20261230-haydock-1453-R11,I Wish You,13,1,11,1,5,STARTED,17.0
+RL-20261230-haydock-1453,RL-20261230-haydock-1453-R12,Jachar,4,1,15,1,PU,STARTED,34.0
+RL-20261230-haydock-1453,RL-20261230-haydock-1453-R13,Jupiter des Bordes,15,1,9,1,2,STARTED,6.5
+RL-20261230-haydock-1453,RL-20261230-haydock-1453-R14,Red Delta,12,1,14,1,6,STARTED,21.0
+RL-20261230-haydock-1453,RL-20261230-haydock-1453-R15,Val Dancer,8,1,5,1,PU,STARTED,10.0
+RL-20261230-haydock-1528,RL-20261230-haydock-1528-R01,Alsakib,4,1,5,1,6,STARTED,8.5
+RL-20261230-haydock-1528,RL-20261230-haydock-1528-R02,Bucephalus,2,1,7,1,2,STARTED,12.0
+RL-20261230-haydock-1528,RL-20261230-haydock-1528-R03,Carthusian,7,1,3,0,,NOT_IN_FINAL_STARTER_ROSTER,4.333333333333333
+RL-20261230-haydock-1528,RL-20261230-haydock-1528-R04,Ito Ditto,6,1,2,1,5,STARTED,8.0
+RL-20261230-haydock-1528,RL-20261230-haydock-1528-R05,Secret Vino,5,1,1,1,3,STARTED,5.0
+RL-20261230-haydock-1528,RL-20261230-haydock-1528-R06,Slugger,1,1,6,1,4,STARTED,26.0
+RL-20261230-haydock-1528,RL-20261230-haydock-1528-R07,Static,3,1,4,1,1,STARTED,2.875
+RL-20261230-newcastle-aw-1520,RL-20261230-newcastle-aw-1520-R01,Circle of Trust,6,1,5,1,4,STARTED,12.0
+RL-20261230-newcastle-aw-1520,RL-20261230-newcastle-aw-1520-R02,Clansman,2,1,2,1,6,STARTED,5.5
+RL-20261230-newcastle-aw-1520,RL-20261230-newcastle-aw-1520-R03,High Point,5,1,7,0,,NOT_IN_FINAL_STARTER_ROSTER,8.0
+RL-20261230-newcastle-aw-1520,RL-20261230-newcastle-aw-1520-R04,It's All About You,1,1,4,1,2,STARTED,17.0
+RL-20261230-newcastle-aw-1520,RL-20261230-newcastle-aw-1520-R05,Jujubella,4,1,3,1,5,STARTED,4.333333333333333
+RL-20261230-newcastle-aw-1520,RL-20261230-newcastle-aw-1520-R06,Titainium,7,1,6,1,3,STARTED,4.333333333333333
+RL-20261230-newcastle-aw-1520,RL-20261230-newcastle-aw-1520-R07,West Tyrone,3,1,1,1,1,STARTED,4.5
+RL-20261230-newcastle-aw-1555,RL-20261230-newcastle-aw-1555-R01,Bullrider,6,1,6,1,6,STARTED,41.0
+RL-20261230-newcastle-aw-1555,RL-20261230-newcastle-aw-1555-R02,Court Legend,8,1,8,1,3,STARTED,8.0
+RL-20261230-newcastle-aw-1555,RL-20261230-newcastle-aw-1555-R03,Friendly Force,4,1,4,1,8,STARTED,4.5
+RL-20261230-newcastle-aw-1555,RL-20261230-newcastle-aw-1555-R04,Huwa Baree,2,1,1,1,5,STARTED,8.5
+RL-20261230-newcastle-aw-1555,RL-20261230-newcastle-aw-1555-R05,Lion's Den,5,1,7,1,7,STARTED,13.0
+RL-20261230-newcastle-aw-1555,RL-20261230-newcastle-aw-1555-R06,Longshanks Luke,1,1,5,1,1,STARTED,7.5
+RL-20261230-newcastle-aw-1555,RL-20261230-newcastle-aw-1555-R07,Mad Jack,9,1,9,1,9,STARTED,51.0
+RL-20261230-newcastle-aw-1555,RL-20261230-newcastle-aw-1555-R08,One Flash,3,1,2,1,4,STARTED,4.5
+RL-20261230-newcastle-aw-1555,RL-20261230-newcastle-aw-1555-R09,Thai Ginger,7,1,3,1,2,STARTED,4.5
+RL-20261230-newcastle-aw-1625,RL-20261230-newcastle-aw-1625-R01,Achromat,1,1,2,1,3,STARTED,4.5
+RL-20261230-newcastle-aw-1625,RL-20261230-newcastle-aw-1625-R02,Arcella,2,1,,1,4,STARTED,4.0
+RL-20261230-newcastle-aw-1625,RL-20261230-newcastle-aw-1625-R03,Big Richard,3,1,3,1,5,STARTED,101.0
+RL-20261230-newcastle-aw-1625,RL-20261230-newcastle-aw-1625-R04,Kalyra,5,1,,1,2,STARTED,19.0
+RL-20261230-newcastle-aw-1625,RL-20261230-newcastle-aw-1625-R05,Miami To Ibiza,4,1,1,1,1,STARTED,1.8
+RL-20261230-newcastle-aw-1655,RL-20261230-newcastle-aw-1655-R01,Abruzzo Mia,10,1,10,1,4,STARTED,126.0
+RL-20261230-newcastle-aw-1655,RL-20261230-newcastle-aw-1655-R02,Atmosphere,8,1,3,1,1,STARTED,2.75
+RL-20261230-newcastle-aw-1655,RL-20261230-newcastle-aw-1655-R03,Benacre,7,1,7,1,3,STARTED,7.0
+RL-20261230-newcastle-aw-1655,RL-20261230-newcastle-aw-1655-R04,Bowfell,4,1,2,1,7,STARTED,21.0
+RL-20261230-newcastle-aw-1655,RL-20261230-newcastle-aw-1655-R05,Dagger Strike,6,1,6,1,9,STARTED,19.0
+RL-20261230-newcastle-aw-1655,RL-20261230-newcastle-aw-1655-R06,Flowstate,5,1,4,1,5,STARTED,11.0
+RL-20261230-newcastle-aw-1655,RL-20261230-newcastle-aw-1655-R07,Grand Traverse,1,1,9,1,2,STARTED,6.5
+RL-20261230-newcastle-aw-1655,RL-20261230-newcastle-aw-1655-R08,Hassaniya,11,1,12,1,12,STARTED,67.0
+RL-20261230-newcastle-aw-1655,RL-20261230-newcastle-aw-1655-R09,Jkr Cobbler,12,1,11,1,10,STARTED,67.0
+RL-20261230-newcastle-aw-1655,RL-20261230-newcastle-aw-1655-R10,Lord Capulet,3,1,1,1,6,STARTED,5.0
+RL-20261230-newcastle-aw-1655,RL-20261230-newcastle-aw-1655-R11,Packetofbiscuits,9,1,8,1,8,STARTED,15.0
+RL-20261230-newcastle-aw-1655,RL-20261230-newcastle-aw-1655-R12,Philanthropist,2,1,5,1,11,STARTED,11.0
+RL-20261230-newcastle-aw-1725,RL-20261230-newcastle-aw-1725-R01,Age of Baroque,3,1,4,1,4,STARTED,12.0
+RL-20261230-newcastle-aw-1725,RL-20261230-newcastle-aw-1725-R02,Bobby Joe Leg,2,1,6,1,8,STARTED,21.0
+RL-20261230-newcastle-aw-1725,RL-20261230-newcastle-aw-1725-R03,Concert Boy,5,1,3,1,2,STARTED,9.5
+RL-20261230-newcastle-aw-1725,RL-20261230-newcastle-aw-1725-R04,Front Gunner,6,1,7,1,3,STARTED,10.0
+RL-20261230-newcastle-aw-1725,RL-20261230-newcastle-aw-1725-R05,Joud,7,1,5,1,7,STARTED,34.0
+RL-20261230-newcastle-aw-1725,RL-20261230-newcastle-aw-1725-R06,Lorr's Girl,10,1,10,1,9,STARTED,19.0
+RL-20261230-newcastle-aw-1725,RL-20261230-newcastle-aw-1725-R07,Mythical Isle,1,1,1,1,1,STARTED,1.8
+RL-20261230-newcastle-aw-1725,RL-20261230-newcastle-aw-1725-R08,Saeculamation,8,1,8,1,5,STARTED,17.0
+RL-20261230-newcastle-aw-1725,RL-20261230-newcastle-aw-1725-R09,Sovereign Class,9,1,9,1,6,STARTED,41.0
+RL-20261230-newcastle-aw-1725,RL-20261230-newcastle-aw-1725-R10,Tomorrow Day,4,1,2,1,10,STARTED,9.0
+RL-20261230-newcastle-aw-1755,RL-20261230-newcastle-aw-1755-R01,Battle Borne,3,1,3,1,7,STARTED,3.5
+RL-20261230-newcastle-aw-1755,RL-20261230-newcastle-aw-1755-R02,Brave Empire,6,1,8,1,4,STARTED,15.0
+RL-20261230-newcastle-aw-1755,RL-20261230-newcastle-aw-1755-R03,Electric Avenue,2,1,2,1,6,STARTED,13.0
+RL-20261230-newcastle-aw-1755,RL-20261230-newcastle-aw-1755-R04,Marcello Si,10,1,10,1,10,STARTED,67.0
+RL-20261230-newcastle-aw-1755,RL-20261230-newcastle-aw-1755-R05,March Ahead,1,1,4,1,9,STARTED,13.0
+RL-20261230-newcastle-aw-1755,RL-20261230-newcastle-aw-1755-R06,Oscar's Sister,8,1,7,1,5,STARTED,23.0
+RL-20261230-newcastle-aw-1755,RL-20261230-newcastle-aw-1755-R07,Ottawa,5,1,5,1,2,STARTED,13.0
+RL-20261230-newcastle-aw-1755,RL-20261230-newcastle-aw-1755-R08,Pallas Lord,9,1,9,1,2,STARTED,12.0
+RL-20261230-newcastle-aw-1755,RL-20261230-newcastle-aw-1755-R09,Sanditon,7,1,6,1,8,STARTED,11.0
+RL-20261230-newcastle-aw-1755,RL-20261230-newcastle-aw-1755-R10,Tasever,4,1,1,1,1,STARTED,2.625
+RL-20261230-newcastle-aw-1825,RL-20261230-newcastle-aw-1825-R01,Eagle Thunder,7,1,7,1,6,STARTED,21.0
+RL-20261230-newcastle-aw-1825,RL-20261230-newcastle-aw-1825-R02,Ephron,5,1,6,1,1,STARTED,4.5
+RL-20261230-newcastle-aw-1825,RL-20261230-newcastle-aw-1825-R03,Fozzie,1,1,2,1,7,STARTED,29.0
+RL-20261230-newcastle-aw-1825,RL-20261230-newcastle-aw-1825-R04,Hilltop,3,1,4,1,4,STARTED,15.0
+RL-20261230-newcastle-aw-1825,RL-20261230-newcastle-aw-1825-R05,Keogie,2,1,1,1,5,STARTED,4.5
+RL-20261230-newcastle-aw-1825,RL-20261230-newcastle-aw-1825-R06,Paroda Diva,6,1,3,1,3,STARTED,6.0
+RL-20261230-newcastle-aw-1825,RL-20261230-newcastle-aw-1825-R07,You Sexy Thing,4,1,5,1,2,STARTED,2.625
+RL-20261230-newcastle-aw-1855,RL-20261230-newcastle-aw-1855-R01,Dicko The Legend,13,1,11,1,6,STARTED,26.0
+RL-20261230-newcastle-aw-1855,RL-20261230-newcastle-aw-1855-R02,Generous Rascal,5,1,4,1,5,STARTED,8.5
+RL-20261230-newcastle-aw-1855,RL-20261230-newcastle-aw-1855-R03,Jimmy Knocker,11,1,9,1,8,STARTED,10.0
+RL-20261230-newcastle-aw-1855,RL-20261230-newcastle-aw-1855-R04,Judgment Call,8,1,10,1,11,STARTED,67.0
+RL-20261230-newcastle-aw-1855,RL-20261230-newcastle-aw-1855-R05,Justmyluck,9,1,8,1,12,STARTED,11.0
+RL-20261230-newcastle-aw-1855,RL-20261230-newcastle-aw-1855-R06,Kats Bob,3,1,5,1,7,STARTED,12.0
+RL-20261230-newcastle-aw-1855,RL-20261230-newcastle-aw-1855-R07,Kimbara,7,1,6,1,13,STARTED,2.875
+RL-20261230-newcastle-aw-1855,RL-20261230-newcastle-aw-1855-R08,Massimo Blue,2,1,2,1,1,STARTED,7.0
+RL-20261230-newcastle-aw-1855,RL-20261230-newcastle-aw-1855-R09,Mattice,10,1,13,1,10,STARTED,21.0
+RL-20261230-newcastle-aw-1855,RL-20261230-newcastle-aw-1855-R10,Mythical Phoenix,1,1,3,1,2,STARTED,6.0
+RL-20261230-newcastle-aw-1855,RL-20261230-newcastle-aw-1855-R11,Ormolulu,6,1,7,1,9,STARTED,13.0
+RL-20261230-newcastle-aw-1855,RL-20261230-newcastle-aw-1855-R12,Tactical Blitz,12,1,12,1,4,STARTED,51.0
+RL-20261230-newcastle-aw-1855,RL-20261230-newcastle-aw-1855-R13,Yorkshire Glory,4,1,1,1,3,STARTED,41.0
+RL-20261230-newcastle-aw-1925,RL-20261230-newcastle-aw-1925-R01,Aspire To Glory,9,1,10,1,4,STARTED,7.0
+RL-20261230-newcastle-aw-1925,RL-20261230-newcastle-aw-1925-R02,Auntie Jo,8,1,9,1,1,STARTED,13.0
+RL-20261230-newcastle-aw-1925,RL-20261230-newcastle-aw-1925-R03,Believe In Lies,4,1,5,1,7,STARTED,19.0
+RL-20261230-newcastle-aw-1925,RL-20261230-newcastle-aw-1925-R04,Drish Samphire,5,1,4,1,11,STARTED,12.0
+RL-20261230-newcastle-aw-1925,RL-20261230-newcastle-aw-1925-R05,Heathers Feather,10,1,11,1,6,STARTED,8.5
+RL-20261230-newcastle-aw-1925,RL-20261230-newcastle-aw-1925-R06,Lord Abama,1,1,1,1,2,STARTED,3.25
+RL-20261230-newcastle-aw-1925,RL-20261230-newcastle-aw-1925-R07,Orbital Chime,6,1,7,1,3,STARTED,34.0
+RL-20261230-newcastle-aw-1925,RL-20261230-newcastle-aw-1925-R08,Park Lane Penny,7,1,8,1,13,STARTED,19.0
+RL-20261230-newcastle-aw-1925,RL-20261230-newcastle-aw-1925-R09,Penny Mountain,12,1,12,1,9,STARTED,41.0
+RL-20261230-newcastle-aw-1925,RL-20261230-newcastle-aw-1925-R10,Siviez,14,1,14,1,8,STARTED,29.0
+RL-20261230-newcastle-aw-1925,RL-20261230-newcastle-aw-1925-R11,Teddy Shaw,2,1,2,1,5,STARTED,6.0
+RL-20261230-newcastle-aw-1925,RL-20261230-newcastle-aw-1925-R12,Tickets,13,1,6,1,10,STARTED,9.5
+RL-20261230-newcastle-aw-1925,RL-20261230-newcastle-aw-1925-R13,Wait For It,11,1,13,1,14,STARTED,41.0
+RL-20261230-newcastle-aw-1925,RL-20261230-newcastle-aw-1925-R14,Winter Crown,3,1,3,1,12,STARTED,11.0
+RL-20261230-taunton-1230,RL-20261230-taunton-1230-R01,Abdulhamid,3,1,9,1,F,STARTED,29.0
+RL-20261230-taunton-1230,RL-20261230-taunton-1230-R02,Accelereight,4,1,10,1,10,STARTED,81.0
+RL-20261230-taunton-1230,RL-20261230-taunton-1230-R03,Gypsy Beat,1,1,1,1,5,STARTED,3.75
+RL-20261230-taunton-1230,RL-20261230-taunton-1230-R04,Hey Stella,13,1,11,1,8,STARTED,151.0
+RL-20261230-taunton-1230,RL-20261230-taunton-1230-R05,Mick The Hat,5,1,12,1,9,STARTED,251.0
+RL-20261230-taunton-1230,RL-20261230-taunton-1230-R06,Mississippi Shine,6,1,,1,7,STARTED,8.0
+RL-20261230-taunton-1230,RL-20261230-taunton-1230-R07,Nicomede,7,1,4,1,3,STARTED,13.0
+RL-20261230-taunton-1230,RL-20261230-taunton-1230-R08,Pantile's Gift,8,1,6,1,4,STARTED,12.0
+RL-20261230-taunton-1230,RL-20261230-taunton-1230-R09,Pass The Buck,9,1,2,1,1,STARTED,3.25
+RL-20261230-taunton-1230,RL-20261230-taunton-1230-R10,Plan C,10,1,7,1,6,STARTED,29.0
+RL-20261230-taunton-1230,RL-20261230-taunton-1230-R11,Poetry of Time,2,1,3,1,PU,STARTED,6.5
+RL-20261230-taunton-1230,RL-20261230-taunton-1230-R12,Valpovo,11,1,5,1,2,STARTED,15.0
+RL-20261230-taunton-1230,RL-20261230-taunton-1230-R13,Yo Soy,12,1,8,1,UR,STARTED,15.0
+RL-20261230-taunton-1300,RL-20261230-taunton-1300-R01,Baddy Wood,3,1,3,1,6,STARTED,7.0
+RL-20261230-taunton-1300,RL-20261230-taunton-1300-R02,He's Happy,4,1,,1,PU,STARTED,126.0
+RL-20261230-taunton-1300,RL-20261230-taunton-1300-R03,Honest John,5,1,10,1,11,STARTED,151.0
+RL-20261230-taunton-1300,RL-20261230-taunton-1300-R04,Just Billy,6,1,,0,,NOT_IN_FINAL_STARTER_ROSTER,34.0
+RL-20261230-taunton-1300,RL-20261230-taunton-1300-R05,Le Cold Grey,7,1,4,1,3,STARTED,10.0
+RL-20261230-taunton-1300,RL-20261230-taunton-1300-R06,Moore Brion,1,1,2,1,1,STARTED,1.6153846153846154
+RL-20261230-taunton-1300,RL-20261230-taunton-1300-R07,Queen Alice,13,1,8,1,8,STARTED,17.0
+RL-20261230-taunton-1300,RL-20261230-taunton-1300-R08,Red Wine Supernova,14,1,6,1,9,STARTED,101.0
+RL-20261230-taunton-1300,RL-20261230-taunton-1300-R09,Savvy Stellar,8,1,5,1,7,STARTED,126.0
+RL-20261230-taunton-1300,RL-20261230-taunton-1300-R10,Skeeter Rock,2,1,1,1,2,STARTED,4.333333333333333
+RL-20261230-taunton-1300,RL-20261230-taunton-1300-R11,Soldier In Defence,9,1,9,1,10,STARTED,201.0
+RL-20261230-taunton-1300,RL-20261230-taunton-1300-R12,Tayant Blue,10,1,,1,4,STARTED,67.0
+RL-20261230-taunton-1300,RL-20261230-taunton-1300-R13,Trooper Bisdee,11,1,,1,5,STARTED,17.0
+RL-20261230-taunton-1300,RL-20261230-taunton-1300-R14,West End Jeff,12,1,7,1,12,STARTED,201.0
+RL-20261230-taunton-1330,RL-20261230-taunton-1330-R01,Get In Order,6,1,6,1,PU,STARTED,15.0
+RL-20261230-taunton-1330,RL-20261230-taunton-1330-R02,Havefunontherun,4,1,2,1,F,STARTED,4.0
+RL-20261230-taunton-1330,RL-20261230-taunton-1330-R03,Ignore The Door,3,1,1,1,1,STARTED,5.5
+RL-20261230-taunton-1330,RL-20261230-taunton-1330-R04,No Boundaries,5,1,5,1,4,STARTED,3.0
+RL-20261230-taunton-1330,RL-20261230-taunton-1330-R05,Noble Blue,2,1,4,1,2,STARTED,6.0
+RL-20261230-taunton-1330,RL-20261230-taunton-1330-R06,Patriotik,1,1,3,1,3,STARTED,8.5
+RL-20261230-taunton-1400,RL-20261230-taunton-1400-R01,Babs,1,1,1,1,3,STARTED,12.0
+RL-20261230-taunton-1400,RL-20261230-taunton-1400-R02,Kamille Au Kanada,3,1,2,1,5,STARTED,4.5
+RL-20261230-taunton-1400,RL-20261230-taunton-1400-R03,Marvelous Dragones,4,1,6,1,PU,STARTED,101.0
+RL-20261230-taunton-1400,RL-20261230-taunton-1400-R04,Mets Ta Ceinture,5,1,4,1,1,STARTED,1.6153846153846154
+RL-20261230-taunton-1400,RL-20261230-taunton-1400-R05,Our Peggy,6,1,3,1,4,STARTED,6.0
+RL-20261230-taunton-1400,RL-20261230-taunton-1400-R06,Sorgean,7,1,5,1,2,STARTED,41.0
+RL-20261230-taunton-1435,RL-20261230-taunton-1435-R01,Absolut Grey,15,1,14,1,PU,STARTED,
+RL-20261230-taunton-1435,RL-20261230-taunton-1435-R02,An Buachaill Rua,10,1,8,1,7,STARTED,
+RL-20261230-taunton-1435,RL-20261230-taunton-1435-R03,Ashdown Forest,5,1,3,1,PU,STARTED,
+RL-20261230-taunton-1435,RL-20261230-taunton-1435-R04,Ashpriors,12,1,13,1,8,STARTED,
+RL-20261230-taunton-1435,RL-20261230-taunton-1435-R05,Charlies Jetaway,13,1,10,1,PU,STARTED,
+RL-20261230-taunton-1435,RL-20261230-taunton-1435-R06,Cooler Than Me,1,1,1,1,2,STARTED,
+RL-20261230-taunton-1435,RL-20261230-taunton-1435-R07,Dalcassian Girl,14,1,4,1,3,STARTED,
+RL-20261230-taunton-1435,RL-20261230-taunton-1435-R08,Golden Wings,7,1,11,1,5,STARTED,
+RL-20261230-taunton-1435,RL-20261230-taunton-1435-R09,Lady Kluck,8,1,9,1,6,STARTED,
+RL-20261230-taunton-1435,RL-20261230-taunton-1435-R10,Ocean Walz,11,1,6,1,11,STARTED,
+RL-20261230-taunton-1435,RL-20261230-taunton-1435-R11,Sky Blue Ribbon,6,1,7,1,10,STARTED,
+RL-20261230-taunton-1435,RL-20261230-taunton-1435-R12,Super Saint,4,1,12,1,9,STARTED,
+RL-20261230-taunton-1435,RL-20261230-taunton-1435-R13,Tracking Treasure,9,1,5,1,4,STARTED,
+RL-20261230-taunton-1435,RL-20261230-taunton-1435-R14,Ugo Bingo,3,1,2,1,1,STARTED,
+RL-20261230-taunton-1510,RL-20261230-taunton-1510-R01,Anytrixwilldo,2,1,4,1,1,STARTED,12.0
+RL-20261230-taunton-1510,RL-20261230-taunton-1510-R02,Carrigmoorna Rowan,3,1,3,1,PU,STARTED,5.0
+RL-20261230-taunton-1510,RL-20261230-taunton-1510-R03,Deadly Missile,8,1,10,1,PU,STARTED,29.0
+RL-20261230-taunton-1510,RL-20261230-taunton-1510-R04,Jukebox d'Eddy,5,1,2,1,4,STARTED,3.75
+RL-20261230-taunton-1510,RL-20261230-taunton-1510-R05,Kayf Baha,10,1,7,1,2,STARTED,19.0
+RL-20261230-taunton-1510,RL-20261230-taunton-1510-R06,Kit's Coty,6,1,6,1,3,STARTED,7.5
+RL-20261230-taunton-1510,RL-20261230-taunton-1510-R07,Lady Pacifico,9,1,7,1,PU,STARTED,34.0
+RL-20261230-taunton-1510,RL-20261230-taunton-1510-R08,Mahler Moon,1,1,5,1,PU,STARTED,8.0
+RL-20261230-taunton-1510,RL-20261230-taunton-1510-R09,Royal Time,4,1,1,1,5,STARTED,9.0
+RL-20261230-taunton-1510,RL-20261230-taunton-1510-R10,U Asking Me,7,1,9,1,PU,STARTED,7.0
+RL-20261230-taunton-1545,RL-20261230-taunton-1545-R01,Clear Storm,7,1,7,1,4,STARTED,9.0
+RL-20261230-taunton-1545,RL-20261230-taunton-1545-R02,Colonel Nelson,5,1,3,1,PU,STARTED,19.0
+RL-20261230-taunton-1545,RL-20261230-taunton-1545-R03,Gold Cast,3,1,6,1,PU,STARTED,17.0
+RL-20261230-taunton-1545,RL-20261230-taunton-1545-R04,Poet Laureate,2,1,4,1,1,STARTED,3.0
+RL-20261230-taunton-1545,RL-20261230-taunton-1545-R05,Siam Park,4,1,1,1,PU,STARTED,6.0
+RL-20261230-taunton-1545,RL-20261230-taunton-1545-R06,Son of Hypnos,6,1,5,1,3,STARTED,10.0
+RL-20261230-taunton-1545,RL-20261230-taunton-1545-R07,Walkadina,1,1,2,1,2,STARTED,3.0
+RL-20261231-lingfield-aw-1110,RL-20261231-lingfield-aw-1110-R01,Amber Honey,12,1,11,1,11,STARTED,
+RL-20261231-lingfield-aw-1110,RL-20261231-lingfield-aw-1110-R02,Cephalus,7,1,9,1,6,STARTED,
+RL-20261231-lingfield-aw-1110,RL-20261231-lingfield-aw-1110-R03,Chapman's Peak,4,1,2,1,4,STARTED,
+RL-20261231-lingfield-aw-1110,RL-20261231-lingfield-aw-1110-R04,Dark Brunette,8,1,10,1,2,STARTED,
+RL-20261231-lingfield-aw-1110,RL-20261231-lingfield-aw-1110-R05,Ernie McCrew,9,1,7,1,9,STARTED,
+RL-20261231-lingfield-aw-1110,RL-20261231-lingfield-aw-1110-R06,Penfolds Grange,5,1,5,1,5,STARTED,
+RL-20261231-lingfield-aw-1110,RL-20261231-lingfield-aw-1110-R07,Pimentel,11,1,8,1,10,STARTED,
+RL-20261231-lingfield-aw-1110,RL-20261231-lingfield-aw-1110-R08,Pints In Peace,2,1,3,1,8,STARTED,
+RL-20261231-lingfield-aw-1110,RL-20261231-lingfield-aw-1110-R09,Rey de La Batalla,1,1,4,1,12,STARTED,
+RL-20261231-lingfield-aw-1110,RL-20261231-lingfield-aw-1110-R10,Thiscouldbefun,6,1,6,1,7,STARTED,
+RL-20261231-lingfield-aw-1110,RL-20261231-lingfield-aw-1110-R11,Viviana,10,1,12,1,3,STARTED,
+RL-20261231-lingfield-aw-1110,RL-20261231-lingfield-aw-1110-R12,Yehudi,3,1,1,1,1,STARTED,
+RL-20261231-lingfield-aw-1140,RL-20261231-lingfield-aw-1140-R01,At My Expense,1,1,7,1,5,STARTED,
+RL-20261231-lingfield-aw-1140,RL-20261231-lingfield-aw-1140-R02,Gilded Outlaw,2,1,,0,,NOT_IN_FINAL_STARTER_ROSTER,
+RL-20261231-lingfield-aw-1140,RL-20261231-lingfield-aw-1140-R03,Monee Talks,3,1,5,1,8,STARTED,
+RL-20261231-lingfield-aw-1140,RL-20261231-lingfield-aw-1140-R04,Moto Toto,4,1,,1,7,STARTED,
+RL-20261231-lingfield-aw-1140,RL-20261231-lingfield-aw-1140-R05,On The Queue Tee,8,1,3,1,3,STARTED,
+RL-20261231-lingfield-aw-1140,RL-20261231-lingfield-aw-1140-R06,Paddy Cool,5,1,4,1,6,STARTED,
+RL-20261231-lingfield-aw-1140,RL-20261231-lingfield-aw-1140-R07,Potters Liberty,6,1,6,1,4,STARTED,
+RL-20261231-lingfield-aw-1140,RL-20261231-lingfield-aw-1140-R08,Sand On The Run,9,1,2,1,2,STARTED,
+RL-20261231-lingfield-aw-1140,RL-20261231-lingfield-aw-1140-R09,Tribe,7,1,1,1,1,STARTED,
+RL-20261231-lingfield-aw-1215,RL-20261231-lingfield-aw-1215-R01,Combustion,5,1,4,1,1,STARTED,
+RL-20261231-lingfield-aw-1215,RL-20261231-lingfield-aw-1215-R02,Methgal,3,1,1,1,2,STARTED,
+RL-20261231-lingfield-aw-1215,RL-20261231-lingfield-aw-1215-R03,Ribchestina,6,1,6,1,6,STARTED,
+RL-20261231-lingfield-aw-1215,RL-20261231-lingfield-aw-1215-R04,Seven Questions,1,1,2,1,4,STARTED,
+RL-20261231-lingfield-aw-1215,RL-20261231-lingfield-aw-1215-R05,Star Chorus,4,1,5,1,3,STARTED,
+RL-20261231-lingfield-aw-1215,RL-20261231-lingfield-aw-1215-R06,Tyger Bay,2,1,3,1,5,STARTED,
+RL-20261231-lingfield-aw-1250,RL-20261231-lingfield-aw-1250-R01,Bacha,1,1,2,1,1,STARTED,
+RL-20261231-lingfield-aw-1250,RL-20261231-lingfield-aw-1250-R02,Bellatina,5,1,7,1,2,STARTED,
+RL-20261231-lingfield-aw-1250,RL-20261231-lingfield-aw-1250-R03,Birkacre Brow,3,1,3,1,9,STARTED,
+RL-20261231-lingfield-aw-1250,RL-20261231-lingfield-aw-1250-R04,Enamored,4,1,5,1,6,STARTED,
+RL-20261231-lingfield-aw-1250,RL-20261231-lingfield-aw-1250-R05,Madeleine,7,1,4,1,3,STARTED,
+RL-20261231-lingfield-aw-1250,RL-20261231-lingfield-aw-1250-R06,Naval Cop,8,1,8,1,7,STARTED,
+RL-20261231-lingfield-aw-1250,RL-20261231-lingfield-aw-1250-R07,Urumita,2,1,1,1,4,STARTED,
+RL-20261231-lingfield-aw-1250,RL-20261231-lingfield-aw-1250-R08,Ventura Power,9,1,9,1,8,STARTED,
+RL-20261231-lingfield-aw-1250,RL-20261231-lingfield-aw-1250-R09,Wopbopaloomop,6,1,6,1,5,STARTED,
+RL-20261231-lingfield-aw-1325,RL-20261231-lingfield-aw-1325-R01,Abrahamsen,4,1,2,1,1,STARTED,
+RL-20261231-lingfield-aw-1325,RL-20261231-lingfield-aw-1325-R02,Always Something,1,1,,1,5,STARTED,
+RL-20261231-lingfield-aw-1325,RL-20261231-lingfield-aw-1325-R03,D Day Szabo,9,1,,1,4,STARTED,
+RL-20261231-lingfield-aw-1325,RL-20261231-lingfield-aw-1325-R04,Glimmer,3,1,5,1,2,STARTED,
+RL-20261231-lingfield-aw-1325,RL-20261231-lingfield-aw-1325-R05,Holy Roman Star,10,1,3,1,9,STARTED,
+RL-20261231-lingfield-aw-1325,RL-20261231-lingfield-aw-1325-R06,Itsallaboutcharlie,5,1,,1,8,STARTED,
+RL-20261231-lingfield-aw-1325,RL-20261231-lingfield-aw-1325-R07,Leo Cee,6,1,1,1,6,STARTED,
+RL-20261231-lingfield-aw-1325,RL-20261231-lingfield-aw-1325-R08,Pitcairn Island,7,1,4,1,3,STARTED,
+RL-20261231-lingfield-aw-1325,RL-20261231-lingfield-aw-1325-R09,Prince Lucifer,8,1,,1,7,STARTED,
+RL-20261231-lingfield-aw-1400,RL-20261231-lingfield-aw-1400-R01,Bizzo Flavin,1,1,5,1,5,STARTED,
+RL-20261231-lingfield-aw-1400,RL-20261231-lingfield-aw-1400-R02,Blue Russian,2,1,,1,8,STARTED,
+RL-20261231-lingfield-aw-1400,RL-20261231-lingfield-aw-1400-R03,Danebury Rose,9,1,2,1,7,STARTED,
+RL-20261231-lingfield-aw-1400,RL-20261231-lingfield-aw-1400-R04,Glory Bound,6,1,4,1,6,STARTED,
+RL-20261231-lingfield-aw-1400,RL-20261231-lingfield-aw-1400-R05,Heart of Glass,7,1,3,1,1,STARTED,
+RL-20261231-lingfield-aw-1400,RL-20261231-lingfield-aw-1400-R06,Macau,3,1,1,1,3,STARTED,
+RL-20261231-lingfield-aw-1400,RL-20261231-lingfield-aw-1400-R07,Quai Louis,8,1,6,1,4,STARTED,
+RL-20261231-lingfield-aw-1400,RL-20261231-lingfield-aw-1400-R08,Southbound Again,4,1,7,1,10,STARTED,
+RL-20261231-lingfield-aw-1400,RL-20261231-lingfield-aw-1400-R09,Speed Basilica,5,1,9,1,2,STARTED,
+RL-20261231-lingfield-aw-1400,RL-20261231-lingfield-aw-1400-R10,Tizeye,10,1,8,1,9,STARTED,
+RL-20261231-lingfield-aw-1435,RL-20261231-lingfield-aw-1435-R01,Brosay,3,1,6,1,2,STARTED,
+RL-20261231-lingfield-aw-1435,RL-20261231-lingfield-aw-1435-R02,Giorgio M,6,1,4,1,4,STARTED,
+RL-20261231-lingfield-aw-1435,RL-20261231-lingfield-aw-1435-R03,Night Storm,2,1,1,1,6,STARTED,
+RL-20261231-lingfield-aw-1435,RL-20261231-lingfield-aw-1435-R04,On The Inlet,1,1,2,1,1,STARTED,
+RL-20261231-lingfield-aw-1435,RL-20261231-lingfield-aw-1435-R05,One More,4,1,5,1,5,STARTED,
+RL-20261231-lingfield-aw-1435,RL-20261231-lingfield-aw-1435-R06,Reciprocated,5,1,3,1,3,STARTED,
+RL-20261231-lingfield-aw-1510,RL-20261231-lingfield-aw-1510-R01,All You Can Be,5,1,3,1,3,STARTED,
+RL-20261231-lingfield-aw-1510,RL-20261231-lingfield-aw-1510-R02,Birthday Angel,7,1,7,1,5,STARTED,
+RL-20261231-lingfield-aw-1510,RL-20261231-lingfield-aw-1510-R03,Colonnade,6,1,6,1,4,STARTED,
+RL-20261231-lingfield-aw-1510,RL-20261231-lingfield-aw-1510-R04,El Ra'ady,2,1,5,1,1,STARTED,
+RL-20261231-lingfield-aw-1510,RL-20261231-lingfield-aw-1510-R05,Shah,1,1,4,1,6,STARTED,
+RL-20261231-lingfield-aw-1510,RL-20261231-lingfield-aw-1510-R06,Suddenly I See,4,1,2,1,2,STARTED,
+RL-20261231-lingfield-aw-1510,RL-20261231-lingfield-aw-1510-R07,Velvet Vega,3,1,1,1,7,STARTED,
+RL-20261231-lingfield-aw-1540,RL-20261231-lingfield-aw-1540-R01,Circle of Secrets,13,1,12,1,3,STARTED,
+RL-20261231-lingfield-aw-1540,RL-20261231-lingfield-aw-1540-R02,Enough Already,6,1,6,1,5,STARTED,
+RL-20261231-lingfield-aw-1540,RL-20261231-lingfield-aw-1540-R03,Hexagonal,1,1,4,1,10,STARTED,
+RL-20261231-lingfield-aw-1540,RL-20261231-lingfield-aw-1540-R04,Kathleen Mary,4,1,5,1,1,STARTED,
+RL-20261231-lingfield-aw-1540,RL-20261231-lingfield-aw-1540-R05,Knight of Storms,11,1,10,1,PU,STARTED,
+RL-20261231-lingfield-aw-1540,RL-20261231-lingfield-aw-1540-R06,Kurios Lady,2,1,2,1,UR,STARTED,
+RL-20261231-lingfield-aw-1540,RL-20261231-lingfield-aw-1540-R07,Lady McC,9,1,11,1,8,STARTED,
+RL-20261231-lingfield-aw-1540,RL-20261231-lingfield-aw-1540-R08,Paniolo Creek,7,1,9,1,7,STARTED,
+RL-20261231-lingfield-aw-1540,RL-20261231-lingfield-aw-1540-R09,Pitney,10,1,7,1,6,STARTED,
+RL-20261231-lingfield-aw-1540,RL-20261231-lingfield-aw-1540-R10,Thundering Breeze,12,1,3,1,4,STARTED,
+RL-20261231-lingfield-aw-1540,RL-20261231-lingfield-aw-1540-R11,Upsomdowns,5,1,1,1,2,STARTED,
+RL-20261231-lingfield-aw-1540,RL-20261231-lingfield-aw-1540-R12,Wind Summer,8,1,8,1,9,STARTED,
+RL-20261231-punchestown-1221,RL-20261231-punchestown-1221-R01,Bally Free,1,1,,1,9,STARTED,19.0
+RL-20261231-punchestown-1221,RL-20261231-punchestown-1221-R02,Barnahash Mason,2,1,,1,5,STARTED,11.0
+RL-20261231-punchestown-1221,RL-20261231-punchestown-1221-R03,Built By Ballymore,3,1,2,1,7,STARTED,5.5
+RL-20261231-punchestown-1221,RL-20261231-punchestown-1221-R04,Espresso Milan,4,1,4,1,6,STARTED,9.0
+RL-20261231-punchestown-1221,RL-20261231-punchestown-1221-R05,Farnahoe Rebel,5,1,,1,PU,STARTED,126.0
+RL-20261231-punchestown-1221,RL-20261231-punchestown-1221-R06,Largy Hill,8,1,3,1,2,STARTED,4.0
+RL-20261231-punchestown-1221,RL-20261231-punchestown-1221-R07,Melbourne Shamrock,9,1,5,1,4,STARTED,41.0
+RL-20261231-punchestown-1221,RL-20261231-punchestown-1221-R08,Son Of Anarchy,10,1,6,1,8,STARTED,81.0
+RL-20261231-punchestown-1221,RL-20261231-punchestown-1221-R09,Sounds Victorius,11,1,,1,3,STARTED,11.0
+RL-20261231-punchestown-1221,RL-20261231-punchestown-1221-R10,Spinningayarn,12,1,1,1,1,STARTED,2.625
+RL-20261231-punchestown-1256,RL-20261231-punchestown-1256-R01,Battle Of Mirbat,6,1,6,1,8,STARTED,29.0
+RL-20261231-punchestown-1256,RL-20261231-punchestown-1256-R02,Begorra Man,1,1,13,1,PU,STARTED,4.0
+RL-20261231-punchestown-1256,RL-20261231-punchestown-1256-R03,Clonmeen,5,1,5,1,7,STARTED,29.0
+RL-20261231-punchestown-1256,RL-20261231-punchestown-1256-R04,Dgalwaygallivantor,3,1,11,1,PU,STARTED,13.0
+RL-20261231-punchestown-1256,RL-20261231-punchestown-1256-R05,Duffys Hodey,12,1,14,1,6,STARTED,19.0
+RL-20261231-punchestown-1256,RL-20261231-punchestown-1256-R06,Ifallgoeswell,4,1,10,1,3,STARTED,13.0
+RL-20261231-punchestown-1256,RL-20261231-punchestown-1256-R07,Kir,2,1,2,1,PU,STARTED,9.5
+RL-20261231-punchestown-1256,RL-20261231-punchestown-1256-R08,Kobalt St Georges,8,1,1,1,4,STARTED,6.5
+RL-20261231-punchestown-1256,RL-20261231-punchestown-1256-R09,Littlebiggie,11,1,12,1,F,STARTED,17.0
+RL-20261231-punchestown-1256,RL-20261231-punchestown-1256-R10,Mercury Mission,7,1,8,1,9,STARTED,41.0
+RL-20261231-punchestown-1256,RL-20261231-punchestown-1256-R11,Must Go Now,13,1,4,1,BD,STARTED,10.0
+RL-20261231-punchestown-1256,RL-20261231-punchestown-1256-R12,One Last Tango,9,1,7,1,1,STARTED,19.0
+RL-20261231-punchestown-1256,RL-20261231-punchestown-1256-R13,Our Boy Rocky,14,1,9,1,5,STARTED,12.0
+RL-20261231-punchestown-1256,RL-20261231-punchestown-1256-R14,Three In A Row,10,1,3,1,2,STARTED,4.5
+RL-20261231-punchestown-1331,RL-20261231-punchestown-1331-R01,Connecteo,1,1,,1,13,STARTED,67.0
+RL-20261231-punchestown-1331,RL-20261231-punchestown-1331-R02,Fallacy,2,1,2,1,3,STARTED,3.25
+RL-20261231-punchestown-1331,RL-20261231-punchestown-1331-R03,Glen Echo,3,1,1,1,11,STARTED,29.0
+RL-20261231-punchestown-1331,RL-20261231-punchestown-1331-R04,Honouramongthieves,4,1,4,1,4,STARTED,26.0
+RL-20261231-punchestown-1331,RL-20261231-punchestown-1331-R05,Kuma Queen,14,1,,1,15,STARTED,151.0
+RL-20261231-punchestown-1331,RL-20261231-punchestown-1331-R06,Matada,5,1,10,1,12,STARTED,81.0
+RL-20261231-punchestown-1331,RL-20261231-punchestown-1331-R07,Mergus Serrator,6,1,3,1,5,STARTED,15.0
+RL-20261231-punchestown-1331,RL-20261231-punchestown-1331-R08,Mirik,7,1,,1,9,STARTED,4.0
+RL-20261231-punchestown-1331,RL-20261231-punchestown-1331-R09,Noble Sea,8,1,,1,1,STARTED,2.0
+RL-20261231-punchestown-1331,RL-20261231-punchestown-1331-R10,Ohara,9,1,7,1,6,STARTED,51.0
+RL-20261231-punchestown-1331,RL-20261231-punchestown-1331-R11,Queen Of Astolat,15,1,9,1,10,STARTED,126.0
+RL-20261231-punchestown-1331,RL-20261231-punchestown-1331-R12,Sounds Great,16,1,6,1,2,STARTED,41.0
+RL-20261231-punchestown-1331,RL-20261231-punchestown-1331-R13,Storzando,11,1,8,1,8,STARTED,126.0
+RL-20261231-punchestown-1331,RL-20261231-punchestown-1331-R14,Tanzanite Diamond,12,1,5,1,7,STARTED,41.0
+RL-20261231-punchestown-1331,RL-20261231-punchestown-1331-R15,Tickle The Cat,17,1,,1,14,STARTED,126.0
+RL-20261231-punchestown-1331,RL-20261231-punchestown-1331-R16,Youcansaythatagain,13,1,,1,F,STARTED,51.0
+RL-20261231-punchestown-1406,RL-20261231-punchestown-1406-R01,Absurde,2,1,4,1,5,STARTED,21.0
+RL-20261231-punchestown-1406,RL-20261231-punchestown-1406-R02,El Fabiolo,1,1,2,1,1,STARTED,1.5
+RL-20261231-punchestown-1406,RL-20261231-punchestown-1406-R03,Firefox,3,1,1,1,2,STARTED,5.0
+RL-20261231-punchestown-1406,RL-20261231-punchestown-1406-R04,Jungle Boogie,4,1,,1,4,STARTED,29.0
+RL-20261231-punchestown-1406,RL-20261231-punchestown-1406-R05,Thedevilscoachman,5,1,3,1,3,STARTED,6.5
+RL-20261231-punchestown-1441,RL-20261231-punchestown-1441-R01,Better Times,3,1,3,1,2,STARTED,7.5
+RL-20261231-punchestown-1441,RL-20261231-punchestown-1441-R02,Cathryns Ruby,1,1,1,1,8,STARTED,6.5
+RL-20261231-punchestown-1441,RL-20261231-punchestown-1441-R03,Club Manager,4,1,6,1,5,STARTED,11.0
+RL-20261231-punchestown-1441,RL-20261231-punchestown-1441-R04,Max Meridius,9,1,4,1,1,STARTED,7.5
+RL-20261231-punchestown-1441,RL-20261231-punchestown-1441-R05,Maxios Prime,7,1,10,1,10,STARTED,12.0
+RL-20261231-punchestown-1441,RL-20261231-punchestown-1441-R06,Mercurial Sea,10,1,9,1,9,STARTED,13.0
+RL-20261231-punchestown-1441,RL-20261231-punchestown-1441-R07,St Lawrence's Well,2,1,7,1,6,STARTED,10.0
+RL-20261231-punchestown-1441,RL-20261231-punchestown-1441-R08,Theanniversary Man,8,1,2,1,4,STARTED,5.0
+RL-20261231-punchestown-1441,RL-20261231-punchestown-1441-R09,Who's Da Goose,5,1,5,1,7,STARTED,8.5
+RL-20261231-punchestown-1441,RL-20261231-punchestown-1441-R10,Zuzukel,6,1,8,1,3,STARTED,9.0
+RL-20261231-punchestown-1546,RL-20261231-punchestown-1546-R01,Aint Over Yet,1,1,,1,8,STARTED,
+RL-20261231-punchestown-1546,RL-20261231-punchestown-1546-R02,Athena Nike,2,1,,1,7,STARTED,
+RL-20261231-punchestown-1546,RL-20261231-punchestown-1546-R03,Better Be Elusive,3,1,,1,5,STARTED,
+RL-20261231-punchestown-1546,RL-20261231-punchestown-1546-R04,Esteio,4,1,,1,4,STARTED,
+RL-20261231-punchestown-1546,RL-20261231-punchestown-1546-R05,Fiery Robin,5,1,,1,6,STARTED,
+RL-20261231-punchestown-1546,RL-20261231-punchestown-1546-R06,Malone Park,7,1,,1,11,STARTED,
+RL-20261231-punchestown-1546,RL-20261231-punchestown-1546-R07,Mystic Royal,8,1,,1,12,STARTED,
+RL-20261231-punchestown-1546,RL-20261231-punchestown-1546-R08,Payslip,9,1,,1,9,STARTED,
+RL-20261231-punchestown-1546,RL-20261231-punchestown-1546-R09,Polly Piper,10,1,,1,1,STARTED,
+RL-20261231-punchestown-1546,RL-20261231-punchestown-1546-R10,Susiethewarrior,11,1,,1,3,STARTED,
+RL-20261231-punchestown-1546,RL-20261231-punchestown-1546-R11,Sweet Treat,12,1,,1,10,STARTED,
+RL-20261231-punchestown-1546,RL-20261231-punchestown-1546-R12,Wordsmith,13,1,,1,2,STARTED,
+RL-20261231-uttoxeter-1155,RL-20261231-uttoxeter-1155-R01,Apollon Forlonge,7,1,9,1,PU,STARTED,7.0
+RL-20261231-uttoxeter-1155,RL-20261231-uttoxeter-1155-R02,Cedar Row,9,1,8,1,F,STARTED,26.0
+RL-20261231-uttoxeter-1155,RL-20261231-uttoxeter-1155-R03,Inishnabro,8,1,7,1,PU,STARTED,7.0
+RL-20261231-uttoxeter-1155,RL-20261231-uttoxeter-1155-R04,Kelijoe,4,1,1,1,1,STARTED,3.0
+RL-20261231-uttoxeter-1155,RL-20261231-uttoxeter-1155-R05,Sole Solution,3,1,2,1,PU,STARTED,4.0
+RL-20261231-uttoxeter-1155,RL-20261231-uttoxeter-1155-R06,Springs A Girl,2,1,6,1,PU,STARTED,23.0
+RL-20261231-uttoxeter-1155,RL-20261231-uttoxeter-1155-R07,St Michael's Well,6,1,3,1,2,STARTED,34.0
+RL-20261231-uttoxeter-1155,RL-20261231-uttoxeter-1155-R08,Tales of Bravery,1,1,4,1,4,STARTED,10.0
+RL-20261231-uttoxeter-1155,RL-20261231-uttoxeter-1155-R09,Wolf Moon,5,1,5,1,3,STARTED,11.0
+RL-20261231-uttoxeter-1230,RL-20261231-uttoxeter-1230-R01,Arcadian Star,1,1,3,1,2,STARTED,8.0
+RL-20261231-uttoxeter-1230,RL-20261231-uttoxeter-1230-R02,Boum Town Rosy,7,1,6,1,6,STARTED,101.0
+RL-20261231-uttoxeter-1230,RL-20261231-uttoxeter-1230-R03,Docket Man,2,1,4,1,5,STARTED,23.0
+RL-20261231-uttoxeter-1230,RL-20261231-uttoxeter-1230-R04,Double Ten,3,1,2,1,3,STARTED,9.0
+RL-20261231-uttoxeter-1230,RL-20261231-uttoxeter-1230-R05,Treasure Born,4,1,5,1,4,STARTED,41.0
+RL-20261231-uttoxeter-1230,RL-20261231-uttoxeter-1230-R06,Trial By Jury,5,1,1,1,1,STARTED,1.2222222222222223
+RL-20261231-uttoxeter-1305,RL-20261231-uttoxeter-1305-R01,Colours On Canvas,1,1,3,1,6,STARTED,21.0
+RL-20261231-uttoxeter-1305,RL-20261231-uttoxeter-1305-R02,Court Cian,4,1,6,1,3,STARTED,13.0
+RL-20261231-uttoxeter-1305,RL-20261231-uttoxeter-1305-R03,Fils de Roi,6,1,8,1,1,STARTED,15.0
+RL-20261231-uttoxeter-1305,RL-20261231-uttoxeter-1305-R04,Inneston,3,1,5,1,PU,STARTED,15.0
+RL-20261231-uttoxeter-1305,RL-20261231-uttoxeter-1305-R05,Karma Police,5,1,1,1,2,STARTED,2.625
+RL-20261231-uttoxeter-1305,RL-20261231-uttoxeter-1305-R06,Maskarvel,7,1,2,1,4,STARTED,5.5
+RL-20261231-uttoxeter-1305,RL-20261231-uttoxeter-1305-R07,Merci Mam,2,1,4,1,5,STARTED,3.75
+RL-20261231-uttoxeter-1305,RL-20261231-uttoxeter-1305-R08,The Dancen Kid,8,1,7,1,PU,STARTED,13.0
+RL-20261231-uttoxeter-1340,RL-20261231-uttoxeter-1340-R01,As Good As Can Be,14,1,14,1,12,STARTED,151.0
+RL-20261231-uttoxeter-1340,RL-20261231-uttoxeter-1340-R02,Colby Mayfield,13,1,9,1,7,STARTED,15.0
+RL-20261231-uttoxeter-1340,RL-20261231-uttoxeter-1340-R03,Elusive Shine,7,1,1,1,1,STARTED,4.5
+RL-20261231-uttoxeter-1340,RL-20261231-uttoxeter-1340-R04,Getaway With You,8,1,7,1,5,STARTED,21.0
+RL-20261231-uttoxeter-1340,RL-20261231-uttoxeter-1340-R05,Inion Tiogair,1,1,4,1,4,STARTED,13.0
+RL-20261231-uttoxeter-1340,RL-20261231-uttoxeter-1340-R06,Ithaka,5,1,12,1,6,STARTED,51.0
+RL-20261231-uttoxeter-1340,RL-20261231-uttoxeter-1340-R07,Mister Barclay,3,1,2,1,2,STARTED,7.0
+RL-20261231-uttoxeter-1340,RL-20261231-uttoxeter-1340-R08,Ol Parson,9,1,11,1,3,STARTED,15.0
+RL-20261231-uttoxeter-1340,RL-20261231-uttoxeter-1340-R09,One For Rian,10,1,10,1,10,STARTED,2.875
+RL-20261231-uttoxeter-1340,RL-20261231-uttoxeter-1340-R10,Richardson,12,1,3,1,13,STARTED,23.0
+RL-20261231-uttoxeter-1340,RL-20261231-uttoxeter-1340-R11,Rumi Rock,2,1,8,1,11,STARTED,9.5
+RL-20261231-uttoxeter-1340,RL-20261231-uttoxeter-1340-R12,Sangiovese,4,1,5,1,8,STARTED,51.0
+RL-20261231-uttoxeter-1340,RL-20261231-uttoxeter-1340-R13,Wannabe,6,1,6,1,F,STARTED,8.0
+RL-20261231-uttoxeter-1340,RL-20261231-uttoxeter-1340-R14,Wispit Twob,11,1,13,1,9,STARTED,51.0
+RL-20261231-uttoxeter-1415,RL-20261231-uttoxeter-1415-R01,Amberelli,7,1,1,1,2,STARTED,2.625
+RL-20261231-uttoxeter-1415,RL-20261231-uttoxeter-1415-R02,Berry Edge,3,1,2,1,6,STARTED,6.0
+RL-20261231-uttoxeter-1415,RL-20261231-uttoxeter-1415-R03,Eric Carmen,10,1,5,1,1,STARTED,21.0
+RL-20261231-uttoxeter-1415,RL-20261231-uttoxeter-1415-R04,Estate Planning,13,1,10,1,4,STARTED,23.0
+RL-20261231-uttoxeter-1415,RL-20261231-uttoxeter-1415-R05,Get Busy Jumping,5,1,6,1,PU,STARTED,13.0
+RL-20261231-uttoxeter-1415,RL-20261231-uttoxeter-1415-R06,Get The Value,9,1,11,1,PU,STARTED,23.0
+RL-20261231-uttoxeter-1415,RL-20261231-uttoxeter-1415-R07,Inca Prince,2,1,4,1,7,STARTED,8.5
+RL-20261231-uttoxeter-1415,RL-20261231-uttoxeter-1415-R08,L'Inoubliable,14,1,8,1,3,STARTED,13.0
+RL-20261231-uttoxeter-1415,RL-20261231-uttoxeter-1415-R09,Little Venice,8,1,3,1,5,STARTED,6.0
+RL-20261231-uttoxeter-1415,RL-20261231-uttoxeter-1415-R10,Madame de Labrunie,6,1,9,1,PU,STARTED,41.0
+RL-20261231-uttoxeter-1415,RL-20261231-uttoxeter-1415-R11,Our Rarest Hour,11,1,12,1,PU,STARTED,51.0
+RL-20261231-uttoxeter-1415,RL-20261231-uttoxeter-1415-R12,Turn And Finish,1,1,7,1,UR,STARTED,9.5
+RL-20261231-uttoxeter-1450,RL-20261231-uttoxeter-1450-R01,Crystello,9,1,8,1,PU,STARTED,
+RL-20261231-uttoxeter-1450,RL-20261231-uttoxeter-1450-R02,Gibberwell,14,1,15,1,PU,STARTED,
+RL-20261231-uttoxeter-1450,RL-20261231-uttoxeter-1450-R03,Grand Teton,4,1,6,1,PU,STARTED,
+RL-20261231-uttoxeter-1450,RL-20261231-uttoxeter-1450-R04,Jasmin de Cotte,6,1,9,1,3,STARTED,
+RL-20261231-uttoxeter-1450,RL-20261231-uttoxeter-1450-R05,Jo Lescribaa,8,1,10,1,2,STARTED,
+RL-20261231-uttoxeter-1450,RL-20261231-uttoxeter-1450-R06,Johnny Moonshine,3,1,6,1,PU,STARTED,
+RL-20261231-uttoxeter-1450,RL-20261231-uttoxeter-1450-R07,Joining Force,2,1,5,1,5,STARTED,
+RL-20261231-uttoxeter-1450,RL-20261231-uttoxeter-1450-R08,Just Call Me Buzz,5,1,4,1,UR,STARTED,
+RL-20261231-uttoxeter-1450,RL-20261231-uttoxeter-1450-R09,Moor End,7,1,1,0,,NOT_IN_FINAL_STARTER_ROSTER,
+RL-20261231-uttoxeter-1450,RL-20261231-uttoxeter-1450-R10,Nine Nine Nine,13,1,11,1,PU,STARTED,
+RL-20261231-uttoxeter-1450,RL-20261231-uttoxeter-1450-R11,Pearl Island,12,1,13,1,PU,STARTED,
+RL-20261231-uttoxeter-1450,RL-20261231-uttoxeter-1450-R12,Scottish King,1,1,3,1,1,STARTED,
+RL-20261231-uttoxeter-1450,RL-20261231-uttoxeter-1450-R13,Streamsforth Lad,10,1,2,1,6,STARTED,
+RL-20261231-uttoxeter-1450,RL-20261231-uttoxeter-1450-R14,The Big Reveal,11,1,12,1,4,STARTED,
+RL-20261231-uttoxeter-1450,RL-20261231-uttoxeter-1450-R15,Worth The Walk,15,1,14,1,PU,STARTED,
+RL-20261231-uttoxeter-1525,RL-20261231-uttoxeter-1525-R01,Auction Fever,11,1,,1,3,STARTED,
+RL-20261231-uttoxeter-1525,RL-20261231-uttoxeter-1525-R02,Autumn In Sonora,1,1,,1,5,STARTED,
+RL-20261231-uttoxeter-1525,RL-20261231-uttoxeter-1525-R03,Card Plan,12,1,,0,,NOT_IN_FINAL_STARTER_ROSTER,
+RL-20261231-uttoxeter-1525,RL-20261231-uttoxeter-1525-R04,Fleur de Gris,2,1,,0,,NOT_IN_FINAL_STARTER_ROSTER,
+RL-20261231-uttoxeter-1525,RL-20261231-uttoxeter-1525-R05,Grey Day,3,1,,1,7,STARTED,
+RL-20261231-uttoxeter-1525,RL-20261231-uttoxeter-1525-R06,Hazelweiss,4,1,,0,,NOT_IN_FINAL_STARTER_ROSTER,
+RL-20261231-uttoxeter-1525,RL-20261231-uttoxeter-1525-R07,Lady Jukebox,5,1,,1,4,STARTED,
+RL-20261231-uttoxeter-1525,RL-20261231-uttoxeter-1525-R08,Magbarmartrevpnuts,6,1,,1,8,STARTED,
+RL-20261231-uttoxeter-1525,RL-20261231-uttoxeter-1525-R09,Mifa d'Airy,7,1,,1,1,STARTED,
+RL-20261231-uttoxeter-1525,RL-20261231-uttoxeter-1525-R10,Pass The Chablis,8,1,,1,2,STARTED,
+RL-20261231-uttoxeter-1525,RL-20261231-uttoxeter-1525-R11,Thealogian,13,1,,0,,NOT_IN_FINAL_STARTER_ROSTER,
+RL-20261231-uttoxeter-1525,RL-20261231-uttoxeter-1525-R12,Trust The Dazzler,14,1,,1,6,STARTED,
+RL-20261231-uttoxeter-1525,RL-20261231-uttoxeter-1525-R13,Twin Flame,9,1,,1,PU,STARTED,
+RL-20261231-warwick-1205,RL-20261231-warwick-1205-R01,Awaythelad,2,1,2,1,6,STARTED,12.0
+RL-20261231-warwick-1205,RL-20261231-warwick-1205-R02,Camulus,8,1,9,1,4,STARTED,9.5
+RL-20261231-warwick-1205,RL-20261231-warwick-1205-R03,Chasing Glance,4,1,3,1,5,STARTED,5.0
+RL-20261231-warwick-1205,RL-20261231-warwick-1205-R04,Gris Majeur,6,1,4,1,PU,STARTED,29.0
+RL-20261231-warwick-1205,RL-20261231-warwick-1205-R05,Guchen,5,1,6,1,3,STARTED,6.5
+RL-20261231-warwick-1205,RL-20261231-warwick-1205-R06,In The Age,7,1,1,1,2,STARTED,2.875
+RL-20261231-warwick-1205,RL-20261231-warwick-1205-R07,Montgomery,3,1,5,1,7,STARTED,26.0
+RL-20261231-warwick-1205,RL-20261231-warwick-1205-R08,Planned Paradise,9,1,7,1,8,STARTED,29.0
+RL-20261231-warwick-1205,RL-20261231-warwick-1205-R09,Rockinastorm,10,1,8,1,1,STARTED,5.5
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R01,Belle Star Outlaw,3,1,,1,PU,STARTED,67.0
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R02,Carrigeen Karenga,4,1,,1,PU,STARTED,81.0
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R03,Div Ine Glance,5,1,,1,2,STARTED,26.0
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R04,Emiko,6,1,2,1,4,STARTED,8.0
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R05,Hotter Than Dubai,7,1,,1,PU,STARTED,67.0
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R06,Ladies Day,1,1,3,1,3,STARTED,7.5
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R07,Lunar Lily,8,1,11,1,PU,STARTED,251.0
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R08,Madeforlovingyou,9,1,4,1,PU,STARTED,3.5
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R09,Madethempay,10,1,7,1,8,STARTED,251.0
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R10,Maxios des Champs,11,1,,1,1,STARTED,4.333333333333333
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R11,Miss Roc On Sal,12,1,5,1,PU,STARTED,101.0
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R12,No Hidden Agenda,13,1,,1,PU,STARTED,26.0
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R13,Orderandout,14,1,,1,5,STARTED,101.0
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R14,Queens Glance,15,1,8,1,7,STARTED,251.0
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R15,Rue de Lota,16,1,9,1,PU,STARTED,201.0
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R16,Sunshine Sally,17,1,10,1,PU,STARTED,251.0
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R17,The Last Promise,18,1,6,1,PU,STARTED,251.0
+RL-20261231-warwick-1240,RL-20261231-warwick-1240-R18,Vrheligonne,2,1,1,1,6,STARTED,2.75
+RL-20261231-warwick-1315,RL-20261231-warwick-1315-R01,Aeroplane Blonde,2,1,4,1,PU,STARTED,7.0
+RL-20261231-warwick-1315,RL-20261231-warwick-1315-R02,Churchman,12,1,3,1,PU,STARTED,13.0
+RL-20261231-warwick-1315,RL-20261231-warwick-1315-R03,Court One,14,1,2,1,2,STARTED,8.5
+RL-20261231-warwick-1315,RL-20261231-warwick-1315-R04,Debrave Soldier,8,1,6,1,1,STARTED,3.75
+RL-20261231-warwick-1315,RL-20261231-warwick-1315-R05,Gaelic Heather,11,1,9,1,8,STARTED,9.5
+RL-20261231-warwick-1315,RL-20261231-warwick-1315-R06,Gallant Lion,3,1,7,0,,NOT_IN_FINAL_STARTER_ROSTER,17.0
+RL-20261231-warwick-1315,RL-20261231-warwick-1315-R07,Look Don't Stare,10,1,11,1,3,STARTED,23.0
+RL-20261231-warwick-1315,RL-20261231-warwick-1315-R08,On Subs,13,1,14,1,4,STARTED,51.0
+RL-20261231-warwick-1315,RL-20261231-warwick-1315-R09,Present de Vango,9,1,10,1,11,STARTED,29.0
+RL-20261231-warwick-1315,RL-20261231-warwick-1315-R10,Sugar Road,5,1,5,1,9,STARTED,13.0
+RL-20261231-warwick-1315,RL-20261231-warwick-1315-R11,Sweet Magic,4,1,12,1,7,STARTED,34.0
+RL-20261231-warwick-1315,RL-20261231-warwick-1315-R12,Thepassingcyclone,1,1,1,1,6,STARTED,10.0
+RL-20261231-warwick-1315,RL-20261231-warwick-1315-R13,Top Coeur,6,1,13,1,5,STARTED,6.5
+RL-20261231-warwick-1315,RL-20261231-warwick-1315-R14,Vale of Tears,7,1,8,1,10,STARTED,26.0
+RL-20261231-warwick-1350,RL-20261231-warwick-1350-R01,Count Adhemar,1,1,1,1,5,STARTED,6.0
+RL-20261231-warwick-1350,RL-20261231-warwick-1350-R02,Devilsrollthedice,11,1,8,1,2,STARTED,6.0
+RL-20261231-warwick-1350,RL-20261231-warwick-1350-R03,Fury Lad,9,1,10,1,7,STARTED,51.0
+RL-20261231-warwick-1350,RL-20261231-warwick-1350-R04,Gentleman Jacques,6,1,6,1,PU,STARTED,29.0
+RL-20261231-warwick-1350,RL-20261231-warwick-1350-R05,Imperial Bede,3,1,4,1,1,STARTED,4.5
+RL-20261231-warwick-1350,RL-20261231-warwick-1350-R06,King of Brazil,7,1,2,1,4,STARTED,11.0
+RL-20261231-warwick-1350,RL-20261231-warwick-1350-R07,Lord of All Saints,2,1,5,1,PU,STARTED,8.0
+RL-20261231-warwick-1350,RL-20261231-warwick-1350-R08,Manowest,5,1,9,1,PU,STARTED,11.0
+RL-20261231-warwick-1350,RL-20261231-warwick-1350-R09,Misteroddsocks,10,1,3,1,6,STARTED,5.0
+RL-20261231-warwick-1350,RL-20261231-warwick-1350-R10,Rangatira Jack,8,1,7,1,3,STARTED,12.0
+RL-20261231-warwick-1425,RL-20261231-warwick-1425-R01,Ballymoreen,9,1,4,1,PU,STARTED,5.0
+RL-20261231-warwick-1425,RL-20261231-warwick-1425-R02,Diamond Geezer,1,1,2,1,7,STARTED,7.5
+RL-20261231-warwick-1425,RL-20261231-warwick-1425-R03,Faded Fantasy,13,1,8,1,3,STARTED,13.0
+RL-20261231-warwick-1425,RL-20261231-warwick-1425-R04,Gold In The Rivers,8,1,12,1,PU,STARTED,34.0
+RL-20261231-warwick-1425,RL-20261231-warwick-1425-R05,Happy And Fine,3,1,5,1,4,STARTED,13.0
+RL-20261231-warwick-1425,RL-20261231-warwick-1425-R06,Jaytee,10,1,6,1,1,STARTED,15.0
+RL-20261231-warwick-1425,RL-20261231-warwick-1425-R07,Jonny Setaside,12,1,9,1,6,STARTED,8.0
+RL-20261231-warwick-1425,RL-20261231-warwick-1425-R08,Sauvignon,5,1,11,1,PU,STARTED,34.0
+RL-20261231-warwick-1425,RL-20261231-warwick-1425-R09,Ski Lodge,7,1,7,1,5,STARTED,10.0
+RL-20261231-warwick-1425,RL-20261231-warwick-1425-R10,So You Know,4,1,1,1,PU,STARTED,3.5
+RL-20261231-warwick-1425,RL-20261231-warwick-1425-R11,Vaguely Royal,11,1,10,1,2,STARTED,26.0
+RL-20261231-warwick-1425,RL-20261231-warwick-1425-R12,Vicki Vale,6,1,3,1,F,STARTED,9.0
+RL-20261231-warwick-1425,RL-20261231-warwick-1425-R13,Walking On Air,2,1,13,1,PU,STARTED,81.0
+RL-20261231-warwick-1500,RL-20261231-warwick-1500-R01,A Good Yomp,5,1,6,1,1,STARTED,
+RL-20261231-warwick-1500,RL-20261231-warwick-1500-R02,Applicationofcash,6,1,4,1,5,STARTED,
+RL-20261231-warwick-1500,RL-20261231-warwick-1500-R03,Dj Pete,2,1,11,1,4,STARTED,
+RL-20261231-warwick-1500,RL-20261231-warwick-1500-R04,Follow The Plan,10,1,10,1,PU,STARTED,
+RL-20261231-warwick-1500,RL-20261231-warwick-1500-R05,Ifan Full Pelt,14,1,13,1,PU,STARTED,
+RL-20261231-warwick-1500,RL-20261231-warwick-1500-R06,Kourosh,1,1,1,1,UR,STARTED,
+RL-20261231-warwick-1500,RL-20261231-warwick-1500-R07,Mary,3,1,9,1,3,STARTED,
+RL-20261231-warwick-1500,RL-20261231-warwick-1500-R08,Midnight View,7,1,3,0,,NOT_IN_FINAL_STARTER_ROSTER,
+RL-20261231-warwick-1500,RL-20261231-warwick-1500-R09,Moorefields,8,1,7,1,PU,STARTED,
+RL-20261231-warwick-1500,RL-20261231-warwick-1500-R10,My Rockstar,11,1,5,1,6,STARTED,
+RL-20261231-warwick-1500,RL-20261231-warwick-1500-R11,Orbys River,9,1,2,1,PU,STARTED,
+RL-20261231-warwick-1500,RL-20261231-warwick-1500-R12,Steel Soldier,13,1,12,1,PU,STARTED,
+RL-20261231-warwick-1500,RL-20261231-warwick-1500-R13,Thorgath,4,1,8,1,2,STARTED,
+RL-20261231-warwick-1535,RL-20261231-warwick-1535-R01,Chapeau David,2,1,,1,8,STARTED,
+RL-20261231-warwick-1535,RL-20261231-warwick-1535-R02,Clos du Mouche,3,1,,1,2,STARTED,
+RL-20261231-warwick-1535,RL-20261231-warwick-1535-R03,Conna King,4,1,,1,1,STARTED,
+RL-20261231-warwick-1535,RL-20261231-warwick-1535-R04,Dovetale,12,1,,1,14,STARTED,
+RL-20261231-warwick-1535,RL-20261231-warwick-1535-R05,Frandefo,13,1,,1,7,STARTED,
+RL-20261231-warwick-1535,RL-20261231-warwick-1535-R06,Moltenblue,5,1,,1,3,STARTED,
+RL-20261231-warwick-1535,RL-20261231-warwick-1535-R07,Mr Toffee,6,1,,1,12,STARTED,
+RL-20261231-warwick-1535,RL-20261231-warwick-1535-R08,Noble Calling,7,1,,1,9,STARTED,
+RL-20261231-warwick-1535,RL-20261231-warwick-1535-R09,Persian Storm,8,1,,1,15,STARTED,
+RL-20261231-warwick-1535,RL-20261231-warwick-1535-R10,Post Haste,9,1,,1,11,STARTED,
+RL-20261231-warwick-1535,RL-20261231-warwick-1535-R11,Running Dream,10,1,,1,10,STARTED,
+RL-20261231-warwick-1535,RL-20261231-warwick-1535-R12,Slavetotherhythm,1,1,,1,4,STARTED,
+RL-20261231-warwick-1535,RL-20261231-warwick-1535-R13,Turn Up The Music,14,1,,1,5,STARTED,
+RL-20261231-warwick-1535,RL-20261231-warwick-1535-R14,Walkonseas,11,1,,1,6,STARTED,
+RL-20261231-warwick-1535,RL-20261231-warwick-1535-R15,Winning Rebel,15,1,,1,13,STARTED,
