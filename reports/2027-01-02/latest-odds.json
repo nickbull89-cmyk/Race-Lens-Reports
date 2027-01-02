@@ -330,7 +330,7 @@
     {
       "venue": "Southwell (AW)",
       "offAt": "2027-01-02T20:30:00+00:00",
-      "observedAt": "2027-01-02T17:04:23.302423+00:00",
+      "observedAt": "2027-01-02T17:59:10.017771+00:00",
       "bookmaker": "Bet365",
       "market": "WIN",
       "source": "Racing Odds",
@@ -343,12 +343,12 @@
         {
           "id": "m4r8h2",
           "status": "ACTIVE",
-          "odds": "4/1"
+          "odds": "5/1"
         },
         {
           "id": "m4r8h3",
           "status": "ACTIVE",
-          "odds": "7/2"
+          "odds": "11/4"
         },
         {
           "id": "m4r8h4",
@@ -363,12 +363,12 @@
         {
           "id": "m4r8h6",
           "status": "ACTIVE",
-          "odds": "11/1"
+          "odds": "17/2"
         },
         {
           "id": "m4r8h7",
           "status": "ACTIVE",
-          "odds": "7/1"
+          "odds": "15/2"
         }
       ]
     },
@@ -425,7 +425,7 @@
     {
       "venue": "Southwell (AW)",
       "offAt": "2027-01-02T18:00:00+00:00",
-      "observedAt": "2027-01-02T17:04:03.350565+00:00",
+      "observedAt": "2027-01-02T17:58:49.987909+00:00",
       "bookmaker": "Bet365",
       "market": "WIN",
       "source": "Racing Odds",
@@ -433,7 +433,7 @@
         {
           "id": "m4r3h1",
           "status": "ACTIVE",
-          "odds": "15/2"
+          "odds": "17/2"
         },
         {
           "id": "m4r3h2",
@@ -443,7 +443,7 @@
         {
           "id": "m4r3h3",
           "status": "ACTIVE",
-          "odds": "50/1"
+          "odds": "40/1"
         },
         {
           "id": "m4r3h4",
@@ -468,7 +468,7 @@
         {
           "id": "m4r3h8",
           "status": "ACTIVE",
-          "odds": "28/1"
+          "odds": "20/1"
         }
       ]
     },
@@ -665,7 +665,7 @@
     {
       "venue": "Southwell (AW)",
       "offAt": "2027-01-02T20:00:00+00:00",
-      "observedAt": "2027-01-02T17:04:19.621147+00:00",
+      "observedAt": "2027-01-02T17:59:06.044913+00:00",
       "bookmaker": "Bet365",
       "market": "WIN",
       "source": "Racing Odds",
@@ -698,17 +698,17 @@
         {
           "id": "m4r7h6",
           "status": "ACTIVE",
-          "odds": "40/1"
+          "odds": "50/1"
         },
         {
           "id": "m4r7h7",
           "status": "ACTIVE",
-          "odds": "8/1"
+          "odds": "15/2"
         },
         {
           "id": "m4r7h8",
           "status": "ACTIVE",
-          "odds": "11/2"
+          "odds": "5/1"
         },
         {
           "id": "m4r7h9",
@@ -718,17 +718,17 @@
         {
           "id": "m4r7h10",
           "status": "ACTIVE",
-          "odds": "22/1"
+          "odds": "28/1"
         },
         {
           "id": "m4r7h11",
           "status": "ACTIVE",
-          "odds": "8/1"
+          "odds": "15/2"
         },
         {
           "id": "m4r7h12",
           "status": "ACTIVE",
-          "odds": "9/1"
+          "odds": "10/1"
         }
       ]
     },
@@ -775,7 +775,7 @@
     {
       "venue": "Southwell (AW)",
       "offAt": "2027-01-02T18:30:00+00:00",
-      "observedAt": "2027-01-02T17:04:07.337944+00:00",
+      "observedAt": "2027-01-02T17:58:54.013076+00:00",
       "bookmaker": "Bet365",
       "market": "WIN",
       "source": "Racing Odds",
@@ -783,7 +783,7 @@
         {
           "id": "m4r4h1",
           "status": "ACTIVE",
-          "odds": "11/8"
+          "odds": "6/4"
         },
         {
           "id": "m4r4h2",
@@ -803,22 +803,22 @@
         {
           "id": "m4r4h5",
           "status": "ACTIVE",
-          "odds": "16/1"
+          "odds": "20/1"
         },
         {
           "id": "m4r4h6",
           "status": "ACTIVE",
-          "odds": "4/1"
+          "odds": "10/3"
         },
         {
           "id": "m4r4h7",
           "status": "ACTIVE",
-          "odds": "25/1"
+          "odds": "28/1"
         },
         {
           "id": "m4r4h8",
           "status": "ACTIVE",
-          "odds": "12/1"
+          "odds": "14/1"
         }
       ]
     },
@@ -1140,7 +1140,7 @@
     {
       "venue": "Southwell (AW)",
       "offAt": "2027-01-02T19:00:00+00:00",
-      "observedAt": "2027-01-02T17:04:11.276577+00:00",
+      "observedAt": "2027-01-02T17:58:58.043291+00:00",
       "bookmaker": "Bet365",
       "market": "WIN",
       "source": "Racing Odds",
@@ -1158,7 +1158,7 @@
         {
           "id": "m4r5h3",
           "status": "ACTIVE",
-          "odds": "14/1"
+          "odds": "16/1"
         },
         {
           "id": "m4r5h4",
@@ -1168,7 +1168,7 @@
         {
           "id": "m4r5h5",
           "status": "ACTIVE",
-          "odds": "11/2"
+          "odds": "6/1"
         },
         {
           "id": "m4r5h6",
@@ -1178,7 +1178,7 @@
         {
           "id": "m4r5h7",
           "status": "ACTIVE",
-          "odds": "14/1"
+          "odds": "11/1"
         },
         {
           "id": "m4r5h8",
@@ -1445,7 +1445,7 @@
     {
       "venue": "Southwell (AW)",
       "offAt": "2027-01-02T19:30:00+00:00",
-      "observedAt": "2027-01-02T17:04:15.513594+00:00",
+      "observedAt": "2027-01-02T17:59:01.983789+00:00",
       "bookmaker": "Bet365",
       "market": "WIN",
       "source": "Racing Odds",
@@ -1463,17 +1463,17 @@
         {
           "id": "m4r6h3",
           "status": "ACTIVE",
-          "odds": "10/1"
+          "odds": "9/1"
         },
         {
           "id": "m4r6h4",
           "status": "ACTIVE",
-          "odds": "22/1"
+          "odds": "20/1"
         },
         {
           "id": "m4r6h5",
           "status": "ACTIVE",
-          "odds": "10/1"
+          "odds": "9/1"
         },
         {
           "id": "m4r6h6",
