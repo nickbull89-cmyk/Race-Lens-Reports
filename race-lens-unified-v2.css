@@ -12,3 +12,28 @@
  .rl-layout-v1 #view .companion-detail .metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
  .rl-layout-v1 #view .companion-detail .metrics dd{overflow-wrap:anywhere}
 }
+
+/* Mobile comparison: retain aligned rows, not one tall card per runner. */
+@media screen and (max-width:820px){
+ .rl-layout-v1 #view:has(.rl-primary-table) .table-scroll{overflow:auto;max-height:65vh;overscroll-behavior-x:contain;border:1px solid #d5e1d2;border-radius:8px;margin:0 6px 6px}
+ .rl-layout-v1 #view .gridtable.rl-primary-table{display:table;width:100%;min-width:720px!important;padding:0;border-collapse:separate;border-spacing:0;--race-width:139px}
+ .rl-layout-v1 #view.rl-show-extra .gridtable.rl-primary-table{min-width:1800px!important}
+ .rl-layout-v1 #view .gridtable.rl-primary-table.focused-grid{min-width:0!important;table-layout:fixed;--race-width:48%}
+ .rl-layout-v1 #view .rl-primary-table thead:not(:focus-within),.rl-layout-v1 #view .rl-primary-table thead:focus-within{display:table-header-group;position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal;padding:0}
+ .rl-layout-v1 #view .rl-primary-table tbody{display:table-row-group}
+ .rl-layout-v1 #view .rl-primary-table tbody tr,.rl-layout-v1 #view .rl-primary-table thead tr{display:table-row;border:0;border-radius:0;overflow:visible}
+ .rl-layout-v1 #view .rl-primary-table th,.rl-layout-v1 #view .rl-primary-table tbody td{display:table-cell;vertical-align:middle;padding:4px 6px!important;font-size:.76rem;line-height:1.18;text-align:center!important;white-space:normal!important}
+ .rl-layout-v1 #view .rl-primary-table tbody td{position:static;width:auto!important;min-width:55px!important;max-width:180px!important;height:38px!important;background:var(--row,#fbfcf8);border-right:1px solid #e5ece0;border-bottom:1px solid #e5ece0}
+ .rl-layout-v1 #view .rl-primary-table th{position:sticky;top:0;z-index:2;background:#e9f0e5;font-size:.65rem;min-width:55px}
+ .rl-layout-v1 #view .rl-primary-table tbody td:not(.lock)::before{display:none;content:none}
+ .rl-layout-v1 #view .rl-primary-table .lock{position:sticky;left:0;z-index:3;width:var(--race-width)!important;min-width:var(--race-width)!important;max-width:var(--race-width)!important;text-align:left!important;background:#f2f6ed!important;border-right:1px solid #b8cbb9;box-shadow:3px 0 5px #132d2010;padding:4px 6px!important}
+ .rl-layout-v1 #view .rl-primary-table th.lock{z-index:4;top:0}
+ .rl-layout-v1 #view .rl-primary-table .horse{min-height:30px;gap:4px;padding:0}
+ .rl-layout-v1 #view .rl-primary-table .horse .runner{font-size:.75rem;white-space:normal;overflow-wrap:normal;line-height:1.17}
+ .rl-layout-v1 #view .rl-primary-table .horse .cloth{display:block;margin:1px 0 0;font-size:.59rem}
+ .rl-layout-v1 #view .rl-primary-table .metric-sub{font-size:.60rem}
+ .rl-layout-v1 #view .rl-primary-table .latest-win-odds,.rl-layout-v1 #view .rl-primary-table .factor-score,.rl-layout-v1 #view .rl-primary-table .rl-frozen-ability{font-size:.82rem!important}
+ .rl-layout-v1 #view .rl-primary-table .fitness-cell{text-align:center!important}
+ .rl-layout-v1 #view:not(.rl-show-extra) .rl-primary-table:not(.focused-grid) [data-rl-secondary="true"]{display:none!important}
+ .rl-layout-v1 .rl-mobile-hint::after{content:" Swipe across to compare; horse names stay fixed.";font-weight:700;color:#2b5c3d}
+}
