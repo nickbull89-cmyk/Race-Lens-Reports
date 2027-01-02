@@ -1,0 +1,210 @@
+/* Race Lens unified layout v2: display-only enhancement. Does not replace frozen card data, results, prices or ranks. */
+(function () {
+"use strict";
+const q=(s,r=document)=>r.querySelector(s);
+const e=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;};
+const byId=id=>document.getElementById(id);
+const cssClass="rl-layout-v1";
+const hashFor=(venue,time)=>"#race="+encodeURIComponent(venue)+"@"+time;
+function decodeHash(hash) {
+ const match=/^#race=(.+)@(\d{2}:\d{2})$/.exec(hash);
+ if(!match)return null;
+ try{return {venue:decodeURIComponent(match[1]),time:match[2]};}catch(_){return null;}
+}
+function start(){
+ if(document.documentElement.classList.contains(cssClass)||!byId("public-card")||typeof current!=="function"||!Array.isArray(data?.meetings)||data.mode!=="public")return;
+ const board=q("main.wrap.board"), card=q("#race-main>.card"), host=byId("view"), selector=q(".selector",board), anchor=byId("race-head"), toolbar=q(".toolbar",card);
+ if(!board||!card||!host||!selector||!anchor||!toolbar||!Array.isArray(columns)||!byKey.ability)return;
+ // Keep the existing renderers and controls. Add an existing independent performance-ability metric to the primary table.
+ const originalColumns=columns.slice();
+ const find=k=>originalColumns.find(x=>x[0]===k);
+ const ability=["rlability","Ability",h=>h.ability,"num rl-frozen-ability"];
+ // Rank and WIN odds plus the core reading columns; every former companion field
+ // is displayed by default and remains available in the expanded runner profile.
+ const cc=k=>companionColumns.find(x=>x[0]===k);
+ // Use distinct comparison columns rather than concealing related fields in one stacked cell.
+ const context=JSON.parse(byId("rl-verified-local-evidence")?.textContent||"{}");
+ const coursePart=(h,k)=>{const v=known(h[k]);return v==null?null:String(v).split(" vs ")[0].replace(/^(True|False)\//,(_,b)=>(b==="True"?"1":"0")+"/").replace(/ here$/,"");};
+ const finish=h=>[known(h.rtvFinishContext),known(h.finishCommentContext),known(context[h.id]?.historicalFinishContext)].filter(Boolean).join(" · ")||null;
+ columns.splice(0,columns.length,
+  ability,find("factor"),byKey.oradv,find("fitness"),byKey.form,find("or"),find("market"),byKey.ability,find("dsr"),byKey.trend,
+  cc("pace"),["finishEvidence","Finishing evidence",finish,"narrow rl-finishing-evidence",false],
+  byKey.trip,["stalls","Stall record",h=>known(h.stallSample),"narrow",false],byKey.draw,
+  cc("class"),byKey.margin,byKey.opposition,["yard","Trainer 14d",yardText,"narrow",false],
+  ["age","Age",h=>h.age,"num"],["sex","Sex",h=>known(h.sex),"num",false],find("weight"),["penalty","Penalty",h=>h.penalty,"num",false],
+  ["trainer","Trainer",h=>known(h.trainer),"connection",false],["jockey","Jockey",h=>known(h.jockey),"connection",false],
+  ["trainerCourse","Trainer course",h=>coursePart(h,"trainerTrack"),"course-cell",false],["jockeyCourse","Jockey course",h=>coursePart(h,"jockeyTrack"),"course-cell",false]);
+ const desktopExtra=new Set(["ability","dsr","pace","setup","class","lastrace","yard","agesex","weight","connections","track"]);
+ const secondaryLabels=new Set(["Performance Ability","DSR","Pace","Setup","Class","Last Race","Yard","Age/Sex","Wt(lbs)","Connections (T/J)","Track Affinity (T/J)"]);
+ const currentRows=()=>data.meetings.flatMap((m,i)=>m.races.map((r,j)=>({m,r,i,j})));
+ const indexOf=(m,r)=>currentRows().findIndex(x=>x.m===m&&x.r===r);
+ let routeLock=false, last="", indexSource=null, initialRoute=current();
+ let menu,meetings,previous,next,prevLabel,nextLabel,raceReadout,sortMenu,headlineLine;
+ const sticky=e("nav",null,"wrap rl-daily-nav");sticky.setAttribute("aria-label","Race navigation");sticky.id="rl-daily-nav";
+ const back=e("a","Meetings","rl-nav-link");back.href="#rl-meeting-browser";
+ back.addEventListener("click",()=>{meetings.open=true;});
+ const row=e("div",null,"rl-nav-row");sticky.append(row);
+ const label=e("label","Jump to race","rl-jump-label"); label.htmlFor="rl-jump-race";
+ menu=e("select");menu.id="rl-jump-race";menu.setAttribute("aria-label","Jump to race");label.append(menu);
+ previous=e("button","‹","rl-nav-arrow");previous.type="button";previous.id="rl-layout-prev";previous.setAttribute("aria-label","Previous race");
+ next=e("button","›","rl-nav-arrow");next.type="button";next.id="rl-layout-next";next.setAttribute("aria-label","Next race");
+ raceReadout=e("span","","rl-race-readout");raceReadout.setAttribute("aria-live","polite");
+ const shortlist=e("div");shortlist.id="rl-shortlist-nav";
+ row.append(back,label,previous,next,raceReadout,shortlist);
+ const foot=e("div",null,"rl-nav-foot");
+ prevLabel=e("span","");nextLabel=e("span","");
+ foot.append(prevLabel,nextLabel);sticky.append(foot);
+ const idx=e("details",null,"wrap rl-meeting-browser");idx.id="rl-meeting-browser";
+ const idxSum=e("summary",null,"rl-meeting-summary");idxSum.append(e("strong","Today's meetings"),e("span","","rl-meeting-count"));idx.append(idxSum);
+ const cards=e("div",null,"rl-meeting-grid");idx.append(cards);meetings=idx;
+ // Open the daily directory on desktop; compact on narrow screens and when a reader arrives at a shared race.
+ idx.open=!matchMedia("(max-width:820px)").matches&&!decodeHash(location.hash);
+ board.before(sticky,idx);
+ const details=e("details",null,"wrap rl-global-details");details.id="rl-global-details";details.append(e("summary","Report coverage, methodology & text-only view"));
+ const body=e("div",null,"rl-global-body");details.append(body);
+ board.after(details);
+ const conventional=e("details",null,"rl-alt-controls");conventional.append(e("summary","Alternative meeting and race controls"),selector);body.append(conventional);
+ // Preserve original DOM nodes, events, id anchors and detailed evidence, reducing only visual priority.
+ for(const id of ["rl-race-index","rl-provisional","rl-static-report"]){const n=byId(id);if(n)body.append(n);}
+ const held=byId("held-note");if(held)body.append(held);
+ for(const n of document.querySelectorAll("section.wrap>details")){const s=n.querySelector(":scope>summary");if(s&&s.textContent.trim().startsWith("Missing ratings and Ability"))body.append(n.parentElement);}
+ for(const n of [...document.querySelectorAll("body>details")]){if(q("summary",n)?.textContent.trim().startsWith("Additional verified prior-run references"))body.append(n);}
+ const detailBlocks=e("section",null,"rl-race-support");detailBlocks.setAttribute("aria-label","Race context and comparison");detailBlocks.id="rl-race-support";
+ const detailTitle=e("h3","Race evidence & comparison","rl-support-heading");detailBlocks.append(detailTitle);host.after(detailBlocks);
+ const reveal=(title,id)=>{const d=e("details",null,"rl-support-item");d.id=id;d.append(e("summary",title));detailBlocks.append(d);return d;};
+ const companion=reveal("Race shape, pace & context","rl-support-companion");
+ const shape=e("div",null,"rl-unified-shape");companion.append(shape);
+ companion.append(e("p","Full field includes all comparison columns. Tap a horse for its detailed evidence."));
+ const overview=byId("race-overview"),brief=q("#race-main>.brief");
+ if(overview)companion.append(overview);if(brief)companion.append(brief);
+ const quality=reveal("Data quality, score treatment & model version","rl-support-quality");
+ const market=reveal("Evidence vs market benchmark","rl-support-market");
+ const notes=reveal("Reading guide & table definitions","rl-support-definitions");
+ const factor=byId("factor-compare");if(factor)detailBlocks.insertBefore(factor,quality);
+ headlineLine=e("p","","rl-coverage-line");
+ anchor.after(headlineLine);
+ const tools=e("details",null,"rl-mobile-tools");tools.id="rl-mobile-tools";tools.append(e("summary","Runner tools: search, focus & compare"));const toolBody=e("div",null,"rl-mobile-tools-body");tools.append(toolBody);toolbar.append(tools);
+ for(const id of ["metric-focus-wrap","search","pair-tools"]){const node=byId(id);if(node)toolBody.append(node);}
+ const narrow=matchMedia("(max-width:820px)");const toolsDefault=()=>{tools.open=!narrow.matches;};toolsDefault();narrow.addEventListener?.("change",toolsDefault);
+ const mobileHint=e("p","Tap a horse to expand detailed evidence.","rl-mobile-hint");host.before(mobileHint);
+ const compact=e("div",null,"rl-layout-controls");host.classList.add("rl-show-extra");
+
+ const sortLabel=e("label","Sort runners","rl-mobile-sort");sortMenu=e("select");sortMenu.setAttribute("aria-label","Sort runners");sortMenu.id="rl-mobile-sort";
+ for(const [key,name] of [["rank","Evidence rank"],["runner","Horse name"],["rlability","Ability"],["factor","Factor Score"],["oradv","OR advantage"],["or","Official rating"],["ability","Performance Ability"],["dsr","Days since run"],["market","Mkt Top 3"]]){const op=e("option",name);op.value=key;sortMenu.append(op);}
+ sortLabel.append(sortMenu);
+ sortMenu.addEventListener("change",()=>{sortKey=sortMenu.value;sortDir=["rlability","factor","oradv","or","ability","market"].includes(sortKey)?-1:1;focusMetric="";showView();});
+ compact.append(sortLabel);toolbar.append(compact);
+ // This new display column sorts its own frozen field; Quick and Companion retain their separate performance/OR meaning.
+ host.addEventListener("click",evt=>{const button=evt.target.closest("[data-sort=rlability]");if(!button||view!=="rank")return;evt.preventDefault();evt.stopPropagation();sortDir=sortKey==="rlability"?-sortDir:-1;sortKey="rlability";showView();q("[data-sort=rlability]",host)?.focus({preventScroll:true});},true);
+ byId("metric-focus").addEventListener("change",evt=>{if(evt.target.value!=="rlability"||view!=="rank")return;evt.stopImmediatePropagation();focusMetric="rlability";sortKey="rlability";sortDir=-1;showView();},true);
+ function relocate(){
+  const lateIndex=byId("rl-race-index");if(lateIndex&&lateIndex.parentElement!==body)body.prepend(lateIndex);
+  const p=byId("rl-headline");if(p&&p.parentElement!==card)anchor.after(p);
+  const after=p||anchor;if(headlineLine.previousElementSibling!==after)after.after(headlineLine);
+  const x=byId("rl-quality");if(x&&x.parentElement!==quality)quality.append(x);
+  const z=byId("rl-model-version");if(z&&z.parentElement!==quality)quality.append(z);
+  const mk=byId("rl-market-compare");if(mk&&mk.parentElement!==market)market.append(mk);
+  const odds=byId("hourly-odds-status");if(odds&&odds.nextElementSibling!==toolbar)toolbar.before(odds);
+  const print=q(".rl-print-button",card);if(print&&print.parentElement!==toolBody)toolBody.append(print);
+  const qualityLabel=x?q(".rl-quality-title",x):null;
+  const n=qualityLabel?.textContent?.trim()||"";
+  if(headlineLine.textContent!==n)headlineLine.textContent=n;
+  const defs=q(".table-note",host);
+  // Keep original note from every render; if present update reading guide, not a duplicate visible block.
+  if(defs){notes.querySelector(".rl-layout-note")?.remove();defs.classList.add("rl-layout-note");notes.append(defs);}
+ }
+ function decorate(){
+  relocate();
+  const race=current()[1],shapeHTML=companionShape(race);
+  if(shape.dataset.race!==race.time+"|"+current()[0].venue){shape.innerHTML=shapeHTML;shape.dataset.race=race.time+"|"+current()[0].venue;}
+  const table=q("table.gridtable:not(.companion-grid)",host), isRank=view==="rank";
+  sortLabel.hidden=!isRank;
+  if(sortMenu.value!==sortKey)sortMenu.value=sortKey;
+  if(!table||!isRank)return;
+  table.classList.add("rl-primary-table");
+  const headings=[...table.querySelectorAll("thead tr>th")];
+  const extraHeading=th=>{
+   const sort=th.querySelector("[data-sort]")?.dataset.sort;
+   return desktopExtra.has(sort)||secondaryLabels.has((th.querySelector("[data-sort]")?.textContent||th.textContent).replace(/[▲▼]/g,"").trim())||th.classList.contains("connection")||th.classList.contains("course-cell");
+  };
+  const headingLabel=th=>th.matches(".latest-win-odds")?"WIN odds":th.matches(".lock")?"Rank / Horse":(th.querySelector("[data-sort]")?.textContent||th.textContent).replace(/[▲▼]/g,"").trim();
+  headings.forEach(th=>{th.dataset.rlSecondary=extraHeading(th)?"true":"false";th.scope="col";});
+  const runnerMap=new Map(current()[1].runners.map(h=>[h.id,h]));
+  for(const r of table.querySelectorAll("tbody tr")){
+   const h=runnerMap.get(q("[data-runner]",r)?.dataset.runner), score=q(".rl-frozen-ability",r);
+   if(score&&h?.ability!=null&&h.abilityTier&&!q("[data-rl-ability-tier]",score)){const tier=e("small",h.abilityTier,"metric-sub");tier.dataset.rlAbilityTier="true";score.append(tier);score.title="Frozen Ability: "+h.ability+"/100 · "+h.abilityTier+"; independent Performance Ability and OR advantage are separate metrics in the unified field.";} 
+   [...r.cells].forEach((cell,i)=>{const th=headings[i];if(!th)return;const name=headingLabel(th);
+    cell.dataset.rlLabel=name;cell.dataset.rlSecondary=th.dataset.rlSecondary;
+   });
+  }
+ }
+ function drawIndex(){
+  if(indexSource===data)return;
+  indexSource=data;cards.replaceChildren();menu.replaceChildren();
+  for(const m of data.meetings){
+   const c=e("section",null,"rl-meeting-card"),h=e("h2",m.venue,"rl-meeting-title");
+   h.append(e("small",m.races.length+" races · "+m.code));c.append(h);
+   const list=e("div",null,"rl-meeting-times");c.append(list);cards.append(c);
+   const group=e("optgroup");group.label=m.venue;
+   for(const r of m.races){
+    const route=hashFor(m.venue,r.time);
+    const link=e("a",r.time,"rl-meeting-race");link.href=route;link.dataset.rlRace=route;
+    link.title=r.title;link.setAttribute("aria-label",m.venue+" "+r.time+" − "+r.title);
+    const ranked=r.runners.filter(h=>h.rank!=null).length;
+    if(!ranked)link.dataset.rlUnranked="true";
+    else if(ranked<r.runners.length)link.dataset.rlPartial="true";
+    link.addEventListener("click",evt=>{if(evt.button!==0||evt.ctrlKey||evt.metaKey||evt.shiftKey||evt.altKey)return;evt.preventDefault();openRace(m.venue,r.time,{scroll:true});});
+    list.append(link);
+    const op=e("option",r.time+" · "+r.title);op.value=route;group.append(op);
+   }
+   menu.append(group);
+  }
+  q(".rl-meeting-count",idxSum).textContent=data.meetings.length+" meetings · "+currentRows().length+" races"+(data.heldCount?" · "+data.heldCount+" unavailable":"");
+ }
+ function syncNav(){
+  drawIndex();const [m,r]=current(),route=hashFor(m.venue,r.time),all=currentRows(),i=indexOf(m,r);
+  menu.value=route;for(const a of cards.querySelectorAll("[data-rl-race]")){if(a.dataset.rlRace===route)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");}
+  previous.disabled=i<=0;next.disabled=i<0||i>=all.length-1;
+  previous.title=i>0?"Previous: "+all[i-1].m.venue+" "+all[i-1].r.time:"No previous race";next.title=i>=0&&i<all.length-1?"Next: "+all[i+1].m.venue+" "+all[i+1].r.time:"No next race";
+  prevLabel.textContent=i>0?"Previous: "+all[i-1].m.venue+" "+all[i-1].r.time:"";
+  nextLabel.textContent=i>=0&&i<all.length-1?"Next: "+all[i+1].m.venue+" "+all[i+1].r.time:"";
+  raceReadout.textContent=m.venue+" "+r.time+" · "+(i+1)+"/"+all.length;
+  if(last&&last!==route&&!routeLock&&location.hash!==route)history.pushState(null,"",route);
+  last=route;
+ }
+ function scrollRace(){meetings.open=false;const target=byId("race-main");if(target){target.scrollIntoView({block:"start",behavior:"instant"});target.focus({preventScroll:true});}}
+ function openRace(venue,time,{scroll=false,push=true}={}){
+  const match=currentRows().find(x=>x.m.venue===venue&&x.r.time===time);if(!match)return false;
+  const route=hashFor(venue,time);
+  routeLock=true;
+  try{
+   if(push&&location.hash!==route)history.pushState(null,"",route);
+   if(mi!==match.i||ri!==match.j){mi=match.i;ri=match.j;raceReset();render();}
+   syncNav();decorate();
+  }finally{routeLock=false;}
+  if(scroll)scrollRace();
+  return true;
+ }
+ window.RaceLensLayout={deepLink:hashFor,openRace};
+ menu.addEventListener("change",()=>{const x=decodeHash(menu.value);if(x)openRace(x.venue,x.time,{scroll:true});});
+ previous.addEventListener("click",()=>{const x=currentRows()[indexOf(...current())-1];if(x)openRace(x.m.venue,x.r.time,{scroll:true});});
+ next.addEventListener("click",()=>{const x=currentRows()[indexOf(...current())+1];if(x)openRace(x.m.venue,x.r.time,{scroll:true});});
+ function routeFromAddress(){
+  const x=decodeHash(location.hash);
+  if(x)openRace(x.venue,x.time,{push:false,scroll:true});
+  else if(!location.hash&&initialRoute)openRace(initialRoute[0].venue,initialRoute[1].time,{push:false,scroll:false});
+  else if(location.hash.startsWith("#rl-static-race-")||location.hash==="#rl-static-report"){details.open=true;const st=byId("rl-static-report");if(st)st.open=true;}
+ }
+ window.addEventListener("hashchange",routeFromAddress);
+ window.addEventListener("popstate",routeFromAddress);
+ let scheduled=false;
+ const schedule=()=>{if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;syncNav();decorate();});};
+ new MutationObserver(schedule).observe(anchor,{childList:true,subtree:true});
+ new MutationObserver(schedule).observe(host,{childList:true,subtree:true});
+ document.documentElement.classList.add(cssClass);
+ // Use the same original rank table on mobile and desktop, so quote and selection controls stay authoritative.
+ view="rank";showView();syncNav();decorate();
+ if(decodeHash(location.hash))routeFromAddress();else if(location.hash.startsWith("#rl-static-"))routeFromAddress();
+}
+if(document.readyState!=="complete")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
+})();
