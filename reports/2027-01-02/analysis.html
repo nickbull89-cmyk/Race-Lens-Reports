@@ -116,6 +116,7 @@ button,select,input{font:inherit}button{cursor:pointer} button:focus-visible,a:f
 <!-- Race Lens layout v1 public display assets -->
 <link id="rl-layout-v1-css" rel="stylesheet" href="../../race-lens-layout-v1.css">
 <link id="rl-shortlist-v1-css" rel="stylesheet" href="../../race-lens-shortlist-v1.css">
+<link rel="stylesheet" href="../../race-lens-unified-v2.css">
 </head>
 <body>
 <a class="skip" href="#race-main">Skip to race</a>
@@ -150,7 +151,7 @@ button,select,input{font:inherit}button{cursor:pointer} button:focus-visible,a:f
 <!-- /RL static accessible V1 -->
 <main class="wrap board">
 <aside class="selector" aria-label="Meeting and race selection"><div class="navgroup"><h2>Meetings</h2><div id="meetings" class="meetings"></div></div><div class="navgroup race-strip"><h2>Race times</h2><div id="races" class="races"></div><div class="race-nav" aria-label="Adjacent races"><button type="button" id="previous-race">← Previous race</button><span id="race-counter" aria-live="polite"></span><button type="button" id="next-race">Next race →</button></div></div><div class="local" hidden><button id="load" type="button">Open local card</button><small>JSON stays in this browser.</small><input id="file" type="file" accept="application/json,.json" hidden></div><p id="status" class="status" role="status"></p></aside>
-<div id="race-main" class="main" tabindex="-1"><section class="card" aria-labelledby="race-title"><header class="race-head" id="race-head"></header><section id="race-overview" class="race-overview" aria-labelledby="race-overview-title" hidden><h3 id="race-overview-title">Race overview <span class="trial">Trial</span></h3><p id="race-writeup"></p><small id="race-writeup-note">Descriptive commentary from the report snapshot, not a new prediction.</small></section><div class="toolbar"><div class="view-group"><span class="view-label">Analysis &amp; Companion</span><div id="views" class="tabs" role="group" aria-label="Race view"><button type="button" data-view="quick" aria-pressed="false">Quick view</button><button type="button" data-view="rank" aria-pressed="true" title="Full-field analysis">Full field</button><button type="button" data-view="evidence" aria-pressed="false">Companion</button><button type="button" data-view="compare" aria-pressed="false">Compare two</button></div></div><label id="metric-focus-wrap" class="metric-focus">Focus metric <select id="metric-focus" aria-label="Focus metric"><option value="">All metrics</option></select></label><input class="search" id="search" type="search" aria-label="Find a runner" placeholder="Find a runner"><div id="pair-tools" class="compare-tools"><span id="pair-status" class="tiny" role="status"></span><button id="pair-only" type="button" aria-pressed="false" disabled>Compare selected</button></div></div><!-- Race Lens factor comparison v3 -->
+<div id="race-main" class="main" tabindex="-1"><section class="card" aria-labelledby="race-title"><header class="race-head" id="race-head"></header><section id="race-overview" class="race-overview" aria-labelledby="race-overview-title" hidden><h3 id="race-overview-title">Race overview <span class="trial">Trial</span></h3><p id="race-writeup"></p><small id="race-writeup-note">Descriptive commentary from the report snapshot, not a new prediction.</small></section><div class="toolbar"><div class="view-group"><span class="view-label">Race analysis</span><div id="views" class="tabs" role="group" aria-label="Race view"><button type="button" data-view="quick" aria-pressed="false">Quick view</button><button type="button" data-view="rank" aria-pressed="true" title="Full field with expandable runner evidence">Full field</button><button type="button" data-view="compare" aria-pressed="false">Compare two</button></div></div><label id="metric-focus-wrap" class="metric-focus">Focus metric <select id="metric-focus" aria-label="Focus metric"><option value="">All metrics</option></select></label><input class="search" id="search" type="search" aria-label="Find a runner" placeholder="Find a runner"><div id="pair-tools" class="compare-tools"><span id="pair-status" class="tiny" role="status"></span><button id="pair-only" type="button" aria-pressed="false" disabled>Compare selected</button></div></div><!-- Race Lens factor comparison v3 -->
 <details class="fc-panel" id="factor-compare">
 <summary>Compare runners by factor <span class="fc-chevron" aria-hidden="true"></span></summary>
 <div class="fc-content">
@@ -410,8 +411,8 @@ function track(h){
 function rowHTML(h,visibleColumns){
  const id=esc(h.id),picked=picks.includes(h.id);
  const pin='<input class="pin" type="checkbox" data-pin="'+id+'" aria-label="Select '+esc(h.name)+' for comparison"'+(picked?' checked':'')+'>';
- const open=view==='evidence'&&expanded===h.id;
- const name='<button class="runner" type="button" data-runner="'+id+'"'+(view==='evidence'?' aria-expanded="'+open+'"':'')+'>'+esc(h.name)+'</button><span class="cloth">No. '+val(h.cloth)+'</span>';
+ const open=(view==='rank'||view==='evidence')&&expanded===h.id;
+ const name='<button class="runner" type="button" data-runner="'+id+'"'+((view==='rank'||view==='evidence')?' aria-expanded="'+open+'"'+(open?' aria-controls="runner-detail"':''):'')+'>'+esc(h.name)+'</button><span class="cloth">No. '+val(h.cloth)+'</span>';
  return '<tr data-top="'+(h.rank===1)+'" data-picked="'+picked+'"><td class="lock"><div class="horse">'+pin+'<span class="rank '+(h.rank===1?'first':'')+'" aria-label="'+esc(rankText(h))+'">'+(joint(h)?'Joint '+val(h.rank):val(h.rank))+'</span><div>'+name+'</div></div></td>'+visibleColumns.map(([k,_,get,cls])=>{
    const v=known(get(h));let formatted;
    const mini=(label,value)=>value==='—'||value==null?'':'<small class="metric-sub">'+esc(label)+' '+value+'</small>';
@@ -440,8 +441,8 @@ function fieldTable(target,r,rows){
  const visibleColumns=activeColumns().filter(c=>!focusMetric||c[0]===focusMetric),isCompanion=view==='evidence';
  if(!['rank','runner'].includes(sortKey)&&!visibleColumns.some(([k])=>k===sortKey)){sortKey='rank';sortDir=1;}
  const show=fieldOrder(rows).filter(h=>(!onlyPicks||picks.includes(h.id))&&h.name.toLowerCase().includes(needle));
- const expandedRunner=isCompanion?show.find(h=>h.id===expanded):null;
- const caption=isCompanion?'Companion evidence for the selected race':'Runner comparison in the selected race';
+ const expandedRunner=show.find(h=>h.id===expanded)||null;
+ const caption='Full field and runner evidence for the selected race';
  const th=(k,label,cls='')=>'<th scope="col" class="'+cls+'"'+(sortKey===k?' aria-sort="'+(sortDir>0?'ascending':'descending')+'"':'')+'>'+head(k,label)+'</th>';
  target.innerHTML=(isCompanion?companionShape(r):'')+(show.length?'<div class="table-scroll" tabindex="0" role="region" aria-label="'+caption+'"><table class="gridtable'+(isCompanion?' companion-grid':'')+(focusMetric?' focused-grid':'')+'"><caption class="sr-only">'+caption+'. Rank is shown beside the horse.</caption><thead><tr>'+('<th scope="col" class="lock"'+(['rank','runner'].includes(sortKey)?' aria-sort="'+(sortDir>0?'ascending':'descending')+'"':'')+'>'+(isCompanion?head('runner','Runner'):head('rank','Rank')+' / '+head('runner','Horse'))+'</th>')+visibleColumns.map(([k,label,_,cls,canSort])=>canSort===false?'<th scope="col" class="'+cls+'">'+label+'</th>':th(k,label,cls)).join('')+'</tr></thead><tbody>'+show.map(h=>rowHTML(h,visibleColumns)).join('')+'</tbody></table></div>':'<p class="empty">No runners match this search.</p>')+
   '<p class="table-note">'+(r.market?'Market: '+esc(r.market)+(r.marketAt?' · '+esc(r.marketAt):'')+'. ':'No complete verified WIN market supplied. ')+'Factor Score is a separate research indicator, not a probability or ranking input. Mkt Top 3 is a benchmark, not the evidence rank. Joint ranks mean equal scores; no order is implied within them. Dashes mean unavailable evidence. Setup shows factual trip and draw evidence; class compares known British same-code classes from the last three starts. Ability shows OR advantage plus separate performance index. DSR = days since last recorded Rules run. Fitness is a descriptive race-activity indicator, not a physical fitness measurement or ranking input: quick return 1–7d; recent run 8–45d; regular activity also has 2+ independently matched starts in 60d; break 46–90d; long break >90d. Matched starts are minimum counts, and missing evidence remains unknown. Last margin: lengths behind the winner. ~ means estimated; Won means zero behind. Non-finishes are shown separately. Last opposition: stronger = higher-rated previous rivals; weaker = lower-rated previous rivals. The lb figure is the difference in average official ratings. Class-only, limited ratings and unknown are not comparable. Track T / J shows trainer and jockey top-three counts here where available.</p>'+
@@ -460,12 +461,11 @@ function fieldTable(target,r,rows){
  });
  target.querySelectorAll('[data-runner]').forEach(b=>b.onclick=()=>{
    const id=b.dataset.runner;selected=id;
-   if(!isCompanion){needle='';$('search').value='';}
-   expanded=isCompanion&&expanded===id?'':id;view='evidence';showView();
-   if(expanded)$('runner-detail')?.focus();else focusData(target,'runner',id);
+   expanded=expanded===id?'':id;view='rank';showView();
+   if(expanded){$('runner-detail')?.scrollIntoView({block:'start'});$('runner-detail')?.focus({preventScroll:true});}else focusData(target,'runner',id);
  });
  const close=$('close-detail');
- if(close)close.onclick=()=>{const id=expanded;expanded='';fieldTable(target,r,rows);focusData(target,'runner',id);};
+ if(close)close.onclick=()=>{const id=expanded;expanded='';fieldTable(target,r,rows);const button=[...target.querySelectorAll('[data-runner]')].find(b=>b.dataset.runner===id);button?.scrollIntoView({block:'center'});focusData(target,'runner',id);};
 }
 
 function quickView(target,r,rows){
@@ -481,6 +481,7 @@ function quickView(target,r,rows){
 }
 
 function showView(){
+ if(view==='evidence')view='rank';
  const [m,r]=current(),rows=order(r);const target=$('view');
  for(const btn of $('views').querySelectorAll('button'))btn.setAttribute('aria-pressed',String(btn.dataset.view===view));
  const isTable=view==='rank'||view==='evidence';
@@ -935,7 +936,7 @@ function start(){if(typeof current!=="function"||!document.getElementById("publi
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
 })();</script><!-- /RL race index presentation V1 -->
 <!-- Race Lens layout v1 display enhancement -->
-<script id="rl-layout-v1-js" src="../../race-lens-layout-v1.js" defer></script>
+<script id="rl-unified-view-v2" src="../../race-lens-layout-v2.js" defer></script>
 <script id="rl-shortlist-v1-js" src="../../race-lens-shortlist-v1.js" defer></script>
 </body>
 </html>

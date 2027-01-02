@@ -1,0 +1,14 @@
+/* Unified field detail: green, calm and mobile friendly. Existing layout v1 CSS remains loaded. */
+.rl-layout-v1 #view .companion-detail{margin:12px 10px 14px;border:1px solid #bdd1bc;background:#f5f8f1;border-radius:10px;padding:12px;scroll-margin-top:105px}
+.rl-layout-v1 #view .companion-detail .evidence{max-width:none;border:0;background:#fff;padding:12px}
+.rl-layout-v1 #view .companion-detail:focus{outline:3px solid #68934b;outline-offset:2px}
+.rl-layout-v1 #view .runner[aria-expanded="true"]{color:#28553e;text-decoration:underline;font-weight:800}
+.rl-layout-v1 #view .runner[aria-expanded="true"]::after{content:" ▾";font-size:0.72em}
+.rl-layout-v1 .rl-unified-shape .companion-shape{border:0;padding:5px 0;background:transparent}
+.rl-layout-v1 #view .rl-primary-table .stat-head{white-space:normal}
+@media(min-width:821px){.rl-layout-v1 #view.rl-show-extra .rl-primary-table{min-width:1850px}}
+@media(max-width:820px){
+ .rl-layout-v1 #view .companion-detail{margin:8px;padding:8px;scroll-margin-top:94px}
+ .rl-layout-v1 #view .companion-detail .metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ .rl-layout-v1 #view .companion-detail .metrics dd{overflow-wrap:anywhere}
+}
