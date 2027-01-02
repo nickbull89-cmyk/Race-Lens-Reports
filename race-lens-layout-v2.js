@@ -20,7 +20,7 @@ function start(){
  const find=k=>originalColumns.find(x=>x[0]===k);
  const ability=["rlability","Ability",h=>h.ability,"num rl-frozen-ability"];
  // Rank and WIN odds plus the core reading columns; every former companion field
- // remains available via the expanded runner profile or More columns.
+ // is displayed by default and remains available in the expanded runner profile.
  const cc=k=>companionColumns.find(x=>x[0]===k);
  columns.splice(0,columns.length,ability,find("factor"),byKey.oradv,find("fitness"),cc("compform"),find("or"),find("market"),byKey.ability,find("dsr"),cc("pace"),cc("setup"),cc("class"),cc("lastrace"),cc("yard"),find("agesex"),find("weight"),find("connections"),find("track"));
  const desktopExtra=new Set(["ability","dsr","pace","setup","class","lastrace","yard","agesex","weight","connections","track"]);
@@ -28,7 +28,7 @@ function start(){
  const currentRows=()=>data.meetings.flatMap((m,i)=>m.races.map((r,j)=>({m,r,i,j})));
  const indexOf=(m,r)=>currentRows().findIndex(x=>x.m===m&&x.r===r);
  let routeLock=false, last="", indexSource=null, initialRoute=current();
- let menu,meetings,previous,next,prevLabel,nextLabel,raceReadout,sortMenu,extraButton,headlineLine;
+ let menu,meetings,previous,next,prevLabel,nextLabel,raceReadout,sortMenu,headlineLine;
  const sticky=e("nav",null,"wrap rl-daily-nav");sticky.setAttribute("aria-label","Race navigation");sticky.id="rl-daily-nav";
  const back=e("a","Meetings","rl-nav-link");back.href="#rl-meeting-browser";
  back.addEventListener("click",()=>{meetings.open=true;});
@@ -63,7 +63,7 @@ function start(){
  const reveal=(title,id)=>{const d=e("details",null,"rl-support-item");d.id=id;d.append(e("summary",title));detailBlocks.append(d);return d;};
  const companion=reveal("Race shape, pace & context","rl-support-companion");
  const shape=e("div",null,"rl-unified-shape");companion.append(shape);
- companion.append(e("p","Runner evidence is available by tapping the horse in Full field. More columns reveals the complete field comparison."));
+ companion.append(e("p","Full field includes all comparison columns. Tap a horse for its detailed evidence."));
  const overview=byId("race-overview"),brief=q("#race-main>.brief");
  if(overview)companion.append(overview);if(brief)companion.append(brief);
  const quality=reveal("Data quality, score treatment & model version","rl-support-quality");
@@ -75,14 +75,14 @@ function start(){
  const tools=e("details",null,"rl-mobile-tools");tools.id="rl-mobile-tools";tools.append(e("summary","Runner tools: search, focus & compare"));const toolBody=e("div",null,"rl-mobile-tools-body");tools.append(toolBody);toolbar.append(tools);
  for(const id of ["metric-focus-wrap","search","pair-tools"]){const node=byId(id);if(node)toolBody.append(node);}
  const narrow=matchMedia("(max-width:820px)");const toolsDefault=()=>{tools.open=!narrow.matches;};toolsDefault();narrow.addEventListener?.("change",toolsDefault);
- const mobileHint=e("p","Tap a horse to expand detailed evidence. More columns shows the full field comparison.","rl-mobile-hint");host.before(mobileHint);
- const compact=e("div",null,"rl-layout-controls");extraButton=e("button","More columns","rl-columns-button");extraButton.type="button";extraButton.setAttribute("aria-pressed","false");extraButton.setAttribute("aria-controls","view");
- extraButton.addEventListener("click",()=>{const on=host.classList.toggle("rl-show-extra");extraButton.setAttribute("aria-pressed",String(on));extraButton.textContent=on?"Fewer columns":"More columns";});
+ const mobileHint=e("p","Tap a horse to expand detailed evidence.","rl-mobile-hint");host.before(mobileHint);
+ const compact=e("div",null,"rl-layout-controls");host.classList.add("rl-show-extra");
+
  const sortLabel=e("label","Sort runners","rl-mobile-sort");sortMenu=e("select");sortMenu.setAttribute("aria-label","Sort runners");sortMenu.id="rl-mobile-sort";
  for(const [key,name] of [["rank","Evidence rank"],["runner","Horse name"],["rlability","Ability"],["factor","Factor Score"],["oradv","OR advantage"],["or","Official rating"],["ability","Performance Ability"],["dsr","Days since run"],["market","Mkt Top 3"]]){const op=e("option",name);op.value=key;sortMenu.append(op);}
  sortLabel.append(sortMenu);
  sortMenu.addEventListener("change",()=>{sortKey=sortMenu.value;sortDir=["rlability","factor","oradv","or","ability","market"].includes(sortKey)?-1:1;focusMetric="";showView();});
- compact.append(sortLabel,extraButton);toolbar.append(compact);
+ compact.append(sortLabel);toolbar.append(compact);
  // This new display column sorts its own frozen field; Quick and Companion retain their separate performance/OR meaning.
  host.addEventListener("click",evt=>{const button=evt.target.closest("[data-sort=rlability]");if(!button||view!=="rank")return;evt.preventDefault();evt.stopPropagation();sortDir=sortKey==="rlability"?-sortDir:-1;sortKey="rlability";showView();q("[data-sort=rlability]",host)?.focus({preventScroll:true});},true);
  byId("metric-focus").addEventListener("change",evt=>{if(evt.target.value!=="rlability"||view!=="rank")return;evt.stopImmediatePropagation();focusMetric="rlability";sortKey="rlability";sortDir=-1;showView();},true);
@@ -107,7 +107,7 @@ function start(){
   const race=current()[1],shapeHTML=companionShape(race);
   if(shape.dataset.race!==race.time+"|"+current()[0].venue){shape.innerHTML=shapeHTML;shape.dataset.race=race.time+"|"+current()[0].venue;}
   const table=q("table.gridtable:not(.companion-grid)",host), isRank=view==="rank";
-  extraButton.hidden=!isRank;sortLabel.hidden=!isRank;
+  sortLabel.hidden=!isRank;
   if(sortMenu.value!==sortKey)sortMenu.value=sortKey;
   if(!table||!isRank)return;
   table.classList.add("rl-primary-table");
